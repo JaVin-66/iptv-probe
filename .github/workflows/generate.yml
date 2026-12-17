@@ -78,11 +78,38 @@ jobs:
           echo "===== output 文件列表 ====="
           ls -la output/ || true
 
-      # 生成一个结果页，让 Pages 根地址不再是 404，并列出可直接复制的订阅地址
+      # 把本轮关键诊断直接打印到 Actions 日志，省去翻 log 文件
+      - name: Print diagnostics
+        run: |
+          echo "===== 本轮诊断（从 output/log 提取）====="
+          if [ -f output/log/log.log ]; then
+            grep -E "订阅源数量|有效地址数量|总接口数量|正在进行测速|频道数据聚合完成|频道统计完成|结果文件生成完成|未生成频道数据|更新完成|请求失败|地址已自动停用|EPG 地址" output/log/log.log | tail -60 || true
+          else
+            echo "（无 output/log/log.log）"
+          fi
+          echo "----- 汇总表相关指标 -----"
+          if [ -f output/log/runtime.jsonl ]; then
+            grep -oE '"(event|reason|active_count|disabled_count|discovered_channels|subscription_items|aggregated_items|valid|tested|total)":[^,}]+' output/log/runtime.jsonl | tail -80 || true
+          fi
+          echo "----- 文件清单 -----"
+          find output -type f | sort | head -60
+          echo "===== 诊断结束 ====="
+
+      # 生成结果页：只列真实存在的文件，避免指向目录造成 Pages 404
       - name: Build result index
         run: |
-          COUNT=$(grep -c ',http' output/result.txt 2>/dev/null || echo 0)
+          COUNT=$(awk '/,http/{n++} END{print n+0}' output/result.txt 2>/dev/null || echo 0)
           STAMP=$(TZ='Asia/Shanghai' date '+%Y-%m-%d %H:%M:%S')
+          LINKS=""
+          for f in ipv4/result.txt ipv6/result.txt log/result.log log/speed_test.log log/statistic.log; do
+            [ -f "output/$f" ] && LINKS="$LINKS<li><a href=\"$f\">$f</a></li>"
+          done
+          [ -z "$LINKS" ] && LINKS="<li>本轮未生成分协议结果或日志文件</li>"
+          if [ "$COUNT" = "0" ]; then
+            NOTE="<p class=\"warn\">本轮 0 条频道通过校验：result.txt 只有分类标题。这是数据源/测速过滤的结果，不是 Pages 部署问题。可查看 Generate playlist 日志或下方 log/ 文件排查。</p>"
+          else
+            NOTE=""
+          fi
           cat > output/index.html <<HTML
           <!DOCTYPE html>
           <html lang="zh-CN">
@@ -97,6 +124,7 @@ jobs:
             .card{border:1px solid #d0d7de;border-radius:10px;padding:18px 20px;margin:22px 0}
             a{color:#0969da} code{background:#f6f8fa;padding:2px 6px;border-radius:5px;word-break:break-all}
             li{margin:10px 0}
+            .warn{background:#fff8c5;border:1px solid #d4a72c;border-radius:6px;padding:10px 12px;font-size:14px}
           </style>
           </head>
           <body>
@@ -106,20 +134,18 @@ jobs:
             <p><strong>播放订阅地址（填进播放器）：</strong></p>
             <p><code id="m3u">result.m3u</code></p>
             <p><a href="result.m3u">打开 result.m3u</a> · <a href="result.txt">打开 result.txt</a></p>
-            <p class="muted">本轮 result.txt 中约 $COUNT 条频道源。地址固定不变，内容每天自动更新。</p>
+            <p class="muted">本轮 result.txt 中 $COUNT 条频道源。地址固定不变，内容每天自动更新。</p>
+            $NOTE
           </div>
           <div class="card">
             <p><strong>其他产物</strong></p>
-            <ul>
-              <li><a href="ipv4/">ipv4/</a> · <a href="ipv6/">ipv6/</a>：分协议结果</li>
-              <li><a href="log/">log/</a>：运行日志</li>
-            </ul>
+            <ul>$LINKS</ul>
           </div>
           <script>document.getElementById('m3u').textContent=new URL('result.m3u',location.href).href;</script>
           </body>
           </html>
           HTML
-          echo "已生成 output/index.html（约 $COUNT 条频道源）"
+          echo "已生成 output/index.html（$COUNT 条频道源）"
 
       - name: Commit results
         run: |
