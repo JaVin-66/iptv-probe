@@ -133,7 +133,7 @@ def build_direct_url(s, t, fmt):
 def main():
     now = datetime.now(CN_TZ)
     sess = requests.Session()
-    results = []          # (类型, 地区描述, 直出URL)
+    results = []          # (类型, 地区描述, 直出URL, IP, 状态, 更新时间)
     seen_p = set()
 
     print("===== daily-subscribe 开始 =====")
@@ -189,7 +189,7 @@ def main():
                 if not url:
                     print(f"    [-] {row['host']} 直出接口不可用，跳过")
                     continue
-                results.append((t, row["type"], url))
+                results.append((t, row["type"], url, row["host"], row["status"], row["update"]))
                 got += 1
                 print(f"    [+] {row['host']} | {row['type']} | {row['status']}")
             except Exception as e:
@@ -197,8 +197,8 @@ def main():
         time.sleep(DELAY)
 
     print(f"\n===== 汇总：{len(results)} 条直出链接 =====")
-    for t, label, u in results:
-        print(f"  {t:10s} {label[:28]:28s} {u}")
+    for t, label, u, host, st, upd in results:
+        print(f"  {t:10s} {label[:28]:28s} {host:16s} {st:8s} {u}")
 
     if not results:
         print("[!] 本轮无有效结果，保留上一版 config/subscribe.txt（请留意是否连续多天出现）")
@@ -209,9 +209,13 @@ def main():
         "# 来源：IPTV神器Pro 直出接口（频道名,播放地址）",
         f"# 更新时间：{now:%Y-%m-%d %H:%M:%S}（北京时间）",
         f"# 本轮收录：{len(results)} 条",
+        "# 说明：# 开头的注释行会被 iptv-api 忽略，仅用于人工阅读；紧随其后的一行才是订阅地址",
         "",
     ]
-    lines += [u for _, _, u in results]
+    type_cn = {"multicast": "组播", "hotel": "酒店", "migu": "咪咕", "other": "其他"}
+    for t, label, u, host, st, upd in results:
+        lines.append(f"# [{type_cn.get(t, t)}] {label} | {host} | {st} | 更新 {upd}")
+        lines.append(u)
     os.makedirs(os.path.dirname(OUT_FILE), exist_ok=True)
     with open(OUT_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
