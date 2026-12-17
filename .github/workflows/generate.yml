@@ -54,6 +54,18 @@ jobs:
             cp -a config/logo/. iptv-api/config/logo/
           fi
 
+      # 追加用户自己维护的固定订阅链接（不会被 daily-subscribe 覆盖）
+      # 文件不存在就跳过；支持 # 注释行，也支持在文件里写 [WHITELIST] 段
+      - name: Append fixed subscribe links
+        run: |
+          if [ -f config/extra_subscribe.txt ]; then
+            echo "" >> iptv-api/config/subscribe.txt
+            grep -v '^[[:space:]]*$' config/extra_subscribe.txt >> iptv-api/config/subscribe.txt
+            echo "已追加固定订阅：$(grep -cvE '^[[:space:]]*(#|\[|$)' config/extra_subscribe.txt) 条链接"
+          else
+            echo "无 config/extra_subscribe.txt，跳过固定订阅"
+          fi
+
       - uses: actions/setup-python@v6
         with:
           python-version: '3.14'
