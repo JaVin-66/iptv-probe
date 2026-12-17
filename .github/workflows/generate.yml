@@ -26,16 +26,17 @@ jobs:
       - name: Pull latest subscribe list
         run: git pull --rebase origin main
 
-      # 检出上游固定版本 tag；上游日常改动不会影响本工作流
-      - name: Checkout iptv-api v3.1.0
+      # 检出上游固定版本 tag（上游 tag 名是 3.1.0，不带 v）；上游日常改动不会影响本工作流
+      - name: Checkout iptv-api 3.1.0
         uses: actions/checkout@v6
         with:
           repository: Guovin/iptv-api
-          ref: v3.1.0
+          ref: 3.1.0
           path: iptv-api
           fetch-depth: 1
+          persist-credentials: false
 
-      # 只覆盖自己仓库里确实存在的配置文件；没有的就沿用 v3.1.0 默认值
+      # 只覆盖自己仓库里确实存在的配置文件；没有的就沿用 3.1.0 默认值
       # 想自定义频道模板，就在自己仓库的 config/ 下放一个 demo.txt
       - name: Use our config files
         run: |
