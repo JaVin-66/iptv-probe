@@ -1,5 +1,6 @@
 name: generate-playlist
-# 独立仓库中自行编写的工作流，不是官方 fork 的 main.yml
+# 独立仓库中自行编写的工作流，不是官方 main.yml
+# 源码已由 import-upstream 放在本仓库的 iptv-api/ 子目录，运行时不再检出上游
 # GitHub Actions 的 cron 使用 UTC；北京时间 = UTC + 8
 on:
   schedule:
@@ -9,6 +10,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 # 与 daily-subscribe 同组：两次运行自动排队串行，不会出现"清单没更新就生成"
 concurrency:
@@ -19,6 +22,9 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 300
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -26,18 +32,15 @@ jobs:
       - name: Pull latest subscribe list
         run: git pull --rebase origin main
 
-      # 检出上游固定版本 tag（上游 tag 名是 3.1.0，不带 v）；上游日常改动不会影响本工作流
-      - name: Checkout iptv-api 3.1.0
-        uses: actions/checkout@v6
-        with:
-          repository: Guovin/iptv-api
-          ref: 3.1.0
-          path: iptv-api
-          fetch-depth: 1
-          persist-credentials: false
+      # 源码已在本仓库，只做存在性校验（fail fast，报错信息更清楚）
+      - name: Verify local iptv-api source
+        run: |
+          test -f iptv-api/main.py || { echo "::error::缺少 iptv-api/main.py，请先手动运行 import-upstream"; exit 1; }
+          test -f iptv-api/Pipfile.lock || { echo "::error::缺少 iptv-api/Pipfile.lock"; exit 1; }
+          echo "本地源码就绪，文件数: $(find iptv-api -type f | wc -l)"
 
-      # 只覆盖自己仓库里确实存在的配置文件；没有的就沿用 3.1.0 默认值
-      # 想自定义频道模板，就在自己仓库的 config/ 下放一个 demo.txt
+      # 用根 config/ 里的自定义文件覆盖源码自带配置；没有的沿用源码默认值
+      # 想自定义频道模板，就在本仓库的 config/ 下放一个 demo.txt
       - name: Use our config files
         run: |
           for f in subscribe.txt config.ini demo.txt user_demo.txt alias.txt blacklist.txt whitelist.txt epg.txt; do
@@ -86,3 +89,13 @@ jobs:
             git commit -m "chore: generate playlist"
             git push
           fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: output/
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
