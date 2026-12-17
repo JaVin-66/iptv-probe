@@ -11,24 +11,22 @@
   .card{border:1px solid #d0d7de;border-radius:10px;padding:18px 20px;margin:22px 0}
   a{color:#0969da} code{background:#f6f8fa;padding:2px 6px;border-radius:5px;word-break:break-all}
   li{margin:10px 0}
+  .warn{background:#fff8c5;border:1px solid #d4a72c;border-radius:6px;padding:10px 12px;font-size:14px}
 </style>
 </head>
 <body>
 <h1>IPTV 订阅结果</h1>
-<p class="muted">本页由 generate-playlist 自动生成 · 更新时间 2026-12-17 23:01:54（北京时间）</p>
+<p class="muted">本页由 generate-playlist 自动生成 · 更新时间 2026-12-18 00:53:48（北京时间）</p>
 <div class="card">
   <p><strong>播放订阅地址（填进播放器）：</strong></p>
   <p><code id="m3u">result.m3u</code></p>
   <p><a href="result.m3u">打开 result.m3u</a> · <a href="result.txt">打开 result.txt</a></p>
-  <p class="muted">本轮 result.txt 中约 0
-0 条频道源。地址固定不变，内容每天自动更新。</p>
+  <p class="muted">本轮 result.txt 中 341 条频道源。地址固定不变，内容每天自动更新。</p>
+  
 </div>
 <div class="card">
   <p><strong>其他产物</strong></p>
-  <ul>
-    <li><a href="ipv4/">ipv4/</a> · <a href="ipv6/">ipv6/</a>：分协议结果</li>
-    <li><a href="log/">log/</a>：运行日志</li>
-  </ul>
+  <ul><li><a href="ipv4/result.txt">ipv4/result.txt</a></li><li><a href="ipv6/result.txt">ipv6/result.txt</a></li><li><a href="log/result.log">log/result.log</a></li><li><a href="log/speed_test.log">log/speed_test.log</a></li><li><a href="log/statistic.log">log/statistic.log</a></li></ul>
 </div>
 <script>document.getElementById('m3u').textContent=new URL('result.m3u',location.href).href;</script>
 </body>
