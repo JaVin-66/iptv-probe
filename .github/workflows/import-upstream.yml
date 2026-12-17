@@ -1,0 +1,64 @@
+name: import-upstream
+# 一次性把上游某个 tag 的源码导入到自己仓库的 iptv-api/ 子目录。
+# 也留作以后升级工具：改 ref 输入框再点一次运行即可。
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: '上游版本 tag（如 3.1.0，不带 v）'
+        required: true
+        default: '3.1.0'
+
+permissions:
+  contents: write
+
+# 与 daily-subscribe / generate-playlist 同组：排队执行，避免运行中 push 撞车
+concurrency:
+  group: daily-subscribe
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Checkout upstream tag
+        uses: actions/checkout@v6
+        with:
+          repository: Guovin/iptv-api
+          ref: ${{ inputs.ref }}
+          path: _upstream
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Replace local iptv-api source
+        run: |
+          rm -rf iptv-api
+          mkdir -p iptv-api
+          cp -a _upstream/. iptv-api/
+          rm -rf _upstream
+          echo "===== 导入完成 ====="
+          echo "文件数: $(find iptv-api -type f | wc -l)"
+          test -f iptv-api/Pipfile
+          test -f iptv-api/Pipfile.lock
+          test -f iptv-api/LICENSE
+          test -f iptv-api/main.py
+          echo "LICENSE 首行: $(head -1 iptv-api/LICENSE)"
+          echo "iptv-api/config 文件:"; ls -1 iptv-api/config/
+
+      - name: Commit imported source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A iptv-api/
+          if git diff --cached --quiet; then
+            echo "内容无变化，跳过提交"
+          else
+            git commit -m "chore: import Guovin/iptv-api ${{ inputs.ref }} into iptv-api/"
+            git push
+          fi
