@@ -1,0 +1,33 @@
+# 由 daily-subscribe 自动生成，请勿手动编辑
+# 来源：IPTV神器Pro 直出接口（频道名,播放地址）
+# 更新时间：2026-12-17 14:58:12（北京时间）
+# 本轮收录：28 条
+
+https://iptv.cqshushu.com/index.php?s=uFTNPMz2BFguKr_BuMOp4g&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=8JmLou6j98RIlEARdYn5qw&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=JvLqQPX42ip1HvfpMhldaQ&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=MK3T1m7-93sMh5AcMshsDg&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=pNwfhOcWMt5GwWw56e__Jg&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=VVqLuSYcfQ4VVg6D-8EHHQ&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=34FCqZwx78R1TtWbPOyUWQ&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=JsxolbxX6cAPKZIVeoeiqw&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=j_TU7GIV4a_ZHnw7HpRbJA&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=hde6zyA27yLzrHKRbxaJyw&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=MKdfPp49CagWSBET0Vehrg&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=p7WMV0EYWDeAo9pdEwpoFA&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=6SK8VF1xB-j1nZk0w5OcdA&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=gls1V86vinWSewXta-ktlA&t=multicast&channels=1&format=m3u
+https://iptv.cqshushu.com/index.php?s=luIL6XQRbM-P9IO2qFD3Ig&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=enx9bHV6sFl1fNvviY2g9g&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=NckR9lJyurcmD8HiZURqKA&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=9P66wxSAoTseFKEECl6D1Q&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=v4m1dZIeyWyp_zATwdzU-g&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=rHplopdR2JvhVOp4KRiJLg&t=multicast&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=JQFrXav01nhtbLzwkfA6rA&t=hotel&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=MW6MxiFo_7_qjEAYlMu9kg&t=hotel&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=ybFVVYu6NoErS4IsRCNlOA&t=hotel&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=nLTLtTNRx_pyJkF-pP1pUA&t=hotel&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=AONwxzt9pmAUCbj9kJMtHg&t=hotel&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=bOhYXLIfqxZm7b2bi3Ax9A&t=hotel&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=VO1iAF-fwgihSTIp5UHV6w&t=hotel&channels=1&format=txt
+https://iptv.cqshushu.com/index.php?s=-bLZr-ELnqXpyhA2jkyfNA&t=migu&channels=1&format=txt
