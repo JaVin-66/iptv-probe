@@ -1,0 +1,87 @@
+name: generate-playlist
+# 独立仓库中自行编写的工作流，不是官方 fork 的 main.yml
+# GitHub Actions 的 cron 使用 UTC；北京时间 = UTC + 8
+on:
+  schedule:
+    - cron: '5 23 * * *'    # UTC 23:05 = 次日北京时间 07:05
+    - cron: '5 10 * * *'    # UTC 10:05 = 北京时间 18:05
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# 与 daily-subscribe 同组：两次运行自动排队串行，不会出现"清单没更新就生成"
+concurrency:
+  group: daily-subscribe
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Pull latest subscribe list
+        run: git pull --rebase origin main
+
+      # 检出上游固定版本 tag；上游日常改动不会影响本工作流
+      - name: Checkout iptv-api v3.1.0
+        uses: actions/checkout@v6
+        with:
+          repository: Guovin/iptv-api
+          ref: v3.1.0
+          path: iptv-api
+          fetch-depth: 1
+
+      # 只覆盖自己仓库里确实存在的配置文件；没有的就沿用 v3.1.0 默认值
+      # 想自定义频道模板，就在自己仓库的 config/ 下放一个 demo.txt
+      - name: Use our config files
+        run: |
+          for f in subscribe.txt config.ini demo.txt user_demo.txt alias.txt blacklist.txt whitelist.txt epg.txt; do
+            if [ -f "config/$f" ]; then
+              cp "config/$f" "iptv-api/config/$f"
+              echo "已覆盖 config/$f"
+            fi
+          done
+          if [ -d config/logo ]; then
+            mkdir -p iptv-api/config/logo
+            cp -a config/logo/. iptv-api/config/logo/
+          fi
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install dependencies
+        working-directory: iptv-api
+        run: |
+          python -m pip install --upgrade pip pipenv
+          pipenv --python 3.14
+          pipenv install --deploy
+      - name: Generate playlist
+        working-directory: iptv-api
+        run: pipenv run dev
+
+      - name: Collect results
+        run: |
+          mkdir -p output
+          if [ -d iptv-api/output ]; then cp -a iptv-api/output/. output/; fi
+          rm -rf output/data
+          (cd iptv-api && pipenv run python -c 'from utils.config import config; print("主结果文件:", config.final_file)') || true
+          echo "===== output 文件列表 ====="
+          ls -la output/ || true
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A output/
+          if git diff --cached --quiet; then
+            echo "结果无变化，跳过提交"
+          else
+            git commit -m "chore: generate playlist"
+            git push
+          fi
