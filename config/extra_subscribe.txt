@@ -1,8 +1,15 @@
 # 固定订阅链接清单（每行一条，# 开头为注释，不会被读取）
 # 这个文件由你自己维护，不会被 daily-subscribe 覆盖，每次生成时自动追加到订阅列表末尾
 # 例：
+
+# 港澳台IPTV 直播源
 # https://hrtv.118138.xyz/tv_proxy.m3u
-#
+
+# 咪咕源 实时更新
+# https://github.com/jia070310/lemonTV/blob/main/iptv-fe.m3u
+
+
+
 # 想让某些订阅不参与测速、始终排结果最前，可以在下面写 [WHITELIST] 段再列链接：
 # [WHITELIST]
 # 
