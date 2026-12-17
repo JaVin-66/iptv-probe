@@ -1,4 +1,4 @@
-name: probe-iptv-site
+name: probe-iptv-site-v2
 # 仅手动触发，不含任何定时任务
 on:
   workflow_dispatch:
@@ -12,10 +12,11 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests
-      - name: Run probe
+      - name: Run probe v2
         run: |
           python - <<'PY'
           import requests, time, hmac, hashlib, random, string, re
+          from html import unescape
 
           KEY = "tdSQ4QZEaQPPff7e4wMReKjhnwXecJUxJTdAVDGIql9xR3fIAf"
           UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
@@ -31,80 +32,99 @@ jobs:
               h = {"User-Agent": UA, "X-Requested-With": "XMLHttpRequest", "X-CSRF-TOKEN": tok()}
               return requests.get(BASE + "?" + q, headers=h, timeout=25)
 
-          res = {"A": "未执行", "B": "未执行", "C": "未执行"}
-          r = None
-          html = ""
+          def strip(s):
+              return unescape(re.sub(r"<[^>]+>", "", s)).replace("\xa0", " ").strip()
 
-          print("===== 开始探测 =====")
+          def parse_channel_lines(html):
+              lines = []
+              for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.I | re.S):
+                  tds = re.findall(r"<td[^>]*>(.*?)</td>", row, re.I | re.S)
+                  if len(tds) < 3:
+                      continue
+                  name, url = strip(tds[1]), strip(tds[2])
+                  if not name or not url.startswith("http"):
+                      continue
+                  if "iptv.cqshushu.com" in url:
+                      continue
+                  if not re.search(r"/rtp/|/tsfile/|/udp/|/igmp/|\.m3u8|/live/", url, re.I):
+                      continue
+                  lines.append((name, url))
+              return lines
 
-          # [A] GitHub 出口能否访问站点签名接口
-          try:
-              r = get("t=multicast&province=gd&limit=6&page=1")
-              print("[A] 状态码 =", r.status_code)
-              print("[A] 返回内容 =", r.text[:300].replace("\n", " "))
-              if r.status_code == 403 and "policy_default_denied" in r.text:
-                  res["A"] = "被站点策略拒绝 (403 policy_default_denied)"
-              elif r.status_code == 429:
-                  res["A"] = "被限流 (429)"
-              elif r.status_code == 200:
-                  try:
-                      res["A"] = "放行, status=" + str(r.json().get("status"))
-                      html = r.json().get("html", "")
-                  except Exception:
-                      res["A"] = "放行, 但返回不是 JSON"
-              else:
-                  res["A"] = "其他状态码 " + str(r.status_code)
-          except Exception as e:
-              print("[A] 异常:", repr(e))
-              res["A"] = "网络异常 " + type(e).__name__
+          print("===== 开始探测 v2 =====")
 
-          # [B] 三段式能否走完（列表 -> 详情 -> 频道列表）
-          urls = []
-          if r is not None and r.status_code == 200 and html:
+          # [A] 组播列表接口
+          r = get("t=multicast&province=gd&limit=6&page=1")
+          print("[A] 组播列表状态码 =", r.status_code)
+          html = r.json().get("html", "") if r.status_code == 200 else ""
+          res_a = "放行, status=" + str(r.json().get("status")) if r.status_code == 200 else "被拒 " + str(r.status_code)
+          time.sleep(0.8)
+
+          # [D] 其他三类列表接口是否也放行
+          d_res = []
+          for label, q in [("酒店", "t=hotel&province=gd&limit=6&page=1"),
+                           ("咪咕", "t=migu&limit=6&page=1"),
+                           ("其他", "t=other&limit=6&page=1")]:
               try:
-                  p = re.search(r"gotoIP\('([^']+)'", html)
-                  print("[B] 找到 p_token =", bool(p))
-                  if p:
-                      d = get("p=" + p.group(1) + "&t=multicast")
-                      s = re.search(r"[?&]s=([^&'\"]+)", d.text)
-                      print("[B] 详情页长度 =", len(d.text), " 找到 s_token =", bool(s))
-                      if s:
-                          c = get("s=" + s.group(1) + "&t=multicast&page=1")
-                          ch = c.json().get("html", "") if c.status_code == 200 else ""
-                          urls = re.findall(r"https?://[^\s<>\"']+", ch)
-                          print("[B] 频道页状态码 =", c.status_code, " 提取到地址数 =", len(urls))
-                          res["B"] = "走通, 频道地址 " + str(len(urls)) + " 条"
-                      else:
-                          res["B"] = "详情页未找到 s_token"
-                  else:
-                      res["B"] = "列表页未找到 p_token"
+                  rr = get(q)
+                  st = rr.json().get("status") if rr.status_code == 200 else "-"
+                  d_res.append(label + ":" + str(rr.status_code) + "/" + str(st))
+                  print("[D]", label, rr.status_code, st)
               except Exception as e:
-                  print("[B] 异常:", repr(e))
-                  res["B"] = "解析异常 " + type(e).__name__
-          else:
-              res["B"] = "因 A 未放行而跳过（正常现象）"
+                  d_res.append(label + ":异常")
+                  print("[D]", label, repr(e))
+              time.sleep(0.8)
 
-          # [C] 海外 runner 能否实际拉到流
-          if urls:
-              ok = 0
-              for u in urls[:5]:
-                  try:
-                      t0 = time.time()
-                      rr = requests.get(u, timeout=8, stream=True)
-                      next(rr.iter_content(2048), b"")
-                      print("[C]", rr.status_code, round(time.time() - t0, 2), "s", u[:100])
-                      if rr.status_code == 200:
-                          ok += 1
-                  except Exception as e:
-                      print("[C] FAIL", type(e).__name__, u[:100])
-              res["C"] = "测试 5 条, 成功 " + str(ok) + " 条"
-          else:
-              res["C"] = "无地址可测（正常现象，若 A 被拒）"
+          # [B] 三段式：列表 -> 详情 -> 频道列表，精确解析播放地址列
+          pairs = []
+          try:
+              p = re.search(r"gotoIP\('([^']+)'", html)
+              print("[B] 找到 p_token =", bool(p))
+              if p:
+                  d = get("p=" + p.group(1) + "&t=multicast")
+                  s = re.search(r"[?&]s=([^&'\"]+)", d.text)
+                  print("[B] 详情页长度 =", len(d.text), " 找到 s_token =", bool(s))
+                  if s:
+                      for page in (1, 2):
+                          c = get("s=" + s.group(1) + "&t=multicast&page=" + str(page))
+                          got = parse_channel_lines(c.json().get("html", "")) if c.status_code == 200 else []
+                          print("[B] 频道页 page", page, "状态码", c.status_code, " 有效播放地址", len(got), "条")
+                          pairs.extend(got)
+                          time.sleep(0.8)
+                      seen = set(); uniq = []
+                      for n, u in pairs:
+                          if u not in seen:
+                              seen.add(u); uniq.append((n, u))
+                      pairs = uniq
+              print("[B] 去重后共", len(pairs), "条真实播放地址")
+              print("[B] 前 8 条样例:")
+              for n, u in pairs[:8]:
+                  print("    ", n, "->", u[:110])
+          except Exception as e:
+              print("[B] 异常:", repr(e))
+          res_b = "解析到 " + str(len(pairs)) + " 条真实播放地址"
+
+          # [C] 海外 runner 能否实际拉到流（这次只测真实播放地址）
+          ok = 0; tried = 0
+          for n, u in pairs[:5]:
+              tried += 1
+              try:
+                  t0 = time.time()
+                  rr = requests.get(u, timeout=8, stream=True)
+                  head = next(rr.iter_content(2048), b"")
+                  tag = "TS流" if head[:1] == b"G" else ("m3u8" if b"#EXTM3U" in head[:64] else "其他")
+                  print("[C]", rr.status_code, round(time.time() - t0, 2), "s", tag, u[:100])
+                  if rr.status_code == 200:
+                      ok += 1
+              except Exception as e:
+                  print("[C] FAIL", type(e).__name__, u[:100])
+          res_c = "测试 " + str(tried) + " 条真实播放地址, 成功 " + str(ok) + " 条"
 
           print()
-          print("===== 探测结论（把下面 4 行复制给元宝）=====")
-          print("A 站点列表接口:", res["A"])
-          print("B 详情/频道三段式:", res["B"])
-          print("C 海外拉流:", res["C"])
+          print("===== 探测结论 v2（把下面 5 行复制给元宝）=====")
+          print("A 组播列表接口:", res_a)
+          print("B 真实播放地址:", res_b)
+          print("C 海外拉流:", res_c)
+          print("D 其他类型:", " | ".join(d_res))
           print("===== 结束 =====")
           PY
