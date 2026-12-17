@@ -1,6 +1,11 @@
 name: import-upstream
 # 一次性把上游某个 tag 的源码导入到自己仓库的 iptv-api/ 子目录。
 # 也留作以后升级工具：改 ref 输入框再点一次运行即可。
+#
+# 修复点：actions/checkout 会在 _upstream/ 下留下 .git 目录，
+# 复制时若一起带进 iptv-api/，git add 会把它当成 submodule（160000 gitlink），
+# 仓库里只剩一个指针、点开 404，后续 Verify local iptv-api source 必然失败。
+# 因此：① 复制后删掉嵌套 .git；② 提交前先移除旧的 gitlink 索引条目；③ 校验文件数防"假成功"。
 on:
   workflow_dispatch:
     inputs:
@@ -41,7 +46,13 @@ jobs:
           rm -rf iptv-api
           mkdir -p iptv-api
           cp -a _upstream/. iptv-api/
+          rm -rf iptv-api/.git iptv-api/.gitmodules
           rm -rf _upstream
+          # 关键校验：绝不允许仓库里再出现嵌套 git 仓库
+          if [ -n "$(find iptv-api -name .git -print -quit)" ]; then
+            echo "::error::iptv-api 内仍有嵌套 .git，会变成 submodule"
+            exit 1
+          fi
           echo "===== 导入完成 ====="
           echo "文件数: $(find iptv-api -type f | wc -l)"
           test -f iptv-api/Pipfile
@@ -55,10 +66,20 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 若仓库里此前误加过 submodule 引用，先把它从索引移除，否则 git add 不会展开里面的文件
+          git rm --cached -f iptv-api 2>/dev/null || true
           git add -A iptv-api/
+          changed=$(git diff --cached --name-only | wc -l)
+          echo "本次暂存变更文件数: $changed"
           if git diff --cached --quiet; then
             echo "内容无变化，跳过提交"
           else
+            if [ "$changed" -lt 100 ]; then
+              echo "::error::暂存文件数仅 $changed，疑似又被当成 submodule，终止提交"
+              echo "索引中的 gitlink 条目:"; git ls-files -s | awk '$1==160000'
+              exit 1
+            fi
+            echo "索引中的 gitlink 条目数: $(git ls-files -s | awk '$1==160000{n++} END{print n+0}')"
             git commit -m "chore: import Guovin/iptv-api ${{ inputs.ref }} into iptv-api/"
             git push
           fi
