@@ -1,0 +1,106 @@
+name: probe-iptv-site-v3
+# 仅手动触发，不含任何定时任务
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Run probe v3
+        run: |
+          python - <<'PY'
+          import requests, time, hmac, hashlib, random, string, re
+
+          KEY = "tdSQ4QZEaQPPff7e4wMReKjhnwXecJUxJTdAVDGIql9xR3fIAf"
+          UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+          BASE = "https://iptv.cqshushu.com/index.php"
+          FIXED_S = "JvLqQPX42ip1HvfpMhldaQ"
+
+          def tok():
+              ts = str(int(time.time()))
+              r = "".join(random.choices(string.ascii_lowercase + string.digits, k=20))
+              sig = hmac.new(KEY.encode(), f"{ts}|{r}".encode(), hashlib.sha256).hexdigest()
+              return f"{ts}|{r}|{sig}"
+
+          def head(mode):
+              h = {"User-Agent": UA}
+              if mode == "signed":
+                  h.update({"X-Requested-With": "XMLHttpRequest", "X-CSRF-TOKEN": tok()})
+              return h
+
+          def fetch(url, mode="plain"):
+              try:
+                  r = requests.get(url, headers=head(mode), timeout=25, allow_redirects=True)
+                  looks = ("#EXTM3U" in r.text[:300]) or (",http" in r.text[:4000])
+                  body = r.text[:250].replace("\n", " | ")
+                  summary = f"{r.status_code} 像播放列表={looks} 长度={len(r.content)} 类型={r.headers.get('content-type','-')} 内容={body[:170]}"
+                  return r, summary
+              except Exception as e:
+                  return None, "异常 " + type(e).__name__ + " " + str(e)[:80]
+
+          def signed_get(q):
+              return requests.get(BASE + "?" + q, headers=head("signed"), timeout=25)
+
+          print("===== 开始探测 v3 =====")
+          out = {}
+
+          cases = [
+              ("A", "固定token https txt 普通GET", f"https://iptv.cqshushu.com/index.php?s={FIXED_S}&t=multicast&channels=1&format=txt", "plain"),
+              ("B", "固定token https m3u 普通GET", f"https://iptv.cqshushu.com/index.php?s={FIXED_S}&t=multicast&channels=1&format=m3u", "plain"),
+              ("C", "固定token http  txt 普通GET", f"http://iptv.cqshushu.com/index.php?s={FIXED_S}&t=multicast&channels=1&format=txt", "plain"),
+              ("D", "固定token https txt 带签名头", f"https://iptv.cqshushu.com/index.php?s={FIXED_S}&t=multicast&channels=1&format=txt", "signed"),
+          ]
+          for key, label, url, mode in cases:
+              r, summary = fetch(url, mode)
+              print("[直出]", label, "->", summary)
+              out[key] = summary
+              if r is not None and r.status_code == 200:
+                  print("[格式样例]", label, "前 5 行:")
+                  for ln in r.text.splitlines()[:5]:
+                      print("      ", ln[:140])
+              time.sleep(0.8)
+
+          fresh = ""
+          try:
+              r = signed_get("t=multicast&province=gd&limit=6&page=1")
+              html = r.json().get("html", "") if r.status_code == 200 else ""
+              p = re.search(r"gotoIP\('([^']+)'", html)
+              print("[新鲜token] 列表", r.status_code, " p_token =", bool(p))
+              if p:
+                  d = signed_get("p=" + p.group(1) + "&t=multicast")
+                  m = re.search(r"[?&]s=([^&'\"]+)", d.text)
+                  fresh = m.group(1) if m else ""
+                  print("[新鲜token] 详情", d.status_code, " 新鲜 s_token =", fresh[:50])
+          except Exception as e:
+              print("[新鲜token] 异常:", repr(e))
+          time.sleep(0.8)
+
+          if fresh:
+              u = f"https://iptv.cqshushu.com/index.php?s={fresh}&t=multicast&channels=1&format=txt"
+              r, summary = fetch(u, "plain")
+              print("[直出] E 新鲜token https txt 普通GET ->", summary)
+              out["E"] = summary
+              if r is not None and r.status_code == 200:
+                  print("[格式样例] 新鲜token 前 5 行:")
+                  for ln in r.text.splitlines()[:5]:
+                      print("      ", ln[:140])
+          else:
+              out["E"] = "未取到新鲜 token"
+          out["F"] = f"固定token={FIXED_S} 新鲜token={fresh[:50]} 两者相同={fresh == FIXED_S}"
+
+          print()
+          print("===== 探测结论 v3（把下面 7 行复制给元宝）=====")
+          print("A 固定token https txt 普通GET:", out["A"])
+          print("B 固定token https m3u 普通GET:", out["B"])
+          print("C 固定token http  txt 普通GET:", out["C"])
+          print("D 固定token https txt 带签名头:", out["D"])
+          print("E 新鲜token https txt 普通GET:", out["E"])
+          print("F token稳定性:", out["F"])
+          print("===== 结束 =====")
+          PY
