@@ -1,13 +1,16 @@
 name: daily-subscribe
 # 独立仓库（非 fork），可自由添加定时任务
+# GitHub Actions 的 cron 使用 UTC；北京时间 = UTC + 8
 on:
   schedule:
-    - cron: '17 3 * * *'   # UTC 03:17 = 北京时间 11:17，避开整点
+    - cron: '15 22 * * *'   # UTC 22:15 = 次日北京时间 06:15
+    - cron: '30 9 * * *'    # UTC 09:30 = 北京时间 17:30
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# 与 generate-playlist 同组：两次运行自动排队串行，不会出现"清单没更新就生成"
 concurrency:
   group: daily-subscribe
   cancel-in-progress: false
