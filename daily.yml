@@ -1,0 +1,40 @@
+name: daily-subscribe
+# 独立仓库（非 fork），可自由添加定时任务
+# GitHub Actions 的 cron 使用 UTC；北京时间 = UTC + 8
+on:
+  schedule:
+    - cron: '15 22 * * *'   # UTC 22:15 = 次日北京时间 06:15
+    - cron: '30 9 * * *'    # UTC 09:30 = 北京时间 17:30
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# 与 generate-playlist 同组：两次运行自动排队串行，不会出现"清单没更新就生成"
+concurrency:
+  group: daily-subscribe
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Fetch subscribe list
+        run: python fetch_subscribe.py
+      - name: Commit subscribe.txt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/subscribe.txt
+          if git diff --cached --quiet; then
+            echo "内容无变化，跳过提交"
+          else
+            git commit -m "chore: update subscribe.txt"
+            git push
+          fi
