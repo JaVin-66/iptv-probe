@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-18 13:25:53,https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
+2026-12-18 14:45:40,https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
 
 📺央视频道,#genre#
 
@@ -11,7 +11,6 @@
 
 🌊港·澳·台,#genre#
 翡翠台,https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
-明珠台,https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
 凤凰中文,https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
 凤凰资讯,https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
 凤凰香港,https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
@@ -19,7 +18,8 @@
 TVBS亚洲,https://hrtv.118138.xyz/hr/VFZCU-S6mua0sg.m3u8
 纬来育乐,https://hrtv.118138.xyz/hr/57qs5p2l6IKy5LmQ.m3u8
 Viutv,https://hrtv.118138.xyz/hr/VklVVFY.m3u8
-三立台湾,https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8
+无线新闻,https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
+无线新闻,https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
 三立新闻,https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
 东森综合,https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
 东森电影,https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
