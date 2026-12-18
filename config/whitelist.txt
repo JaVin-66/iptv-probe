@@ -1,0 +1,79 @@
+# 地方频道统一放行测试（按 demo.txt 频道名限定作用域，不影响其他分类）
+# 格式：频道名,关键字   —— 关键字 http 会命中所有 http:// 与 https:// 播放地址
+# 命中后该候选标记 origin=whitelist：不参与测速、不参与质量过滤、始终排该频道结果最前
+# 撤销方法：删除本文件即可；iptv-api/config/whitelist.txt 保持上游默认空模板，无需回滚
+# 验证：log.log 里「频道目录已加载：白名单 69」；result.txt 里出现 ☘️广东频道 / ☘️潮汕频道 分类
+
+[KEYWORDS]
+# ☘️广东频道（50 个）
+广东珠江,http
+广东体育,http
+广东新闻,http
+广东卫视,http
+广东民生,http
+大湾区卫视,http
+广州综合,http
+广州新闻,http
+广州南国都市,http
+深圳都市频道,http
+深圳电视剧频道,http
+深圳少儿,http
+佛山新闻综合频道,http
+佛山城市生活频道,http
+佛山南海,http
+佛山顺德,http
+韶关新闻综合频道,http
+河源综合频道,http
+梅州综合频道,http
+梅州客家生活频道,http
+惠州综合频道,http
+惠州都市生活频道,http
+东莞新闻综合频道,http
+中山综合频道,http
+江门综合频道,http
+阳江综合频道,http
+湛江综合频道,http
+茂名综合频道,http
+肇庆综合频道,http
+清远综合频道,http
+云浮综合频道,http
+珠海综合,http
+乐昌综合频道,http
+南雄综合频道,http
+兴宁综合频道,http
+台山综合频道,http
+开平综合频道,http
+鹤山综合频道,http
+恩平综合频道,http
+阳春综合频道,http
+雷州综合频道,http
+廉江综合频道,http
+吴川综合频道,http
+信宜综合频道,http
+高州综合频道,http
+化州综合频道,http
+四会综合频道,http
+英德综合频道,http
+连州综合频道,http
+罗定综合频道,http
+
+# ☘️潮汕频道（19 个）
+潮州新闻综合频道,http
+潮州民生频道,http
+潮安综合频道,http
+饶平电视台,http
+汕头新闻综合频道,http
+汕头经济生活频道,http
+揭阳新闻综合频道,http
+汕尾新闻综合频道,http
+潮阳电视台,http
+澄海电视台,http
+潮南电视台,http
+南澳电视台,http
+普宁电视台,http
+揭东电视台,http
+惠来电视台,http
+揭西电视台,http
+陆丰电视台,http
+海丰电视台,http
+陆河电视台,http
