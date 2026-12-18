@@ -13,7 +13,7 @@ permissions:
   pages: write
   id-token: write
 
-# 与 daily-subscribe 同组：两次运行自动排队串行，不会出现"清单没更新就生成"
+# 与 daily-subscribe 同组：自动排队串行，不会出现"清单没更新就生成"
 concurrency:
   group: daily-subscribe
   cancel-in-progress: false
@@ -173,10 +173,14 @@ jobs:
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      # 产物名带运行编号：generate-playlist #9 → github-pages-9 / artifact-9
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
           path: output/
+          name: github-pages-${{ github.run_number }}
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_number }}
