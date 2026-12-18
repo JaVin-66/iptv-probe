@@ -3,10 +3,10 @@
 # 例：
 
 # 港澳台IPTV 直播源
-# https://hrtv.118138.xyz/tv_proxy.m3u
+https://hrtv.118138.xyz/tv_proxy.m3u
 
 # 咪咕源 实时更新
-# https://raw.githubusercontent.com/jia070310/lemonTV/refs/heads/main/iptv-fe.m3u
+https://raw.githubusercontent.com/jia070310/lemonTV/refs/heads/main/iptv-fe.m3u
 
 
 
