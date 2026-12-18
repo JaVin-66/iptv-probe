@@ -18,6 +18,11 @@ https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/douyuyqk.m3u
 https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/yylunbo.m3u
 
 
+# suxuang
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+
+
+
 # 想让某些订阅不参与测速、始终排结果最前，可以在下面写 [WHITELIST] 段再列链接：
 # [WHITELIST]
 # 
