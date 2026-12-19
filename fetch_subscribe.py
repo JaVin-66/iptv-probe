@@ -23,8 +23,11 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
 BASE = "https://iptv.cqshushu.com/index.php"
 
 TYPES = ["multicast", "hotel", "migu", "other"]
-MAX_PAGES = 4          # 每类最多翻几页
-MAX_PER_TYPE = 20      # 每类最多保留几条直出链接
+MAX_PAGES = 6          # 每类最多翻几页（原 4；多翻两页，避免地区被前几页挤掉）
+MAX_PER_TYPE = 20      # 每类最多保留几条直出链接（下游测速容量，保持不变）
+MAX_PICK = 40          # 每类内部候选上限，仅用于筛选，不等于请求数
+# 地区保底：类型描述里含这些词的 IP 会被稳定排到前面，保证不被 20 条上限截断
+PRIORITY_KEYWORDS = ("广东", "汕头", "潮州", "揭阳", "汕尾")
 MAX_AGE_HOURS = 48     # 只保留最近 N 小时更新过的
 DELAY = 0.8            # 请求间隔，防 429
 RETRIES = 5
@@ -161,10 +164,12 @@ def main():
                     continue
                 seen_p.add(row["p"])
                 picked.append(row)
-            if len(picked) >= MAX_PER_TYPE:
+            if len(picked) >= MAX_PICK:
                 break
 
-        print(f"  [{t}] 入选 {len(picked)} 个 IP")
+        # 稳定排序：优先地区在前，同组内保持网站原始顺序
+        picked.sort(key=lambda r: 0 if any(k in r["type"] for k in PRIORITY_KEYWORDS) else 1)
+        print(f"  [{t}] 入选 {len(picked)} 个 IP（地区保底已启用）")
         got = 0
         for row in picked:
             if got >= MAX_PER_TYPE:
