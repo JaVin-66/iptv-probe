@@ -1,12 +1,12 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/JaVin-66/iptv-probe/refs/heads/main/output/epg/epg.gz"
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-20 07:32:33
+#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-20 12:24:53
 https://free.ottiptv.cc/mg/608807420.m3u8?userid=9208350858&sign=a34b6515d31573484c63db66f31ebbad1cf3fc6313269a85bfee26263490cd959a5ad1b626e60cae614c597cf825ce8bd0aa89bb3f96e3b7d619223f9fae7e7e0752ecc08513c6a468421814439371e740&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/2201/057/821/202204010054_1626677502161_H169_1080.jpg" group-title="📺央视频道",CCTV-1
 https://free.ottiptv.cc/mg/608807420.m3u8?userid=9208350858&sign=a34b6515d31573484c63db66f31ebbad1cf3fc6313269a85bfee26263490cd959a5ad1b626e60cae614c597cf825ce8bd0aa89bb3f96e3b7d619223f9fae7e7e0752ecc08513c6a468421814439371e740&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv1.png" group-title="📺央视频道",CCTV-1
-https://free.ottiptv.cc/mcp/cctv1.m3u8?userid=9208350858&sign=6e57be178aefd3a6f55f0ffca51bb45fe762be9f62d1e63118da670f7302f0f57be4e1f075e3f8c253f7e643f2627bbfcfae950e6c897f8974ed9a11d2370b7d924308a2101be16fbf24bb7bd3&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv1.m3u8?userid=9208350858&sign=eb45273ec076ce0d40e63de64bac80833b7bcc81f2b97ea5e5d767c683d328b16cadae9a8c0ca7ae68946383d96b27a77b38890dd2360c4a61c480bae53fbcf75759a74f34b177fbaaac7880b9&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv1.png" group-title="📺央视频道",CCTV-1
-https://free.ottiptv.cc/mcp/cctv1av3asfhd.m3u8?userid=9208350858&sign=cfe290cf81dd20b6f0dd66c78dd6c91bf5346dc9894cabca3b1deeea79a2338799f78159b8099dc65c0a4de43ab9703da950ef867006a537257217ad7e1c607aebacc953fc189e987bd183ef6004069ba6b9ca27cf&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv1av3asfhd.m3u8?userid=9208350858&sign=ea81db0b9fa15cf1823efe77b9ba6d3513e6011c3d902d2622c736fd6f067f8bbe1e645ca6012776436727769c56892cf587ecbbe350f20d667ab0bcc426ec1b8d780051b7ece278f8022a0a9aee6b150069f3e440&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV1.png" group-title="📺央视频道",CCTV-1
 http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV1.png" group-title="📺央视频道",CCTV-1
@@ -14,9 +14,9 @@ https://zby.130519.xyz/PLTV/11/224/3221225673/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/346/945/202205311432_1653977575541_H169_1080.jpg" group-title="📺央视频道",CCTV-2
 https://free.ottiptv.cc/mg/631780532.m3u8?userid=9208350858&sign=e1f98e417978db77be5db1d5a01e7bd14e710b89a85009c12ed34de343069340132ce8fe4afa89644def59ed017d22935fb4b28a605b0799faaed1c917eb4f2e75392ec87860b199575e279a1a39fb1748&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv2.png" group-title="📺央视频道",CCTV-2
-https://free.ottiptv.cc/mcp/cctv2.m3u8?userid=9208350858&sign=49995b30de77d27d05e2c0064be098fd672ac28d8f0836326eb9b109fbacd57b88eda329bc162090e89db479a46aad32a8b1aa2b8b745f2ff9c89ef72e6d2048e268073ba787b6514395f95006&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv2.m3u8?userid=9208350858&sign=c2282c3c6ab0a786fce220b7b95332663e01cf40c110e728b3f172ee08927fd970ed5855f5fdc9f413a8ab15e4ea917ff4073238585c98f42fc0d6ccf197edf72cabc9c6300e35060c73eb9c4a&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv2.png" group-title="📺央视频道",CCTV-2
-https://free.ottiptv.cc/mcp/cctv2av3asfhd.m3u8?userid=9208350858&sign=687ecc9f381698b3f7ce979d2fc0bad550bcbbafd3da02ad28bd4e4580230170957b2fa7295c123df2dd7ad40c3b5cb8fa6fac40954732bd774ddca78f15734f81683a30785626ea057f5a2c30fb536502df76bf39&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv2av3asfhd.m3u8?userid=9208350858&sign=7e2aaea14179a6e5d67a82e88e20e297873246bd67399a54b758e318f87fda273116ae66559dbb788d750a3a1edb2696318b775e68e6becba55c22f06308db13bc64576d8ca798b2f7a7a8f240bed394dfc9eb7962&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV2.png" group-title="📺央视频道",CCTV-2
 http://iptv.huuc.edu.cn/hls/cctv2hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV2.png" group-title="📺央视频道",CCTV-2
@@ -24,17 +24,17 @@ https://zby.130519.xyz/PLTV/11/224/3221226122/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/212/864/202204010055_1626679292691_H169_1080.jpg" group-title="📺央视频道",CCTV-3
 https://free.ottiptv.cc/mg/624878271.m3u8?userid=9208350858&sign=ab8159d2ef5f72646e58e11d87a0c787999ca3a1ec58ccfdbd5042f349620737cbbfbf8170664965a9321d25b8bef60f184ea502ce354621e09b888c7eee9e8071e615fdce61ce751de5ed7c7b32acd500&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv3.png" group-title="📺央视频道",CCTV-3
-https://free.ottiptv.cc/mcp/cctv3.m3u8?userid=9208350858&sign=b21daca33f79b279fe207c9b5f0fbc693823100d03a6c22ea8797da8fea9bc8810e954430ca6c2d89ce0619c12e64cc15a1b9118c3f4a13e5a84363794fb6fea082f26cf3004e5aed5630f8a8f&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv3.m3u8?userid=9208350858&sign=3f9650e8d5435a3a339a8e565a08a33ef5b835ed18b561ded02e96be1023705cfe16d7a4c43ce5b30e2220e12e52866069ab189a1e1e29fbc6543fa70a687ae67ae71dbcb29ea0ffc8ca645616&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv3.png" group-title="📺央视频道",CCTV-3
-https://free.ottiptv.cc/mcp/cctv3av3asfhd.m3u8?userid=9208350858&sign=55232c82b1d7ca7fd40aec5989ca977cac1c3c1354c8ca936df2d1da0eba2d3ed718f588d3cfa6c212247089b2e67b3aa26c71221c47c0be3ae94b612a3bdbc3b73f88da58c202eb83491efb7e0b9af24200c9ebc9&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv3av3asfhd.m3u8?userid=9208350858&sign=3b424dfc6e7accb8dea2c2437aab48f0edb688d5da296a336b309d44c24c6ce4b4c1aa07c0b72d50d763532a3739fdafea9caf1269dd2f81de2d76f6ed862964c7d074a2f2425df1ba557a779b00efab0b23efa1a9&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV3.png" group-title="📺央视频道",CCTV-3
 http://iptv.huuc.edu.cn/hls/cctv3hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV3.png" group-title="📺央视频道",CCTV-3
 https://zby.130519.xyz/PLTV/11/224/3221225766/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv4.png" group-title="📺央视频道",CCTV-4
-https://free.ottiptv.cc/mcp/cctv4.m3u8?userid=9208350858&sign=5e147d55b205f2933e41b5fe23986412ec79922039e168a37a9e42d155ec67d4e1521328299dfac279db43495559ac4eafa5597391762682a76572d297b8e0f4ec95fca0ba02f547859621b680&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv4.m3u8?userid=9208350858&sign=83b9d41385addea24fde147775ba33f20a183fa608a9d13656e5c965650c9d0d0e75a45f97fef86bab1c9e31f7a777aa1d399c86b4b4d2f44ec968aec0af6493c53bade75c12a97a1d6dca4c8d&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv4.png" group-title="📺央视频道",CCTV-4
-https://free.ottiptv.cc/mcp/cctv4av3asfhd.m3u8?userid=9208350858&sign=2b537fe037eecce70c6818cafc9b22ea06450f9f92d3a5499a3b47b015d13fd738cbc86807a0b3225f50b21e045a91038573d97e2fed6d505ba0a919975d2deac49ce312cb917d3b93b06f4f8afea9ee00e1586a41&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv4av3asfhd.m3u8?userid=9208350858&sign=978afb6aff440a3baa4dad9a45a9cdc9f9ff35f5542334392a762bc4c221c47cbe158b2b1dbba6538e310100e0ba2dd1ac1f0fa54989870d99c95ab0e0341d3ef2f298ac3f6926e65a9853536c2b8bcbebe9feb88e&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV4.png" group-title="📺央视频道",CCTV-4
 http://iptv.huuc.edu.cn/hls/cctv4hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV4.png" group-title="📺央视频道",CCTV-4
@@ -42,9 +42,9 @@ https://zby.130519.xyz/PLTV/11/224/3221226124/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/516/171/202204010048_1626679645474_H169_1080.jpg" group-title="📺央视频道",CCTV-5
 https://free.ottiptv.cc/mg/641886683.m3u8?userid=9208350858&sign=87f5389962550ef14388ba4161e021043393d20cee2330d2bddc4b125cd0c71d75842d835ecf3f3521e85da0cf68d554a06ea1dca40c50a06ac554a2810b3a679b380f356058f51426980d7364f36f8751&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv5.png" group-title="📺央视频道",CCTV-5
-https://free.ottiptv.cc/mcp/cctv5.m3u8?userid=9208350858&sign=bfc4f1bf2b666e19b820abd761b523d77ec98156f8c722d1cef87cdf7a8c74bd8ab804ff67dd1754206f295dd451693b7659f6f2f8e909fb6b7a356989ccfb4fe4d45a12c300e35c363cac5de6&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv5.m3u8?userid=9208350858&sign=73f8690b296c4d99738c6ce4f9cd5377cecc18055c5727a2fbd5e7883a8e057a26ed2018152136aec7146cd1deb80c0ba0b0055ac5151aa8b6d6d964b5fc2bbc260633b5d032eb17299ca7aae1&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv5.png" group-title="📺央视频道",CCTV-5
-https://free.ottiptv.cc/mcp/cctv5av3asfhd.m3u8?userid=9208350858&sign=23d9c9098fe5f2f3ac16d59e41fc58d5cdaa19dad7bbf788b95977abb17559a5bbc9c71e0fed0af4416c704f5fb28060f3fa1c1b1ef4e4663411bdfdea03b1c8a8d72d12e47d501e42d258fa61ef351162c9067451&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv5av3asfhd.m3u8?userid=9208350858&sign=e91a4c103312a119f691bcba7689cf280bdf92533d9538239699153c1923924c080797db552cd40a875ab7989012db2c117ee78f74f23931baf3248972dc4e8225cbf80077daa5c634af8089eed71fe945db544c21&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV5.png" group-title="📺央视频道",CCTV-5
 http://iptv.huuc.edu.cn/hls/cctv5hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV5.png" group-title="📺央视频道",CCTV-5
@@ -52,15 +52,15 @@ https://zby.130519.xyz/PLTV/11/224/3221225734/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/516/288/202204010048_1626679726956_H169_1080.jpg" group-title="📺央视频道",CCTV-5+
 https://free.ottiptv.cc/mg/641886773.m3u8?userid=9208350858&sign=a75bb3de1a9383aabd99947db6d6b1ebe9422b38bfd8c57e5eedfc80b5b0cad35426907faa86fd7e4d9b8899fc2967f455ae1d3adc182013ad89053aaf08939c4724b38aa472c6d9e34d497ee1c62f99e1&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv5p.png" group-title="📺央视频道",CCTV-5+
-https://free.ottiptv.cc/mcp/cctv5p.m3u8?userid=9208350858&sign=a032e4d50fd4b1c86950312c471de3b67beb6aff69edbe815c9b5fb89b77fdcd17c572043e7577606027dbe5a62669c45c92182188dc04d4d86abe11596828f318ec43ea9e730cdd59aabaf5178b&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv5p.m3u8?userid=9208350858&sign=3ff1ff65d0f310f338b6d2211b64a661f9201e3889fd99f6c6355923011403ce8a40af5d84050c3be933ff406316a654f652c64e0babafef68f27734159e124d97d59aa48ee3e4f90acca6c0a67b&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv5p.png" group-title="📺央视频道",CCTV-5+
-https://free.ottiptv.cc/mcp/cctv5pav3asfhd.m3u8?userid=9208350858&sign=45b10e67bab31b5b387db14e8b961a4528cf792498bb2dba57eaabb61b23acf67f9c1f1afe21aff2dd129cb7aaa02fc7ce3493476780440d18767397e5fdf7f87a7f266376b514f22efd77e009e983267dcf010a569d&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv5pav3asfhd.m3u8?userid=9208350858&sign=8b3fcd865d4cc0fca0d3bd8377be638408446fd9daee402e807c9b3ad9678d26192dcd47b7a116c1293442d8541c6ab9bfc043f332c134ae8d95a1385aa4c86abcbe671b64e6b1447b3914448450d31cdf222400454c&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/212/872/202204010054_1626679942827_H169_1080.jpg" group-title="📺央视频道",CCTV-6
 https://free.ottiptv.cc/mg/624878396.m3u8?userid=9208350858&sign=99959b135d1860fe2400d14af05e7a2f8dd0b86a5d6b8a7bb6d6c43ef4b7d0cba27ddd2fb8be828e58940783739e9f2ea7e64d3a679dc5b905e10b1729a3847eb909ecd649c589b2c6611750c760ae8b40&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv6.png" group-title="📺央视频道",CCTV-6
-https://free.ottiptv.cc/mcp/cctv6.m3u8?userid=9208350858&sign=45fb6289f90c8f4cc409809e73533cc0756930ac2eb1a313760b69f1b74779786ae9fdd31d0c768bf09f481b3a1f2b7e65e3f41c6f1dd29e3b93ee1bbcccf452e8dc8743093d07f962c5e032c9&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv6.m3u8?userid=9208350858&sign=f889211a34b9e602157e8201fe1d3d27a28168b2013c150060e11ab8596a927e08965d64ebc2576210804ef952f601ec0716538955cf86d2e18fdf65cbf39b7c6f29250045866ea43793d16fa7&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv6.png" group-title="📺央视频道",CCTV-6
-https://free.ottiptv.cc/mcp/cctv6av3asfhd.m3u8?userid=9208350858&sign=edfb5bb64f2799c1a91cafaae62c0e951df02495945d01bf0ea2229adc8b3784ef375c686c69c4ad3074975cb6d1d6611297773e06af064b035735604df8e12c0dafddba4c2fe59a39b670991bfb26c352cebb0fcb&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv6av3asfhd.m3u8?userid=9208350858&sign=fbb9be53c90333f0c75be2159651d208f2546ce1d78b95878cde363d509a5f3deaf1161f355a15b7796306e198d026fe878c945b8ea1fa6e2ae02b1cb39fe011ccc37d6ba251709683fb9e6cb08a18560e248c44f3&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV6.png" group-title="📺央视频道",CCTV-6
 http://iptv.huuc.edu.cn/hls/cctv6hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV6.png" group-title="📺央视频道",CCTV-6
@@ -68,9 +68,9 @@ https://zby.130519.xyz/PLTV/11/224/3221225741/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5501/083/622/202204010054_1626680072401_H169_1080.jpg" group-title="📺央视频道",CCTV-7
 https://free.ottiptv.cc/mg/673168121.m3u8?userid=9208350858&sign=ca39cc0eccb5b51262eecdd58966c7bc50d0767895a9063986fc27e2d1042a1945c0fb2b9b66ebb6c9826d1239bf1018b8c46daa44e8a527c63b1286f13dc2e6a1c87c02ae6baf4201383db42287220f00&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv7.png" group-title="📺央视频道",CCTV-7
-https://free.ottiptv.cc/mcp/cctv7.m3u8?userid=9208350858&sign=b20b908c27e8911bb07f21e0b678db9aae95627dcc2e9df77b4371c321ee72de8e2cfafbec4ab55d9c09db0a6af95f01f4a39ebd6818fbfa34a474b636d3d4ffbc6fdc6f39c9adf4756575f2f6&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv7.m3u8?userid=9208350858&sign=ec38fcb5e6e6be98e14e2cd8921a15a2e8b3817e70b3b17fc05cbffd5af53c77d00566aaea9fabdcd75e94f8574d0a84e8cf7f99ecaeaa8ec978910402623c7b48d0bc0d8b4b34da2907fa4c38&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv7.png" group-title="📺央视频道",CCTV-7
-https://free.ottiptv.cc/mcp/cctv7av3asfhd.m3u8?userid=9208350858&sign=84503de45867caa3ad47a0381f8ac75f43b55454f8fd5a2b9513062e39a0e53da9ee1f3b6e85747d21b458a1e5df77e666cd471dbcb4bb809375125e804f483031704ccfe24c9da17678dbfe36f11b32bb3fc81fa9&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv7av3asfhd.m3u8?userid=9208350858&sign=ddf3886e17420945b3ba3deca1e60cf49b66c32806cddd57ccdcc9ce2b874ab83af6c0610ce208916053424d9602b64759c8797e3f157e4c353d9e729c96e7f2581307b867d4f850d70e5147f69555b28a8c72c574&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV7.png" group-title="📺央视频道",CCTV-7
 http://iptv.huuc.edu.cn/hls/cctv7hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV7.png" group-title="📺央视频道",CCTV-7
@@ -78,9 +78,9 @@ https://zby.130519.xyz/PLTV/11/224/3221225701/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/212/868/202204010049_1626677144094_H169_1080.jpg" group-title="📺央视频道",CCTV-8
 https://free.ottiptv.cc/mg/624878356.m3u8?userid=9208350858&sign=eafc5265872d2582a6aabdd17bcd421bcdb30ee2affd42a0c07ce39f3ac9b62d8d1dd29c1cb468373b119adff86290d108c2d1db085487b7f4a4b9fee1f0ddbb063fdcd9bfb49478e99706a5d38faae19e&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv8.png" group-title="📺央视频道",CCTV-8
-https://free.ottiptv.cc/mcp/cctv8.m3u8?userid=9208350858&sign=33a46a73e40a68ecb0812aab5608e0dd49e6e26e841db5c3335cc10aac14bf844078b6e36686197f7a4e13b9efa6bb7498e4fde04c824c3e67c0b668a2267ab487e601a22915810fb01fe611ee&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv8.m3u8?userid=9208350858&sign=85c42c9114a104b6fa7689037b660d4422e518dfcdddea2ece23367ce8a1a8ceaf5f59181c8b28ad177876cd724c4d712a1e821f21caebe18d078f4abbf190670dae7693ebe50846178175b3eb&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv8.png" group-title="📺央视频道",CCTV-8
-https://free.ottiptv.cc/mcp/cctv8av3asfhd.m3u8?userid=9208350858&sign=b2342d0d842154d0c841bb50bcebf5e4885d5846dd5bd97e915bd894eef56d37b828026933f49b4f0262845676e1a6687160a92a7d4e4c3613f88f5e8f43381613e03bc612ff2c4e0a04efe80a6d4134378d63e478&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv8av3asfhd.m3u8?userid=9208350858&sign=ba224c36738f46436ef71e17fc0bfe2bc2ea6085f76e4d50d5a86635efe403e2e3849504a1ebfa77ea85a2edae76c0950de31f4f08bcb17cf5d6098d34f8745e7289c660613c88d300551d4050fe61e2709c6a7f50&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV8.png" group-title="📺央视频道",CCTV-8
 http://iptv.huuc.edu.cn/hls/cctv8hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV8.png" group-title="📺央视频道",CCTV-8
@@ -88,17 +88,17 @@ https://zby.130519.xyz/PLTV/11/224/3221225736/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5501/083/624/202603081600_1772956787370_H169_1080.jpg" group-title="📺央视频道",CCTV-9
 https://free.ottiptv.cc/mg/673168140.m3u8?userid=9208350858&sign=ae492078bf2dfba273ccaef451c78f325e70aade971c8d3d73d59e5649d194a664b58ef381c3986ae076394fc40e7775f86a5e55754965ecf23105dc8e9ab252a611f226fceaed5680e1e32765888b5373&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv9.png" group-title="📺央视频道",CCTV-9
-https://free.ottiptv.cc/mcp/cctv9.m3u8?userid=9208350858&sign=06375c5c2710a41f5b3854a10681e5890ae143335cb0d3a515e6888d18be3e669df0c9550fef69069502500b0815ec6aab0ba72c710ad6f2e9a6efe42c8789833b4f2a78863bb0ecef085ad8c7&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv9.m3u8?userid=9208350858&sign=a7d8697e8163fd0013a2424d1a773edcce94a24dbf37a49986951a613e9ccb8a521d75902ca2fee2be4a926afdeeb96d201c6855837d66210bbb8ab961be05230ac11dcdb73574afac90385a63&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv9.png" group-title="📺央视频道",CCTV-9
-https://free.ottiptv.cc/mcp/cctv9av3asfhd.m3u8?userid=9208350858&sign=149ba69b19ad54ff3b5426df453aff550e52e762af4efe4ab5fd31bd9b82b5a4ff9855678a1ddc1dea4c9844120943c5b91c2c5b400b19b3c419c3d12b3dac82a021eee9d67c589575adf2460b04343b0c079339db&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv9av3asfhd.m3u8?userid=9208350858&sign=fd668f83bbd0eec39e4e8c8ca9d9d1ee4bc413aa4431ba745b98a98d159e512d197bdb61dd37f349a545f19f0f7c63f0f60f6fdfe47cccb58f17d1aa26596934a1767f308ce833aea82acb00e3e217d2c3d966f90b&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV9.png" group-title="📺央视频道",CCTV-9
 http://iptv.huuc.edu.cn/hls/cctv9hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/212/874/202204010054_1626677759168_H169_1080.jpg" group-title="📺央视频道",CCTV-10
 https://free.ottiptv.cc/mg/624878405.m3u8?userid=9208350858&sign=1336fffda3654043aa53e06b7a618f5535bd21fb8a35fc7ca44116af9e5a1d3c4ef47876ad67d295102190cbefd608ac6020569ed5b4e84726641deccc474c8273118bd773259b2ada93aad79b24060b8f&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv10.png" group-title="📺央视频道",CCTV-10
-https://free.ottiptv.cc/mcp/cctv10.m3u8?userid=9208350858&sign=b0fc23058f7114ef8194fbea2dc90a14ca545973f76f00237ed7ed79661a4b0a4086803dbca3fb5779daeb3cee9eddfea820adcca571dd4032d6a30feb0e796fe9ee1ebdbdb0b322e995265d2b99&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv10.m3u8?userid=9208350858&sign=ad34b31eae706e6860b8130bffc8a21c9dc4bb4cf8218ee87d662401f9dae89fd19c4cc5d0f1ae5454957bc1004c1eeabfd27a1f7750a67168f9300c5a06da6c3b3fd24e281610c02aabfe353423&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv10.png" group-title="📺央视频道",CCTV-10
-https://free.ottiptv.cc/mcp/cctv10av3asfhd.m3u8?userid=9208350858&sign=11a943e43c336ba75a05d3e14fe1a6ed609df477fb98fae37b3330fce53bdc82029a4ee010d6b7d8a90868dcfadc0b9cf92e4f7d9cc493b126bab47930ba28c54bd61d410416d71b637c054ede866d1590da03cde1b6&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv10av3asfhd.m3u8?userid=9208350858&sign=c3f202a28c6e7cac689752ccce49ac3507e566f937305ac4ac41d366a2959cdf7935648ccb0b9a57326ef348e68fafea6bb844fa49286eeb12d6583d9d115b0eea8b6e6c700fc25222ebae6833331292248658b6c035&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV10.png" group-title="📺央视频道",CCTV-10
 http://iptv.huuc.edu.cn/hls/cctv10hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV10.png" group-title="📺央视频道",CCTV-10
@@ -106,9 +106,9 @@ https://zby.130519.xyz/PLTV/11/224/3221225743/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/988/610/202204010054_1626677917611_H169_1080.jpg" group-title="📺央视频道",CCTV-11
 https://free.ottiptv.cc/mg/667987558.m3u8?userid=9208350858&sign=b0abca3111536d2cc7d55e8875d336460f6b5342de08cdff57449625330ebac22749b65eaca91ae315ac82b4990817bf9bde1a5bab9a60c9b696752d71e7a548399718dd3aa03664b933415b095b300458&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv11.png" group-title="📺央视频道",CCTV-11
-https://free.ottiptv.cc/mcp/cctv11.m3u8?userid=9208350858&sign=c82e79cd9878a7aa0581a62321c16c74f3566c6565437d7f81227961825500fe4c42b42299790375519d8f066c321f28e9d5471009adfb9acccb0b17c17aefe36dcd5c63fdc72d073678032ab85d&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv11.m3u8?userid=9208350858&sign=6da358b6f94dba7cfea5edac2e6bf459fe5f188ffd74f73527a8e8c9daf3e1b53fbe2a844c7b71cd82e59efe6c0e258bff80ae3059a9a5de67ca5676d0ade9afb847f8403b52fd3f00cd7d1e998d&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv11.png" group-title="📺央视频道",CCTV-11
-https://free.ottiptv.cc/mcp/cctv11av3asfhd.m3u8?userid=9208350858&sign=796b0f3935ab29794f75a895d1e97de605fbe48fb5ce80d546e5fba253c50be6e1bf4d5f0ee966c89fceccd36331ee337d297a4dd05f1d8db5089457caa8fdb53a72ae1b4d45e038b0f88c756b77ef11e717e16d5750&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv11av3asfhd.m3u8?userid=9208350858&sign=be0e9c4aacaf93b6249ecd43852d16d14aeeeba72c7828346d49a534394f919e3ae16af5ba6332df503462492c2c8549d338736a98623670dbbfa75ac2822d37935d5968803b306e1e685f89cbf9fbf0e2664f9683bd&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV11.png" group-title="📺央视频道",CCTV-11
 http://iptv.huuc.edu.cn/hls/cctv11hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV11.png" group-title="📺央视频道",CCTV-11
@@ -116,9 +116,9 @@ https://zby.130519.xyz/PLTV/11/224/3221226101/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5501/083/627/202204010053_1626678104342_H169_1080.jpg" group-title="📺央视频道",CCTV-12
 https://free.ottiptv.cc/mg/673168185.m3u8?userid=9208350858&sign=f9e666ca464bd1ecdce3140ba450aa3cf0ad834d427fd59de463e281d4fd79f98e2883140427740180532897320dce7613417eba3849229171ed532233d54e20b59727c47838aad74ae1a32d72cfa9ad39&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv12.png" group-title="📺央视频道",CCTV-12
-https://free.ottiptv.cc/mcp/cctv12.m3u8?userid=9208350858&sign=da22e833c3f783610f20073038c681fc33a50e5ace029915c3e20f36301744db7a33de9daa3c748fb5c03689a9aa26c63f116b994d58452412beb17940ecc25f87de1726afc6a6c58a76927c36f6&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv12.m3u8?userid=9208350858&sign=e95c8688dd010565ac5f912d79103ac38402814472f7c321e7bb6ce3d044ec02cba63364cc34317d53d9fd1c527d9caae5fbc799dfaaf3dae0b2b73d1e5ba2827ee19aa9d26492b16b25b333faaf&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv12.png" group-title="📺央视频道",CCTV-12
-https://free.ottiptv.cc/mcp/cctv12av3asfhd.m3u8?userid=9208350858&sign=44fda616b420fa39ee395bf2204ae125ee30872919f7f0b42c5a57f3786d462d897c86bbd62f592b0991f97c63d79238c677b79e8f387501666f53ff6e9a062972d4637154f89a5fd125665d9f04ae202c964f3066d1&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv12av3asfhd.m3u8?userid=9208350858&sign=5301d47cfc7d921c09f72065d0e55fba245f2301cb09a06afbb93205b7684c9d28d4669f94f9499a6c0cdd93a5272017ee9e7564950296c3884ad3cb40baa456137ac3dc9d0853dd2ca972e8e1b3c11228c880242285&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV12.png" group-title="📺央视频道",CCTV-12
 http://iptv.huuc.edu.cn/hls/cctv12hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV12.png" group-title="📺央视频道",CCTV-12
@@ -126,9 +126,9 @@ https://zby.130519.xyz/PLTV/11/224/3221226103/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/2202/208/864/202204010051_2202208864_H169_1080.jpg" group-title="📺央视频道",CCTV-13
 https://free.ottiptv.cc/mg/608807423.m3u8?userid=9208350858&sign=501023e88023a1cd863966808832630a7a57c2586da269483ed10a8a9ec595f836e1d08337c29ebeb7e08df6d554ebd91ef3973bab7fd431a170407e01da90dc6311a3bba8f34c4b51d40a3a9c3255c6a2&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv13.png" group-title="📺央视频道",CCTV-13
-https://free.ottiptv.cc/mcp/cctv13.m3u8?userid=9208350858&sign=f7208baa185ea70eb3c3fc6f882ffea028b4dc0eebf4a02d5d3a9713e41549ccd6b10ea4cd7801a99dc514f3a1a4473e3d2b79fa5352cc05b0854cc8a7a4d0ba46cca3ec306673872e0949111f35&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv13.m3u8?userid=9208350858&sign=d26ca7372b916e43910b84499a14af7ebc29320814c3f443461b84ba83b4cdddb4e7a58c6c0840433ea7de8471064059904a2324320740b7aece622c3111260f150eaa22714794d9743d715c47e1&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv13.png" group-title="📺央视频道",CCTV-13
-https://free.ottiptv.cc/mcp/cctv13av3asfhd.m3u8?userid=9208350858&sign=c2bfab879a6069fa061619de3dd930ad06c9944bb73c6a7dec48dba4b28a20dfeea83ff81b09d3b288273d31564b0874f013cf79bd08dd93b0b9a8458cc7f5d7c7104f86b966d14b6fcc86b1576fe8d4881412a6dd68&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv13av3asfhd.m3u8?userid=9208350858&sign=997626f64e2d8303b77189629e8febc0b505859bd65989cd838ed7a46cb8582340db64cfadb83093204940e573d8bc3ad6304fc3701762f394147dd830eed5137dc3ac031ce6d55cef563869773783e4594209240d2c&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV13.png" group-title="📺央视频道",CCTV-13
 http://iptv.huuc.edu.cn/hls/cctv13hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV13.png" group-title="📺央视频道",CCTV-13
@@ -136,9 +136,9 @@ https://zby.130519.xyz/PLTV/11/224/3221226128/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/212/875/202204010054_1626678143105_H169_1080.jpg" group-title="📺央视频道",CCTV-14
 https://free.ottiptv.cc/mg/624878440.m3u8?userid=9208350858&sign=9c4c11de91bc7c1c22020712cb9c36053a50c3472526fdef980f166640e412b47a84fbd2157c837901f96fe4f260c0de2e1417c753994688818c1b497bccbb0490aa4ed9c6021b3ee74205e98b279965e7&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv14.png" group-title="📺央视频道",CCTV-14
-https://free.ottiptv.cc/mcp/cctv14.m3u8?userid=9208350858&sign=6987db95c0a8ee05a6f2e3d9ad0a237a9e318f31dbe96588756b5168972b677919ef20e1ff5abbfd417296307ed66622d637bfec20918fc6284c2ecc086581bb6b6b9eb5129b3def2b244a024935&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv14.m3u8?userid=9208350858&sign=0b37551f44932b94ea99822898f5505d565090cc2110c083e9b2437c433aa6608899c0cc6b9ca25a650d3b93b24ac1b8bba9941aafedec8cc4210dd05f6f4a20f3e2f09737b87008e34a93c1f4e8&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv14.png" group-title="📺央视频道",CCTV-14
-https://free.ottiptv.cc/mcp/cctv14av3asfhd.m3u8?userid=9208350858&sign=f45077681be7d75a0c70f091822f4d403f6be510eccd3ad984ae7eb9cbf19fb214586ab47e1832e625d621dea927e35694aeb8f0a51257e4f4d2dcdf1e3d081678929ebfc9dc3a439086151a47c4dd93ce2bab5df475&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv14av3asfhd.m3u8?userid=9208350858&sign=0607e12f8144ff41375564ab7ae291ec296967e94f122659c7e6c5b4cb8817ccf33cb4052b4bad8e97556b2a5f755e436e69bc95ffb166877d9ebdf6d396acd2d2a7b0505ffbb982801a024cde6116a7bbe446d00f40&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV14.png" group-title="📺央视频道",CCTV-14
 http://iptv.huuc.edu.cn/hls/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV14.png" group-title="📺央视频道",CCTV-14
@@ -146,23 +146,23 @@ https://zby.130519.xyz/PLTV/11/224/3221225738/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5501/083/628/202204010054_1626678239769_H169_1080.jpg" group-title="📺央视频道",CCTV-15
 https://free.ottiptv.cc/mg/673168223.m3u8?userid=9208350858&sign=819782ceb1cb333aea60cd56414ecbbdc0d225dd479dc77cc6e0a80e5b57b9db0f439ad90cbf2647583d15b33d556060ba6b1efde2467bea678e8d31e6a639b93831c299b175b0b45858efaea40e906f77&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv15.png" group-title="📺央视频道",CCTV-15
-https://free.ottiptv.cc/mcp/cctv15.m3u8?userid=9208350858&sign=ab1905c0e44156b71383f02c93d14fcf967132ebd6eb8f9e6d21a4bd03e0f7eb400ae3cef6562cf9af0ae0172fb34f4cc302836037bc059e4244a63754b3d27a99f0a6a2a723c93cd7b467dfa4e2&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv15.m3u8?userid=9208350858&sign=ec37a7658b0cfc139b5e9057f5940b37162b2c3135af9c5495a43af4c5b235b7754fe593c6cf30d37ed91b809f1b734e1f83d9adbb1bc49ab852c90d7318aa416ad4e61a402f2145e07f3da5284d&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv15.png" group-title="📺央视频道",CCTV-15
-https://free.ottiptv.cc/mcp/cctv15av3asfhd.m3u8?userid=9208350858&sign=dea6b44ee7ad082db6c6a6841f5f627e3327b95b5022a59ca188693c6e4597fe6e636f8a21914c132da30b3093252171462ba974b2f05dc514ac2a24e7d013c393fbaff252e139e116c14c85a15e7bc2ea93694f082e&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv15av3asfhd.m3u8?userid=9208350858&sign=830b1fbc6fa60c97ef9a26ac4b3446a4f6d557b48c336dfa84c0c1f92a9b8e401c1448f677f245553a5a94e539334d59a6fa6084b0fbae0b91f80ae2587474dae3dc60362b32690bb0c430aff8725a21969478ed7722&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV15.png" group-title="📺央视频道",CCTV-15
 https://zby.130519.xyz/PLTV/11/224/3221226147/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv16.png" group-title="📺央视频道",CCTV-16
-https://free.ottiptv.cc/mcp/cctv16.m3u8?userid=9208350858&sign=f986bf67816e347841d9558afde048bac1b484714ebdb841160f5b4b9a5c6840a0d5247e7a76d3e7994808aa55eb65185ed9fca288c7b4f92c6145480464fe5a9ac304178f3112507734fd5aa12a&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv16.m3u8?userid=9208350858&sign=76ebcf93c8a46198a470ca69a26627a2c253cf1acb893749dc8ba69e8231a2651841cd058884816b6f9cc24d113623cc1a84af167e492fd9ae2455a617bfa1f7a8a5410a43b6a703dc8e5d6f84e7&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv16.png" group-title="📺央视频道",CCTV-16
-https://free.ottiptv.cc/mcp/cctv16av3asfhd.m3u8?userid=9208350858&sign=06516909d117a1e1309cc96d0237207162e29db1cf0a7662265b6cf30274c69559f512919bb1218df6d40acd0f5f5d4582a13f8bd3c44b3dfd987549ddb90efda4dc38e1fc764e1f3390c538a1ff6ce75f4e7f5ebaff&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv16av3asfhd.m3u8?userid=9208350858&sign=d55cb0fbcc1a251e3a9ca2a0b061b1f2ab0c01e70d8f6a7866af0c2547e5938b37c671c186a945e96c135aaac21eb77224f87df616a4846596d044d38cde0174c68afea6f94f4fb97889d7635b0e2ab512790b8e3d8c&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV16.png" group-title="📺央视频道",CCTV-16
 https://zby.130519.xyz/PLTV/11/224/3221226120/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5501/083/631/202204010052_1626678423944_H169_1080.jpg" group-title="📺央视频道",CCTV-17
 https://free.ottiptv.cc/mg/673168256.m3u8?userid=9208350858&sign=f456820e8ced62e345fb74de65f7a352cd464bc236907cc32721307feac9f47d250eb6a626cb98427c02e3d90fe875633e6d73460ee561c085f7db5e6d4f5ac1a562ec8d2cf0a8991d0e66478a69a0d017&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv17.png" group-title="📺央视频道",CCTV-17
-https://free.ottiptv.cc/mcp/cctv17.m3u8?userid=9208350858&sign=cf62ec7ea0a0744fe670a5638a3ae895bde5f190ca41e4018b28479f07d4450bfc1413db1d3c3461b49ad5a1ec6a7feb6e7571a7fc4d048056039945301747a9c5187fd53461a2b6d03c1cde8d7a&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv17.m3u8?userid=9208350858&sign=3ad5d28458d37ac20860d9e5de61e1f8b77ddde922e86b7583c5df387d9b3a0eb4d090c3b31f0446d65f26c542a5b712f9963fa68c3d52797b85917f2292e0605c26d2b85ff0955b5b9af91cb976&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv17.png" group-title="📺央视频道",CCTV-17
-https://free.ottiptv.cc/mcp/cctv17av3asfhd.m3u8?userid=9208350858&sign=6633758ecb23c985791a2f9cc917266d0af7d62196deea993c0d4a7f187da692c400d02d1fd159f8d1b3246f31c711df3e9b6851265fe504d0392822f39bd9b96c906ec16bedb5621259e94359813250c5ec581d4945&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv17av3asfhd.m3u8?userid=9208350858&sign=c9f9b228c53f6c7661abbd95ea86db2737d5036d7e0019a9593fab74c25d16649b9a4008cf51e3b13f7ec18115f0b99339a89f7bd194b9bdb2fcbe4b405ff4e460c4ee6a62c182978f4903dd0f7c745ee0b9b890b768&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CETV-1" tvg-name="CETV-1" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5910/022/150/202407181432_1721283643483_H169_1080.jpg" group-title="📺央视频道",CETV-1
 https://free.ottiptv.cc/mg/923287154.m3u8?userid=9208350858&sign=fabd74c420c254062cd5552b34697ea83920bf921081f8fff1ef28ab6b2e8d8ab65d0650baf6cd9031ed9a34ddfd48033f24a11becadf5b93bfae11d88a28ef955b3f8307ae0cf253d7ca8249371e56af6&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CETV-1" tvg-name="CETV-1" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CETV1.png" group-title="📺央视频道",CETV-1
@@ -403,14 +403,14 @@ http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
 https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
 #EXTINF:-1 tvg-id="TVBS" tvg-name="TVBS" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS.png" group-title="🌊港·澳·台",TVBS
 https://hrtv.118138.xyz/hr/VFZCUw.m3u8
-#EXTINF:-1 tvg-id="NOW新闻" tvg-name="NOW新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/NOW新闻.png" group-title="🌊港·澳·台",NOW新闻
-https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="NOW新闻" tvg-name="NOW新闻" tvg-logo="https://live.fanmingming.cn/tv/NOWNEWS.png" group-title="🌊港·澳·台",NOW新闻
 http://cdn.163189.xyz/163189/now
+#EXTINF:-1 tvg-id="NOW财经" tvg-name="NOW财经" tvg-logo="https://www.xn--rgv465a.top/tvlogo/NOW财经.png" group-title="🌊港·澳·台",NOW财经
+https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
+#EXTINF:-1 tvg-id="三立iNEWS" tvg-name="三立iNEWS" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三立iNEWS.png" group-title="🌊港·澳·台",三立iNEWS
+https://hrtv.118138.xyz/hr/5LiJ56uLaU5FV1M.m3u8
 #EXTINF:-1 tvg-id="三立新闻" tvg-name="三立新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三立新闻.png" group-title="🌊港·澳·台",三立新闻
 https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
-#EXTINF:-1 tvg-id="东森新闻" tvg-name="东森新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森新闻.png" group-title="🌊港·澳·台",东森新闻
-https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="中天新闻" tvg-name="中天新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中天新闻.png" group-title="🌊港·澳·台",中天新闻
 https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="中天综合" tvg-name="中天综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中天综合.png" group-title="🌊港·澳·台",中天综合
@@ -421,12 +421,26 @@ https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
 https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="台视新闻" tvg-name="台视新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/台视新闻.png" group-title="🌊港·澳·台",台视新闻
 https://hrtv.118138.xyz/hr/5Y-w6KeG5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="台视财经" tvg-name="台视财经" tvg-logo="https://www.xn--rgv465a.top/tvlogo/台视财经.png" group-title="🌊港·澳·台",台视财经
+https://hrtv.118138.xyz/hr/5Y-w6KeG6LSi57uP.m3u8
+#EXTINF:-1 tvg-id="民视新闻" tvg-name="民视新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/民视新闻.png" group-title="🌊港·澳·台",民视新闻
+https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="寰宇新闻" tvg-name="寰宇新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/寰宇新闻.png" group-title="🌊港·澳·台",寰宇新闻
 https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="寰宇新闻台湾" tvg-name="寰宇新闻台湾" tvg-logo="https://www.xn--rgv465a.top/tvlogo/寰宇新闻台湾.png" group-title="🌊港·澳·台",寰宇新闻台湾
+https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
+#EXTINF:-1 tvg-id="年代新闻" tvg-name="年代新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/年代新闻.png" group-title="🌊港·澳·台",年代新闻
+https://hrtv.118138.xyz/hr/5bm05Luj5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="非凡新闻" tvg-name="非凡新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/非凡新闻.png" group-title="🌊港·澳·台",非凡新闻
+https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="非凡商业" tvg-name="非凡商业" tvg-logo="https://www.xn--rgv465a.top/tvlogo/非凡商业.png" group-title="🌊港·澳·台",非凡商业
+https://hrtv.118138.xyz/hr/6Z2e5Yeh5ZWG5Lia.m3u8
 #EXTINF:-1 tvg-id="东森综合" tvg-name="东森综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森综合.png" group-title="🌊港·澳·台",东森综合
 https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
-#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="🌊港·澳·台",无线新闻
-https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
+#EXTINF:-1 tvg-id="爱尔达综合" tvg-name="爱尔达综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/爱尔达综合.png" group-title="🌊港·澳·台",爱尔达综合
+https://hrtv.118138.xyz/hr/54ix5bCU6L6-57u85ZCI.m3u8
+#EXTINF:-1 tvg-id="创世电视" tvg-name="创世电视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/创世电视.png" group-title="🌊港·澳·台",创世电视
+https://hrtv.118138.xyz/hr/5Yib5LiW55S16KeG.m3u8
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/无线新闻.png" group-title="🌊港·澳·台",无线新闻
 http://r.jdshipin.com/CkuBd
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" tvg-logo="https://live.fanmingming.cn/tv/无线新闻台.png" group-title="🌊港·澳·台",无线新闻
@@ -437,18 +451,20 @@ http://php.jdshipin.com:8880/smt.php?id=inews_twn
 http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
 #EXTINF:-1 tvg-id="TVB娱乐新闻" tvg-name="TVB娱乐新闻" tvg-logo="https://live.fanmingming.cn/tv/TVB娱乐新闻台.png" group-title="🌊港·澳·台",TVB娱乐新闻
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
+#EXTINF:-1 tvg-id="靖天资讯" tvg-name="靖天资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/靖天资讯.png" group-title="🌊港·澳·台",靖天资讯
+https://hrtv.118138.xyz/hr/6Z2W5aSp6LWE6K6v.m3u8
+#EXTINF:-1 tvg-id="Mnews" tvg-name="Mnews" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Mnews.png" group-title="🌊港·澳·台",Mnews
+https://hrtv.118138.xyz/hr/TW5ld3M.m3u8
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/翡翠台.png" group-title="🌊港·澳·台",翡翠台
 https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/翡翠台.png" group-title="🌊港·澳·台",翡翠台
+https://hrtv.118138.xyz/hr/6buE6YeR57-h57-g5Y-w.m3u8
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png" group-title="🌊港·澳·台",翡翠台
 http://r.jdshipin.com/qClQf
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png" group-title="🌊港·澳·台",翡翠台
 http://r.jdshipin.com/qrfbg
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png" group-title="🌊港·澳·台",翡翠台
 http://r.jdshipin.com/62WM7
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png" group-title="🌊港·澳·台",翡翠台
-http://r.jdshipin.com/n90gt
-#EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/明珠台.png" group-title="🌊港·澳·台",明珠台
-https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png" group-title="🌊港·澳·台",明珠台
 http://r.jdshipin.com/ZQ4kN
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png" group-title="🌊港·澳·台",明珠台
@@ -457,10 +473,20 @@ http://r.jdshipin.com/jUx8K
 http://cdn9.163189.xyz/smt1.1.php?id=pearl_twn
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://live.fanmingming.cn/tv/明珠台.png" group-title="🌊港·澳·台",明珠台
 http://php.jdshipin.com/TVOD/iptv.php?id=mzt2
+#EXTINF:-1 tvg-id="HOY 76" tvg-name="HOY 76" tvg-logo="https://www.xn--rgv465a.top/tvlogo/HOY 76.png" group-title="🌊港·澳·台",HOY 76
+https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
+#EXTINF:-1 tvg-id="HOY 77" tvg-name="HOY 77" tvg-logo="https://www.xn--rgv465a.top/tvlogo/HOY 77.png" group-title="🌊港·澳·台",HOY 77
+https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8
+#EXTINF:-1 tvg-id="HOY 78" tvg-name="HOY 78" tvg-logo="https://www.xn--rgv465a.top/tvlogo/HOY 78.png" group-title="🌊港·澳·台",HOY 78
+https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
 #EXTINF:-1 tvg-id="HOY 78" tvg-name="HOY 78" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/HOY78.png" group-title="🌊港·澳·台",HOY 78
 http://cdn.163189.xyz/live/hoy/stream.m3u8
+#EXTINF:-1 tvg-id="TVB 北京" tvg-name="TVB 北京" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB 北京.png" group-title="🌊港·澳·台",TVB 北京
+https://hrtv.118138.xyz/hr/VFZCIOWMl-S6rA.m3u8
 #EXTINF:-1 tvg-id="TVB 奖门人" tvg-name="TVB 奖门人" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB 奖门人.png" group-title="🌊港·澳·台",TVB 奖门人
 https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
+#EXTINF:-1 tvg-id="TVB 星河粤" tvg-name="TVB 星河粤" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB 星河粤.png" group-title="🌊港·澳·台",TVB 星河粤
+https://hrtv.118138.xyz/hr/VFZCIOaYn-aysw.m3u8
 #EXTINF:-1 tvg-id="TVB 星河粤" tvg-name="TVB 星河粤" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/TVB星河.png" group-title="🌊港·澳·台",TVB 星河粤
 http://r.jdshipin.com/sXuuD
 #EXTINF:-1 tvg-id="TVB 星河粤" tvg-name="TVB 星河粤" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/TVB星河.png" group-title="🌊港·澳·台",TVB 星河粤
@@ -469,6 +495,20 @@ http://r.jdshipin.com/Voac4
 http://php.jdshipin.com:8880/smt.php?id=Xinhe
 #EXTINF:-1 tvg-id="TVB 星河粤" tvg-name="TVB 星河粤" tvg-logo="https://live.fanmingming.cn/tv/TVB星河.png" group-title="🌊港·澳·台",TVB 星河粤
 http://php.jdshipin.com/TVOD/iptv.php?id=xinghe
+#EXTINF:-1 tvg-id="TVBE" tvg-name="TVBE" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBE.png" group-title="🌊港·澳·台",TVBE
+https://hrtv.118138.xyz/hr/VFZCRQ.m3u8
+#EXTINF:-1 tvg-id="TVB剧场" tvg-name="TVB剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB剧场.png" group-title="🌊港·澳·台",TVB剧场
+https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
+#EXTINF:-1 tvg-id="TVB识叹" tvg-name="TVB识叹" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB识叹.png" group-title="🌊港·澳·台",TVB识叹
+https://hrtv.118138.xyz/hr/VFZC6K-G5Y-5.m3u8
+#EXTINF:-1 tvg-id="TVB识食" tvg-name="TVB识食" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB识食.png" group-title="🌊港·澳·台",TVB识食
+https://hrtv.118138.xyz/hr/VFZC6K-G6aOf.m3u8
+#EXTINF:-1 tvg-id="TVB亚洲剧集" tvg-name="TVB亚洲剧集" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB亚洲剧集.png" group-title="🌊港·澳·台",TVB亚洲剧集
+https://hrtv.118138.xyz/hr/VFZC5Lqa5rSy5Ymn6ZuG.m3u8
+#EXTINF:-1 tvg-id="TVB剧集台" tvg-name="TVB剧集台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB剧集台.png" group-title="🌊港·澳·台",TVB剧集台
+https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8
+#EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/VIUTV.png" group-title="🌊港·澳·台",VIUTV
+https://hrtv.118138.xyz/hr/VklVVFY.m3u8
 #EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/ViuTV.png" group-title="🌊港·澳·台",VIUTV
 http://r.jdshipin.com/vSJvl
 #EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/ViuTV.png" group-title="🌊港·澳·台",VIUTV
@@ -477,30 +517,56 @@ http://r.jdshipin.com/TcKr2
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 #EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" tvg-logo="https://live.fanmingming.cn/tv/VIUTV.png" group-title="🌊港·澳·台",VIUTV
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
+#EXTINF:-1 tvg-id="VIUTV6" tvg-name="VIUTV6" tvg-logo="https://www.xn--rgv465a.top/tvlogo/VIUTV6.png" group-title="🌊港·澳·台",VIUTV6
+https://hrtv.118138.xyz/hr/VklVVFY2.m3u8
 #EXTINF:-1 tvg-id="RHK31" tvg-name="RHK31" tvg-logo="https://www.xn--rgv465a.top/tvlogo/RHK31.png" group-title="🌊港·澳·台",RHK31
 https://hrtv.118138.xyz/hr/UkhLMzE.m3u8
 #EXTINF:-1 tvg-id="RHK31" tvg-name="RHK31" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/RTHK31.png" group-title="🌊港·澳·台",RHK31
 https://cdn5.163189.xyz/live/rthk31/stream.m3u8
 #EXTINF:-1 tvg-id="RHK31" tvg-name="RHK31" tvg-logo="https://live.fanmingming.cn/tv/RTHK31.png" group-title="🌊港·澳·台",RHK31
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31
+#EXTINF:-1 tvg-id="三立台湾" tvg-name="三立台湾" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三立台湾.png" group-title="🌊港·澳·台",三立台湾
+https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8
 #EXTINF:-1 tvg-id="东森电影" tvg-name="东森电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森电影.png" group-title="🌊港·澳·台",东森电影
 https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
+#EXTINF:-1 tvg-id="东森洋片" tvg-name="东森洋片" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森洋片.png" group-title="🌊港·澳·台",东森洋片
+https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
 #EXTINF:-1 tvg-id="中天娱乐" tvg-name="中天娱乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中天娱乐.png" group-title="🌊港·澳·台",中天娱乐
 https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
 #EXTINF:-1 tvg-id="中视" tvg-name="中视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中视.png" group-title="🌊港·澳·台",中视
 https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
+#EXTINF:-1 tvg-id="华视" tvg-name="华视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/华视.png" group-title="🌊港·澳·台",华视
+https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
+#EXTINF:-1 tvg-id="台视" tvg-name="台视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/台视.png" group-title="🌊港·澳·台",台视
+https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
 #EXTINF:-1 tvg-id="壹电视" tvg-name="壹电视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/壹电视.png" group-title="🌊港·澳·台",壹电视
 https://hrtv.118138.xyz/hr/5aO555S16KeG.m3u8
-#EXTINF:-1 tvg-id="壹电视电影" tvg-name="壹电视电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/壹电视电影.png" group-title="🌊港·澳·台",壹电视电影
-https://hrtv.118138.xyz/hr/5aO555S16KeG55S15b2x.m3u8
+#EXTINF:-1 tvg-id="民视" tvg-name="民视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/民视.png" group-title="🌊港·澳·台",民视
+https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
+#EXTINF:-1 tvg-id="民视台湾" tvg-name="民视台湾" tvg-logo="https://www.xn--rgv465a.top/tvlogo/民视台湾.png" group-title="🌊港·澳·台",民视台湾
+https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
+#EXTINF:-1 tvg-id="民视旅游" tvg-name="民视旅游" tvg-logo="https://www.xn--rgv465a.top/tvlogo/民视旅游.png" group-title="🌊港·澳·台",民视旅游
+https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8
+#EXTINF:-1 tvg-id="民视第一台" tvg-name="民视第一台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/民视第一台.png" group-title="🌊港·澳·台",民视第一台
+https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
 #EXTINF:-1 tvg-id="民视影剧" tvg-name="民视影剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/民视影剧.png" group-title="🌊港·澳·台",民视影剧
 https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
+#EXTINF:-1 tvg-id="爱尔达影剧" tvg-name="爱尔达影剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/爱尔达影剧.png" group-title="🌊港·澳·台",爱尔达影剧
+https://hrtv.118138.xyz/hr/54ix5bCU6L6-5b2x5Ymn.m3u8
 #EXTINF:-1 tvg-id="爱尔达日华" tvg-name="爱尔达日华" tvg-logo="https://www.xn--rgv465a.top/tvlogo/爱尔达日华.png" group-title="🌊港·澳·台",爱尔达日华
 https://hrtv.118138.xyz/hr/54ix5bCU6L6-5pel5Y2O.m3u8
 #EXTINF:-1 tvg-id="纬来电影" tvg-name="纬来电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/纬来电影.png" group-title="🌊港·澳·台",纬来电影
 https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
+#EXTINF:-1 tvg-id="靖天映画" tvg-name="靖天映画" tvg-logo="https://www.xn--rgv465a.top/tvlogo/靖天映画.png" group-title="🌊港·澳·台",靖天映画
+https://hrtv.118138.xyz/hr/6Z2W5aSp5pig55S7.m3u8
+#EXTINF:-1 tvg-id="靖天电影" tvg-name="靖天电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/靖天电影.png" group-title="🌊港·澳·台",靖天电影
+https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
+#EXTINF:-1 tvg-id="靖天国际" tvg-name="靖天国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/靖天国际.png" group-title="🌊港·澳·台",靖天国际
+https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8
 #EXTINF:-1 tvg-id="天映电影" tvg-name="天映电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映电影.png" group-title="🌊港·澳·台",天映电影
 https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8
+#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映经典.png" group-title="🌊港·澳·台",天映经典
+https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
 #EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://live.fanmingming.cn/tv/天映经典.png" group-title="🌊港·澳·台",天映经典
 http://php.jdshipin.com:8880/smt.php?id=Celestial2
 #EXTINF:-1 tvg-id="龙华偶像" tvg-name="龙华偶像" tvg-logo="https://www.xn--rgv465a.top/tvlogo/龙华偶像.png" group-title="🌊港·澳·台",龙华偶像
@@ -515,20 +581,30 @@ https://cdn8.163189.xyz/live/lhxj/stream.m3u8
 https://hrtv.118138.xyz/hr/6b6Z5Y2O55S15b2x.m3u8
 #EXTINF:-1 tvg-id="龙华电影" tvg-name="龙华电影" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/LTV1.png" group-title="🌊港·澳·台",龙华电影
 https://cdn8.163189.xyz/live/lhdy/stream.m3u8
+#EXTINF:-1 tvg-id="龙祥时代" tvg-name="龙祥时代" tvg-logo="https://www.xn--rgv465a.top/tvlogo/龙祥时代.png" group-title="🌊港·澳·台",龙祥时代
+https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
+#EXTINF:-1 tvg-id="八大戏剧" tvg-name="八大戏剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/八大戏剧.png" group-title="🌊港·澳·台",八大戏剧
+https://hrtv.118138.xyz/hr/5YWr5aSn5oiP5Ymn.m3u8
 #EXTINF:-1 tvg-id="八大第一台" tvg-name="八大第一台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/八大第一台.png" group-title="🌊港·澳·台",八大第一台
 https://hrtv.118138.xyz/hr/5YWr5aSn56ys5LiA5Y-w.m3u8
+#EXTINF:-1 tvg-id="八大综合" tvg-name="八大综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/八大综合.png" group-title="🌊港·澳·台",八大综合
+https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
+#EXTINF:-1 tvg-id="中国电影" tvg-name="中国电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中国电影.png" group-title="🌊港·澳·台",中国电影
+https://hrtv.118138.xyz/hr/5Lit5Zu955S15b2x.m3u8
 #EXTINF:-1 tvg-id="NOW星影粤" tvg-name="NOW星影粤" tvg-logo="https://www.xn--rgv465a.top/tvlogo/NOW星影粤.png" group-title="🌊港·澳·台",NOW星影粤
 https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
 #EXTINF:-1 tvg-id="NOW爆谷粤" tvg-name="NOW爆谷粤" tvg-logo="https://www.xn--rgv465a.top/tvlogo/NOW爆谷粤.png" group-title="🌊港·澳·台",NOW爆谷粤
 https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
+#EXTINF:-1 tvg-id="美食星球" tvg-name="美食星球" tvg-logo="https://www.xn--rgv465a.top/tvlogo/美食星球.png" group-title="🌊港·澳·台",美食星球
+https://hrtv.118138.xyz/hr/576O6aOf5pif55CD.m3u8
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/香港卫视.png" group-title="🌊港·澳·台",香港卫视
 http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/516/171/202204010048_1626679645474_H169_1080.jpg" group-title="🏀体育频道",CCTV-5
 https://free.ottiptv.cc/mg/641886683.m3u8?userid=9208350858&sign=87f5389962550ef14388ba4161e021043393d20cee2330d2bddc4b125cd0c71d75842d835ecf3f3521e85da0cf68d554a06ea1dca40c50a06ac554a2810b3a679b380f356058f51426980d7364f36f8751&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv5.png" group-title="🏀体育频道",CCTV-5
-https://free.ottiptv.cc/mcp/cctv5.m3u8?userid=9208350858&sign=bfc4f1bf2b666e19b820abd761b523d77ec98156f8c722d1cef87cdf7a8c74bd8ab804ff67dd1754206f295dd451693b7659f6f2f8e909fb6b7a356989ccfb4fe4d45a12c300e35c363cac5de6&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv5.m3u8?userid=9208350858&sign=73f8690b296c4d99738c6ce4f9cd5377cecc18055c5727a2fbd5e7883a8e057a26ed2018152136aec7146cd1deb80c0ba0b0055ac5151aa8b6d6d964b5fc2bbc260633b5d032eb17299ca7aae1&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv5.png" group-title="🏀体育频道",CCTV-5
-https://free.ottiptv.cc/mcp/cctv5av3asfhd.m3u8?userid=9208350858&sign=23d9c9098fe5f2f3ac16d59e41fc58d5cdaa19dad7bbf788b95977abb17559a5bbc9c71e0fed0af4416c704f5fb28060f3fa1c1b1ef4e4663411bdfdea03b1c8a8d72d12e47d501e42d258fa61ef351162c9067451&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv5av3asfhd.m3u8?userid=9208350858&sign=e91a4c103312a119f691bcba7689cf280bdf92533d9538239699153c1923924c080797db552cd40a875ab7989012db2c117ee78f74f23931baf3248972dc4e8225cbf80077daa5c634af8089eed71fe945db544c21&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV5.png" group-title="🏀体育频道",CCTV-5
 http://iptv.huuc.edu.cn/hls/cctv5hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV5.png" group-title="🏀体育频道",CCTV-5
@@ -536,15 +612,15 @@ https://zby.130519.xyz/PLTV/11/224/3221225734/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/516/288/202204010048_1626679726956_H169_1080.jpg" group-title="🏀体育频道",CCTV-5+
 https://free.ottiptv.cc/mg/641886773.m3u8?userid=9208350858&sign=a75bb3de1a9383aabd99947db6d6b1ebe9422b38bfd8c57e5eedfc80b5b0cad35426907faa86fd7e4d9b8899fc2967f455ae1d3adc182013ad89053aaf08939c4724b38aa472c6d9e34d497ee1c62f99e1&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv5p.png" group-title="🏀体育频道",CCTV-5+
-https://free.ottiptv.cc/mcp/cctv5p.m3u8?userid=9208350858&sign=a032e4d50fd4b1c86950312c471de3b67beb6aff69edbe815c9b5fb89b77fdcd17c572043e7577606027dbe5a62669c45c92182188dc04d4d86abe11596828f318ec43ea9e730cdd59aabaf5178b&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv5p.m3u8?userid=9208350858&sign=3ff1ff65d0f310f338b6d2211b64a661f9201e3889fd99f6c6355923011403ce8a40af5d84050c3be933ff406316a654f652c64e0babafef68f27734159e124d97d59aa48ee3e4f90acca6c0a67b&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv5p.png" group-title="🏀体育频道",CCTV-5+
-https://free.ottiptv.cc/mcp/cctv5pav3asfhd.m3u8?userid=9208350858&sign=45b10e67bab31b5b387db14e8b961a4528cf792498bb2dba57eaabb61b23acf67f9c1f1afe21aff2dd129cb7aaa02fc7ce3493476780440d18767397e5fdf7f87a7f266376b514f22efd77e009e983267dcf010a569d&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mcp/cctv5pav3asfhd.m3u8?userid=9208350858&sign=8b3fcd865d4cc0fca0d3bd8377be638408446fd9daee402e807c9b3ad9678d26192dcd47b7a116c1293442d8541c6ab9bfc043f332c134ae8d95a1385aa4c86abcbe671b64e6b1447b3914448450d31cdf222400454c&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/广东体育.png" group-title="🏀体育频道",广东体育
 http://r.jdshipin.com/LiYdg
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://live.fanmingming.cn/tv/广东体育.png" group-title="🏀体育频道",广东体育
 http://cdn2.163189.xyz/live/gdty/stream.m3u8
 #EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/五星体育.png" group-title="🏀体育频道",五星体育
-https://free.ottiptv.cc/other/wxty.m3u8?userid=9208350858&sign=5b549a15805e712be129650166eae3a1b93d5b2cc51a0bd813a385c77fb56688564e5edeade7f9a65801df072e7139c094d5d7a0425b25fa777b2894ece1d23274fd82033cdf0cbcae74124e&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/other/wxty.m3u8?userid=9208350858&sign=30798353cfa4e2b02d6c14517dd259c414ed13cfaf7daa6e094c613e86c74af7bc2641e7da726a6d945dd02d23d8e3a2e6768eb76a54af0a7ff2b7f8ee34713c918d63614a9cf85b6e3f33d4&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/五星体育.png" group-title="🏀体育频道",五星体育
 https://zby.130519.xyz/PLTV/11/224/3221225732/index.m3u8
 #EXTINF:-1 tvg-id="睛彩篮球" tvg-name="睛彩篮球" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/睛彩篮球.png" group-title="🏀体育频道",睛彩篮球
