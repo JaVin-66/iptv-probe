@@ -1,0 +1,44 @@
+name: probe-external-search
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe external source sites
+        run: |
+          pip install --quiet requests
+          python - <<'PY'
+          import re
+          import requests
+
+          UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+          targets = [
+              ("A 关键字在线搜索 foodie", "http://www.foodieguide.com/iptvsearch/?s=%E6%B1%95%E5%A4%B4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88"),
+              ("B 组播/酒店 foodie hoteliptv", "http://www.foodieguide.com/iptvsearch/hoteliptv.php"),
+              ("C FOFA 广东结果页", "https://fofa.info/result?qbase64=ImlwdHYvbGl2ZS96aF9jbi5qcyIgJiYgY291bnRyeT0iQ04iICYmIHJlZ2lvbj0iR3Vhbmdkb25nIg%3D%3D"),
+              ("D ZoomEye 广东", "https://www.zoomeye.org/searchResult?q=%2Fiptv%2Flive%2Fzh_cn.js%20%2Bcountry%3A%22CN%22%20%2Bsubdivisions%3A%22guangdong%22"),
+              ("E 组播地区表 GitHub", "https://raw.githubusercontent.com/xisohi/IPTV-Multicast-source/main/README.md"),
+              ("F 对照组 cqshushu", "https://iptv.cqshushu.com/index.php"),
+          ]
+          marks = ["About 0 results", "访问异常", "禁止访问", "资源访问每天限制",
+                   "policy_default_denied", "iptv/live", "qbase64", "汕头", "CCTV",
+                   "Origin is unreachable"]
+
+          print("===== 外部源站点可达性探测（GitHub runner 出口）=====")
+          for name, url in targets:
+              try:
+                  r = requests.get(url, headers={"User-Agent": UA}, timeout=20, allow_redirects=True)
+                  text = r.text
+                  hit = [m for m in marks if m in text]
+                  port_urls = len(set(re.findall(r"https?://[\w\.-]+:\d+", text)))
+                  print(f"[{name}] status={r.status_code} len={len(r.content)} 带端口URL数={port_urls}")
+                  print(f"    final={r.url[:120]}")
+                  print(f"    命中标记={hit}")
+                  print(f"    开头={text[:180].replace(chr(10), ' ')!r}")
+              except Exception as e:
+                  print(f"[{name}] 异常 {type(e).__name__}: {str(e)[:160]}")
+          print("===== 结束（把上面 6 段发回给元宝）=====")
+          PY
