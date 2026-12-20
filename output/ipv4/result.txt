@@ -1,15 +1,12 @@
 🕘️更新时间,#genre#
-2026-12-20 18:34:10,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+2026-12-20 19:33:53,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 
 📺央视频道,#genre#
 
 📡卫视频道,#genre#
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+东方卫视,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
 东方卫视,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-海南卫视,http://120.76.248.139/live/bfgd/4200000473.m3u8
-江苏卫视,http://8.138.7.223/tv/jsws4k.php
-内蒙古卫视,http://120.76.248.139/live/bfgd/4200000110.m3u8
-延边卫视,http://120.76.248.139/live/bfgd/4200000117.m3u8
 大湾区卫视,https://free.ottiptv.cc/mg/608917627.m3u8?userid=9208350858&sign=02f35d612e21b2a797be7dd42979b1597379a9ca6c9a70a12326ed2a95abd09c598ee55d403fc453b1e92463a402d3e41d798493da8781f19982608d8f9cb69bf4f746a4a4ed76538045c57d122aff2ab9&auth_token=f43aae1c257f3b6d21f114b09524e343
 大湾区卫视,http://t.061899.xyz/tl/tl.php?id=dwqws
 大湾区卫视,http://148.135.93.213/live.php?id=大湾区卫视
@@ -44,9 +41,10 @@
 ⛰️潮汕频道,#genre#
 
 🌊港·澳·台,#genre#
+凤凰中文,http://101.35.240.114:88/phenix.php?id=fhzw
 凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
-凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
 凤凰香港,http://101.35.240.114:88/phenix.php?id=fhhk
+凤凰资讯,http://101.35.240.114:88/phenix.php?id=fhzx
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 TVBS新闻,http://61.221.215.25:8800/hls/9/index.m3u8
 台视新闻,http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
