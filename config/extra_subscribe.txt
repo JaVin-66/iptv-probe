@@ -6,8 +6,6 @@
 https://hrtv.118138.xyz/tv_proxy.m3u
 
 
-# 肥羊IPTV
-https://free.ottiptv.cc/iptv.m3u?userid=9208350858&sign=41cc43368aa03ebb8788726eceb47e0406fa50f896cd0e56d5750769a492ff90ed34c2e6e9b3f053b5f958faf683a5826ebad07f23926ef8dbd18bf08e4149a4dde9e2cfeb6dac&auth_token=f43aae1c257f3b6d21f114b09524e343
 # 哔哩哔哩生活
 https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/bililive.m3u
 # 虎牙一起看
@@ -26,6 +24,10 @@ https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 # 广东广州组播 广东电信
 https://blog.cqshushu.com?multicast_iptv_download=1&s=ETvcQhDtShpGFmZBBFMloZiqEGlhSI-OmK4QtA82Zo0&format=m3u
 https://blog.cqshushu.com?multicast_iptv_download=1&s=3a_quhkEh7QcFf_6BwzZSAr4ebB2HXYuprv3qfcOk5g&format=m3u
+
+# lwr851/iptv
+https://gitee.com/lwr851/live/raw/master/iptv.m3u
+
 
 # 想让某些订阅不参与测速、始终排结果最前，可以在下面写 [WHITELIST] 段再列链接：
 # [WHITELIST]
