@@ -28,7 +28,7 @@ MAX_PER_TYPE = 20      # 每类最多保留几条直出链接（下游测速容�
 MAX_PICK = 40          # 每类内部候选上限，仅用于筛选，不等于请求数
 # 地区保底：类型描述里含这些词的 IP 会被稳定排到前面，保证不被 20 条上限截断
 PRIORITY_KEYWORDS = ("广东", "汕头", "潮州", "揭阳", "汕尾")
-MAX_AGE_HOURS = 48     # 只保留最近 N 小时更新过的
+MAX_AGE_HOURS = 96     # 只保留最近 N 小时更新过的
 DELAY = 0.8            # 请求间隔，防 429
 RETRIES = 5
 OUT_FILE = "config/subscribe.txt"
