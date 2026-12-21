@@ -1,62 +1,94 @@
 # 由 daily-subscribe 自动生成，请勿手动编辑
 # 来源：IPTV神器Pro 直出接口（频道名,播放地址）
-# 更新时间：2026-12-19 18:05:04（北京时间）
-# 本轮收录：28 条
+# 更新时间：2026-12-21 18:10:05（北京时间）
+# 本轮收录：44 条
 # 说明：# 开头的注释行会被 iptv-api 忽略，仅用于人工阅读；紧随其后的一行才是订阅地址
 
-# [组播] 广东广州组播 广东电信 | 14.95.131.99 | 存活1天 | 更新 2026-12-19 17:29:02
-https://iptv.cqshushu.com/index.php?s=yswS6PVthJNEDdlNjEumuw&t=multicast&channels=1&format=txt
-# [组播] 广东广州组播 广东电信 | 113.122.146.227 | 存活2天 | 更新 2026-12-19 16:24:50
-https://iptv.cqshushu.com/index.php?s=JvLqQPX42ip1HvfpMhldaQ&t=multicast&channels=1&format=txt
-# [组播] 陕西西安组播 陕西电信 | 222.223.103.18 | 新上线 | 更新 2026-12-19 17:39:35
-https://iptv.cqshushu.com/index.php?s=v29s2bpwcDnN50l0rzvZiQ&t=multicast&channels=1&format=txt
-# [组播] 河南信阳组播 河南联通 | 115.79.37.153 | 新上线 | 更新 2026-12-19 18:04:14
-https://iptv.cqshushu.com/index.php?s=dQ9UqyNgr4I6kJ98VLUcyw&t=multicast&channels=1&format=txt
-# [组播] 北京组播 北京联通 | 123.50.129.159 | 新上线 | 更新 2026-12-19 18:03:09
-https://iptv.cqshushu.com/index.php?s=WyDHWaoFiQXAnK-oMrf1Fw&t=multicast&channels=1&format=txt
-# [组播] 河南安阳组播 河南联通 | 42.151.26.163 | 新上线 | 更新 2026-12-19 17:27:56
-https://iptv.cqshushu.com/index.php?s=0_gDYQYlE8OUv78am-Me7g&t=multicast&channels=1&format=txt
-# [组播] 天津组播 天津联通 | 117.254.47.27 | 新上线 | 更新 2026-12-19 17:57:06
-https://iptv.cqshushu.com/index.php?s=r3uxuPfzxM4WAiDiymVzIA&t=multicast&channels=1&format=txt
-# [组播] 天津组播 天津联通 | 117.243.45.251 | 新上线 | 更新 2026-12-19 17:40:33
-https://iptv.cqshushu.com/index.php?s=TrjXpfJ1V50elBcqyDgjXw&t=multicast&channels=1&format=txt
-# [组播] 四川成都组播 四川电信 | 171.17.211.39 | 新上线 | 更新 2026-12-19 18:02:42
-https://iptv.cqshushu.com/index.php?s=2XY6U0ua9LiF16J1oIJFng&t=multicast&channels=1&format=txt
-# [组播] 四川成都组播 四川电信 | 171.118.234.95 | 新上线 | 更新 2026-12-19 18:02:08
-https://iptv.cqshushu.com/index.php?s=S033ivpvXg-6yZeNAbf-EA&t=multicast&channels=1&format=txt
-# [组播] 四川成都组播 四川电信 | 171.164.238.132 | 新上线 | 更新 2026-12-19 18:01:34
-https://iptv.cqshushu.com/index.php?s=US23SruUYDxtVYUaqaWX1g&t=multicast&channels=1&format=txt
-# [组播] 四川成都组播 四川电信 | 171.76.215.205 | 新上线 | 更新 2026-12-19 18:00:59
-https://iptv.cqshushu.com/index.php?s=7DdnWxkxgGvQRC6arNL7rA&t=multicast&channels=1&format=txt
-# [组播] 四川成都组播 四川电信 | 171.113.215.35 | 新上线 | 更新 2026-12-19 17:49:17
-https://iptv.cqshushu.com/index.php?s=1bxmI0-tSvzLTsqlpU8caA&t=multicast&channels=1&format=txt
-# [组播] 四川成都组播 四川电信 | 171.143.129.190 | 新上线 | 更新 2026-12-19 17:42:13
-https://iptv.cqshushu.com/index.php?s=lepj8QP-Ufjvx_bKaP02iw&t=multicast&channels=1&format=txt
-# [组播] 四川成都组播 四川电信 | 171.204.147.128 | 新上线 | 更新 2026-12-19 16:41:13
-https://iptv.cqshushu.com/index.php?s=AtVV3Dy-1il93YlDmytYeA&t=multicast&channels=1&format=txt
-# [组播] 四川成都组播 四川电信 | 171.72.217.253 | 新上线 | 更新 2026-12-19 16:27:00
-https://iptv.cqshushu.com/index.php?s=2rBPeKUI1yVB9OwsPMX4GQ&t=multicast&channels=1&format=txt
-# [组播] 四川成都组播 四川电信 | 171.65.222.162 | 新上线 | 更新 2026-12-19 14:54:08
-https://iptv.cqshushu.com/index.php?s=74I-XiRz1AMs6Vn_zlcz5g&t=multicast&channels=1&format=txt
-# [组播] 四川成都组播 四川电信 | 171.139.221.20 | 新上线 | 更新 2026-12-19 14:50:05
-https://iptv.cqshushu.com/index.php?s=NxPjFP2tJUtTJOdzJU32ZA&t=multicast&channels=1&format=txt
-# [组播] 山东临沂组播 山东联通 | 39.175.69.142 | 存活1天 | 更新 2026-12-19 17:58:47
-https://iptv.cqshushu.com/index.php?s=qD-gBSDoB6jVGexikbVGGw&t=multicast&channels=1&format=txt
-# [组播] 河南驻马店组播 河南联通 | 222.49.133.111 | 存活1天 | 更新 2026-12-19 11:17:36
-https://iptv.cqshushu.com/index.php?s=nRliNa1rbPr4eZfVjx6UXA&t=multicast&channels=1&format=txt
-# [酒店] 未知地址酒店 | 123.108.77.138 | 新上线 | 更新 2026-12-19 17:24:20
-https://iptv.cqshushu.com/index.php?s=6fORjuHPcE5qZypGqbQ0tQ&t=hotel&channels=1&format=txt
-# [酒店] 未知地址酒店 | 1.238.255.238 | 新上线 | 更新 2026-12-19 18:04:17
-https://iptv.cqshushu.com/index.php?s=ElTyDIAgFSprjR6TaOc7KQ&t=hotel&channels=1&format=txt
-# [酒店] 未知地址酒店 | 61.196.187.77 | 新上线 | 更新 2026-12-19 17:10:45
-https://iptv.cqshushu.com/index.php?s=lwhX__drL3_OAeuxeYBtJg&t=hotel&channels=1&format=txt
-# [酒店] 未知地址酒店 | 122.210.10.70 | 新上线 | 更新 2026-12-19 17:00:01
-https://iptv.cqshushu.com/index.php?s=QX4MeQ5oVy72m-0ZxiaRTA&t=hotel&channels=1&format=txt
-# [酒店] 未知地址酒店 | 61.250.187.12 | 新上线 | 更新 2026-12-19 16:59:56
-https://iptv.cqshushu.com/index.php?s=78LP-ZNSYf0tBNCGYgylFA&t=hotel&channels=1&format=txt
-# [酒店] 未知地址酒店 | 123.135.110.177 | 新上线 | 更新 2026-12-19 15:50:09
-https://iptv.cqshushu.com/index.php?s=HuNGhDkZGEUqeKBWKqMrsA&t=hotel&channels=1&format=txt
-# [酒店] 未知地址酒店 | 123.21.110.190 | 新上线 | 更新 2026-12-19 15:49:16
-https://iptv.cqshushu.com/index.php?s=4RxSc8Zw8NIMWZMJ0mmgQg&t=hotel&channels=1&format=txt
-# [咪咕] 山东青岛咪咕 山东联通 | 27.242.141.20 | 存活4天 | 更新 2026-12-19 15:46:17
+# [组播] 天津组播 天津联通 | 117.194.45.217 | 新上线 | 更新 2026-12-21 18:07:40
+https://iptv.cqshushu.com/index.php?s=udPPCuiaeJFNyaYpocBzKA&t=multicast&channels=1&format=txt
+# [组播] 河北石家庄组播 河北电信 | 111.21.100.22 | 新上线 | 更新 2026-12-21 18:03:10
+https://iptv.cqshushu.com/index.php?s=p9fCg4LQicFmmzufvz35gA&t=multicast&channels=1&format=txt
+# [组播] 四川成都组播 四川电信 | 171.37.131.153 | 新上线 | 更新 2026-12-21 18:00:49
+https://iptv.cqshushu.com/index.php?s=RnDHrQ19D59F61t1u9Mx6Q&t=multicast&channels=1&format=txt
+# [组播] 安徽合肥组播 安徽电信 | 183.40.48.14 | 新上线 | 更新 2026-12-21 17:51:02
+https://iptv.cqshushu.com/index.php?s=dxIP5X_fFMxTmazZs_5RCg&t=multicast&channels=1&format=txt
+# [组播] 四川成都组播 四川电信 | 171.131.145.203 | 新上线 | 更新 2026-12-21 18:03:32
+https://iptv.cqshushu.com/index.php?s=rpNrPMW8g2ZBbfX2geO7aQ&t=multicast&channels=1&format=txt
+# [组播] 北京组播 北京联通 | 123.19.138.26 | 新上线 | 更新 2026-12-21 17:56:29
+https://iptv.cqshushu.com/index.php?s=QgG8nE6NPuZfnJ33AUoIwQ&t=multicast&channels=1&format=txt
+# [组播] 北京组播 北京联通 | 114.86.95.167 | 新上线 | 更新 2026-12-21 17:54:35
+https://iptv.cqshushu.com/index.php?s=XS-XXGeGHt2Ry7ul6o033A&t=multicast&channels=1&format=txt
+# [组播] 河南安阳组播 河南联通 | 221.27.233.23 | 新上线 | 更新 2026-12-21 18:02:12
+https://iptv.cqshushu.com/index.php?s=VGPlvr9X6iXOCAVLBFGbcA&t=multicast&channels=1&format=txt
+# [组播] 河北邯郸组播 河北电信 | 106.192.136.238 | 新上线 | 更新 2026-12-21 17:52:14
+https://iptv.cqshushu.com/index.php?s=MCFWjZQ4tR8lWxWaXNfmCQ&t=multicast&channels=1&format=txt
+# [组播] 天津组播 天津联通 | 117.236.44.129 | 新上线 | 更新 2026-12-21 17:16:13
+https://iptv.cqshushu.com/index.php?s=yhiQn3mymzsBY2JCHuCfTQ&t=multicast&channels=1&format=txt
+# [组播] 河南安阳组播 河南联通 | 221.10.235.41 | 新上线 | 更新 2026-12-21 05:48:52
+https://iptv.cqshushu.com/index.php?s=JNtpfgQSJbgO5LuuCFctdw&t=multicast&channels=1&format=txt
+# [组播] 上海组播 上海电信 | 180.110.51.187 | 新上线 | 更新 2026-12-21 18:07:02
+https://iptv.cqshushu.com/index.php?s=3nQg4XFu3gYmpXmCis7q2Q&t=multicast&channels=1&format=txt
+# [组播] 山东青岛组播 山东联通 | 27.114.171.91 | 存活1天 | 更新 2026-12-21 18:06:39
+https://iptv.cqshushu.com/index.php?s=Hv15DdVu8G8d5wi6QDmsTg&t=multicast&channels=1&format=m3u
+# [组播] 四川成都组播 四川电信 | 171.145.149.137 | 新上线 | 更新 2026-12-21 18:04:10
+https://iptv.cqshushu.com/index.php?s=WFpgtnoaKOX9vfhl8zLgPw&t=multicast&channels=1&format=m3u
+# [组播] 湖南长沙组播 湖南电信 | 118.22.155.235 | 新上线 | 更新 2026-12-21 18:03:49
+https://iptv.cqshushu.com/index.php?s=m9ZV3woP9sCGIeaTxRASLg&t=multicast&channels=1&format=txt
+# [组播] 四川成都组播 四川电信 | 171.231.220.111 | 新上线 | 更新 2026-12-21 17:53:58
+https://iptv.cqshushu.com/index.php?s=02pA968dd16nJrOYrC4GSg&t=multicast&channels=1&format=txt
+# [组播] 北京组播 北京联通 | 123.146.3.247 | 存活1天 | 更新 2026-12-21 17:39:45
+https://iptv.cqshushu.com/index.php?s=OQAav9D7lp0ucSQ8xD4Vkw&t=multicast&channels=1&format=txt
+# [组播] 河南驻马店组播 河南联通 | 222.197.135.68 | 新上线 | 更新 2026-12-21 05:42:53
+https://iptv.cqshushu.com/index.php?s=hoB79VqN_kY53EuFbevDBw&t=multicast&channels=1&format=txt
+# [组播] 四川成都组播 四川电信 | 171.151.192.121 | 存活1天 | 更新 2026-12-21 18:06:03
+https://iptv.cqshushu.com/index.php?s=vAg6k6ic6Z_lp0LV7eH-3w&t=multicast&channels=1&format=txt
+# [组播] 四川成都组播 四川电信 | 171.254.206.68 | 存活1天 | 更新 2026-12-21 18:05:44
+https://iptv.cqshushu.com/index.php?s=mD3fOZjaey-6Dv7V8HlcoA&t=multicast&channels=1&format=txt
+# [酒店] 安徽亳州酒店 安徽电信 | 183.7.121.187 | 新上线 | 更新 2026-12-21 18:10:18
+https://iptv.cqshushu.com/index.php?s=kfhP5kMQKjEeKmigRhl4Kg&t=hotel&channels=1&format=txt
+# [酒店] 河南焦作酒店 河南联通 | 125.36.247.137 | 新上线 | 更新 2026-12-21 18:10:37
+https://iptv.cqshushu.com/index.php?s=EEj0_GIoBCnoS6wME3zUWA&t=hotel&channels=1&format=txt
+# [酒店] 河南焦作酒店 河南联通 | 125.11.254.18 | 新上线 | 更新 2026-12-21 18:10:24
+https://iptv.cqshushu.com/index.php?s=hI7GL2StPPtdCzayrIl6FQ&t=hotel&channels=1&format=txt
+# [酒店] 河南漯河酒店 河南电信 | 1.239.252.8 | 新上线 | 更新 2026-12-21 18:00:47
+https://iptv.cqshushu.com/index.php?s=gzg4VeUbF2BGlclaWjUhKw&t=hotel&channels=1&format=txt
+# [酒店] 未知地址酒店 | 183.203.248.221 | 新上线 | 更新 2026-12-21 18:00:50
+https://iptv.cqshushu.com/index.php?s=KReKAsZCpbaIxj_yrra4eA&t=hotel&channels=1&format=txt
+# [酒店] 未知地址酒店 | 182.33.248.173 | 新上线 | 更新 2026-12-21 17:59:51
+https://iptv.cqshushu.com/index.php?s=mujm48UO8RzEC2nyYS0ELA&t=hotel&channels=1&format=txt
+# [酒店] 未知地址酒店 | 182.143.250.75 | 新上线 | 更新 2026-12-21 17:58:59
+https://iptv.cqshushu.com/index.php?s=ztEOfsAb1VkM-oZV6lCIZA&t=hotel&channels=1&format=txt
+# [酒店] 未知地址酒店 | 182.197.249.182 | 新上线 | 更新 2026-12-21 17:57:15
+https://iptv.cqshushu.com/index.php?s=iINg6CNXZ9YOzYJp1HXevQ&t=hotel&channels=1&format=txt
+# [酒店] 未知地址酒店 | 125.255.241.32 | 新上线 | 更新 2026-12-21 18:00:43
+https://iptv.cqshushu.com/index.php?s=COSpxE0Ryai_u0OxX-tPqw&t=hotel&channels=1&format=txt
+# [酒店] 未知地址酒店 | 119.34.117.163 | 新上线 | 更新 2026-12-21 18:06:29
+https://iptv.cqshushu.com/index.php?s=7G8mCXISlGA7aYG2zKsJyQ&t=hotel&channels=1&format=txt
+# [酒店] 未知地址酒店 | 1.94.254.151 | 新上线 | 更新 2026-12-21 05:34:01
+https://iptv.cqshushu.com/index.php?s=xKc9vfNyJRMU5VHKv5Lb-g&t=hotel&channels=1&format=txt
+# [酒店] 未知地址酒店 | 101.18.30.2 | 新上线 | 更新 2026-12-21 05:34:01
+https://iptv.cqshushu.com/index.php?s=8-za1Zih2_CckB7xjeomZQ&t=hotel&channels=1&format=txt
+# [酒店] 未知地址酒店 | 101.46.29.84 | 新上线 | 更新 2026-12-21 05:34:01
+https://iptv.cqshushu.com/index.php?s=zG2ufbHi4_-jyhn63wTDGA&t=hotel&channels=1&format=txt
+# [酒店] 未知地址酒店 | 42.106.45.226 | 新上线 | 更新 2026-12-21 05:34:01
+https://iptv.cqshushu.com/index.php?s=Sxs7sN0imjj9EZ3eCCazlA&t=hotel&channels=1&format=txt
+# [酒店] 未知地址酒店 | 110.158.76.186 | 新上线 | 更新 2026-12-21 05:34:01
+https://iptv.cqshushu.com/index.php?s=WmT2Yc-oPF-9IhVxRt4VzQ&t=hotel&channels=1&format=txt
+# [酒店] 未知地址酒店 | 110.227.66.191 | 新上线 | 更新 2026-12-21 05:34:01
+https://iptv.cqshushu.com/index.php?s=s5L0UY3fgCAOf3Afui-eng&t=hotel&channels=1&format=txt
+# [酒店] 未知地址酒店 | 124.230.114.228 | 新上线 | 更新 2026-12-21 05:34:01
+https://iptv.cqshushu.com/index.php?s=s9sGQskEkbPYg1pVepwF3A&t=hotel&channels=1&format=txt
+# [酒店] 未知地址酒店 | 124.200.113.234 | 新上线 | 更新 2026-12-21 05:34:01
+https://iptv.cqshushu.com/index.php?s=pWXK4qAKorDrw4MULd481A&t=hotel&channels=1&format=txt
+# [酒店] 浙江杭州酒店 浙江电信 | 60.59.216.78 | 存活1天 | 更新 2026-12-21 05:34:01
+https://iptv.cqshushu.com/index.php?s=h1l7HRv1lDZO2mIhNGgOjw&t=hotel&channels=1&format=m3u
+# [酒店] 河南许昌酒店 河南联通 | 42.38.91.112 | 存活1天 | 更新 2026-12-21 05:34:01
+https://iptv.cqshushu.com/index.php?s=oyLt2Z57ujgYON-gvZcjoQ&t=hotel&channels=1&format=m3u
+# [咪咕] 河南平顶山咪咕 河南联通 | 61.98.182.31 | 存活3天 | 更新 2026-12-21 18:00:30
+https://iptv.cqshushu.com/index.php?s=I69fFS4tcQtT-3yqn0M08Q&t=migu&channels=1&format=txt
+# [咪咕] 四川成都阿里咪咕 四川 | 8.149.121.66 | 存活3天 | 更新 2026-12-21 18:08:01
+https://iptv.cqshushu.com/index.php?s=kUfYDSBzhQdK6Lm7v6OBKg&t=migu&channels=1&format=txt
+# [咪咕] 山东青岛咪咕 山东联通 | 27.242.141.20 | 存活6天 | 更新 2026-12-21 18:12:52
 https://iptv.cqshushu.com/index.php?s=9D3EoYuXe7E2YZvMy6Orew&t=migu&channels=1&format=txt
+# [咪咕] 北京咪咕 北京联通 | 114.110.224.204 | 存活8天 | 更新 2026-12-21 18:15:57
+https://iptv.cqshushu.com/index.php?s=lVOqAa7Lnztp1P2iW5-3LQ&t=migu&channels=1&format=txt
