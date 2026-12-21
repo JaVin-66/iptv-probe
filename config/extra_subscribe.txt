@@ -20,11 +20,6 @@ https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/yylunbo.m3u
 https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 
 
-# 临时使用
-# 广东广州组播 广东电信
-https://blog.cqshushu.com?multicast_iptv_download=1&s=ETvcQhDtShpGFmZBBFMloZiqEGlhSI-OmK4QtA82Zo0&format=m3u
-https://blog.cqshushu.com?multicast_iptv_download=1&s=3a_quhkEh7QcFf_6BwzZSAr4ebB2HXYuprv3qfcOk5g&format=m3u
-
 # lwr851/iptv
 https://gitee.com/lwr851/live/raw/master/iptv.m3u
 
