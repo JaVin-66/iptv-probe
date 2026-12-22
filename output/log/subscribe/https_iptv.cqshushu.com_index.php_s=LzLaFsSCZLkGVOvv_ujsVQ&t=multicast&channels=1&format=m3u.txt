@@ -1,0 +1,525 @@
+#EXTM3U x-tvg-url="https://fy.188766.xyz/e.xml" tvg-shift="0"
+#EXTINF:-1 tvg-id="CCTV-1高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-1高清.png" group-title="河南安阳组播 河南联通",CCTV-1高清
+http://221.13.234.81:8899/rtp/225.1.4.73:1102
+#EXTINF:-1 tvg-id="CCTV-2高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-2高清.png" group-title="河南安阳组播 河南联通",CCTV-2高清
+http://221.13.234.81:8899/rtp/225.1.4.74:1103
+#EXTINF:-1 tvg-id="CCTV-3高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-3高清.png" group-title="河南安阳组播 河南联通",CCTV-3高清
+http://221.13.234.81:8899/rtp/225.1.4.158:1194
+#EXTINF:-1 tvg-id="CCTV-4高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-4高清.png" group-title="河南安阳组播 河南联通",CCTV-4高清
+http://221.13.234.81:8899/rtp/225.1.5.30:1333
+#EXTINF:-1 tvg-id="CCTV-5高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-5高清.png" group-title="河南安阳组播 河南联通",CCTV-5高清
+http://221.13.234.81:8899/rtp/225.1.4.159:1195
+#EXTINF:-1 tvg-id="CCTV-6高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-6高清.png" group-title="河南安阳组播 河南联通",CCTV-6高清
+http://221.13.234.81:8899/rtp/225.1.4.160:1196
+#EXTINF:-1 tvg-id="CCTV-7高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-7高清.png" group-title="河南安阳组播 河南联通",CCTV-7高清
+http://221.13.234.81:8899/rtp/225.1.4.76:1105
+#EXTINF:-1 tvg-id="CCTV-8高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-8高清.png" group-title="河南安阳组播 河南联通",CCTV-8高清
+http://221.13.234.81:8899/rtp/225.1.4.161:1197
+#EXTINF:-1 tvg-id="CCTV-9高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-9高清.png" group-title="河南安阳组播 河南联通",CCTV-9高清
+http://221.13.234.81:8899/rtp/225.1.4.77:1106
+#EXTINF:-1 tvg-id="CCTV-10高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-10高清.png" group-title="河南安阳组播 河南联通",CCTV-10高清
+http://221.13.234.81:8899/rtp/225.1.4.78:1107
+#EXTINF:-1 tvg-id="CCTV-11高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-11高清.png" group-title="河南安阳组播 河南联通",CCTV-11高清
+http://221.13.234.81:8899/rtp/225.1.4.215:1268
+#EXTINF:-1 tvg-id="CCTV-12高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-12高清.png" group-title="河南安阳组播 河南联通",CCTV-12高清
+http://221.13.234.81:8899/rtp/225.1.4.79:1108
+#EXTINF:-1 tvg-id="CCTV-13高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-13高清.png" group-title="河南安阳组播 河南联通",CCTV-13高清
+http://221.13.234.81:8899/rtp/225.1.4.113:1293
+#EXTINF:-1 tvg-id="CCTV-14高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-14高清.png" group-title="河南安阳组播 河南联通",CCTV-14高清
+http://221.13.234.81:8899/rtp/225.1.4.80:1109
+#EXTINF:-1 tvg-id="CCTV-15高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-15高清.png" group-title="河南安阳组播 河南联通",CCTV-15高清
+http://221.13.234.81:8899/rtp/225.1.4.216:1269
+#EXTINF:-1 tvg-id="CCTV-16高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-16高清.png" group-title="河南安阳组播 河南联通",CCTV-16高清
+http://221.13.234.81:8899/rtp/225.1.5.46:1356
+#EXTINF:-1 tvg-id="CCTV-17高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-17高清.png" group-title="河南安阳组播 河南联通",CCTV-17高清
+http://221.13.234.81:8899/rtp/225.1.4.226:2506
+#EXTINF:-1 tvg-id="CCTV-5＋高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-5＋高清.png" group-title="河南安阳组播 河南联通",CCTV-5＋高清
+http://221.13.234.81:8899/rtp/225.1.4.75:1104
+#EXTINF:-1 tvg-id="CCTV-1" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-1.png" group-title="河南安阳组播 河南联通",CCTV-1
+http://221.13.234.81:8899/rtp/225.1.4.1:1030
+#EXTINF:-1 tvg-id="CCTV-2" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-2.png" group-title="河南安阳组播 河南联通",CCTV-2
+http://221.13.234.81:8899/rtp/225.1.4.2:1031
+#EXTINF:-1 tvg-id="CCTV-4" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-4.png" group-title="河南安阳组播 河南联通",CCTV-4
+http://221.13.234.81:8899/rtp/225.1.4.4:1033
+#EXTINF:-1 tvg-id="CCTV-7" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-7.png" group-title="河南安阳组播 河南联通",CCTV-7
+http://221.13.234.81:8899/rtp/225.1.4.7:1036
+#EXTINF:-1 tvg-id="CCTV-9" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-9.png" group-title="河南安阳组播 河南联通",CCTV-9
+http://221.13.234.81:8899/rtp/225.1.4.9:1038
+#EXTINF:-1 tvg-id="CCTV-10" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-10.png" group-title="河南安阳组播 河南联通",CCTV-10
+http://221.13.234.81:8899/rtp/225.1.4.10:1039
+#EXTINF:-1 tvg-id="CCTV-11" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-11.png" group-title="河南安阳组播 河南联通",CCTV-11
+http://221.13.234.81:8899/rtp/225.1.4.11:1040
+#EXTINF:-1 tvg-id="CCTV-12" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-12.png" group-title="河南安阳组播 河南联通",CCTV-12
+http://221.13.234.81:8899/rtp/225.1.4.12:1041
+#EXTINF:-1 tvg-id="CCTV-13" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-13.png" group-title="河南安阳组播 河南联通",CCTV-13
+http://221.13.234.81:8899/rtp/225.1.4.13:1042
+#EXTINF:-1 tvg-id="CCTV-14" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-14.png" group-title="河南安阳组播 河南联通",CCTV-14
+http://221.13.234.81:8899/rtp/225.1.4.14:1043
+#EXTINF:-1 tvg-id="CCTV-15" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-15.png" group-title="河南安阳组播 河南联通",CCTV-15
+http://221.13.234.81:8899/rtp/225.1.4.15:1044
+#EXTINF:-1 tvg-id="CCTV-17" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-17.png" group-title="河南安阳组播 河南联通",CCTV-17
+http://221.13.234.81:8899/rtp/225.1.4.227:2507
+#EXTINF:-1 tvg-id="CCTV4中文国际欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4中文国际欧洲.png" group-title="河南安阳组播 河南联通",CCTV4中文国际欧洲
+http://221.13.234.81:8899/rtp/225.1.5.31:1342
+#EXTINF:-1 tvg-id="CCTV4中文国际美洲" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4中文国际美洲.png" group-title="河南安阳组播 河南联通",CCTV4中文国际美洲
+http://221.13.234.81:8899/rtp/225.1.5.32:1343
+#EXTINF:-1 tvg-id="CGTN" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN.png" group-title="河南安阳组播 河南联通",CGTN
+http://221.13.234.81:8899/rtp/225.1.4.16:1045
+#EXTINF:-1 tvg-id="CGTN英语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN英语.png" group-title="河南安阳组播 河南联通",CGTN英语
+http://221.13.234.81:8899/rtp/225.1.5.34:1344
+#EXTINF:-1 tvg-id="CGTN英文纪录" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN英文纪录.png" group-title="河南安阳组播 河南联通",CGTN英文纪录
+http://221.13.234.81:8899/rtp/225.1.5.35:1345
+#EXTINF:-1 tvg-id="CGTN西班牙语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN西班牙语.png" group-title="河南安阳组播 河南联通",CGTN西班牙语
+http://221.13.234.81:8899/rtp/225.1.5.36:1346
+#EXTINF:-1 tvg-id="CGTN法语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN法语.png" group-title="河南安阳组播 河南联通",CGTN法语
+http://221.13.234.81:8899/rtp/225.1.5.37:1347
+#EXTINF:-1 tvg-id="CGTN阿拉伯语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN阿拉伯语.png" group-title="河南安阳组播 河南联通",CGTN阿拉伯语
+http://221.13.234.81:8899/rtp/225.1.5.38:1348
+#EXTINF:-1 tvg-id="CGTN俄语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN俄语.png" group-title="河南安阳组播 河南联通",CGTN俄语
+http://221.13.234.81:8899/rtp/225.1.5.39:1349
+#EXTINF:-1 tvg-id="中国教育-1高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/中国教育-1高清.png" group-title="河南安阳组播 河南联通",中国教育-1高清
+http://221.13.234.81:8899/rtp/225.1.4.173:1712
+#EXTINF:-1 tvg-id="中国教育-2" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/中国教育-2.png" group-title="河南安阳组播 河南联通",中国教育-2
+http://221.13.234.81:8899/rtp/225.1.4.165:1206
+#EXTINF:-1 tvg-id="中国教育-4" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/中国教育-4.png" group-title="河南安阳组播 河南联通",中国教育-4
+http://221.13.234.81:8899/rtp/225.1.4.171:1710
+#EXTINF:-1 tvg-id="北京卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/北京卫视4K.png" group-title="河南安阳组播 河南联通",北京卫视4K
+http://221.13.234.81:8899/rtp/225.1.5.67:1377
+#EXTINF:-1 tvg-id="东方卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东方卫视4K.png" group-title="河南安阳组播 河南联通",东方卫视4K
+http://221.13.234.81:8899/rtp/225.1.5.70:1380
+#EXTINF:-1 tvg-id="浙江卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/浙江卫视4K.png" group-title="河南安阳组播 河南联通",浙江卫视4K
+http://221.13.234.81:8899/rtp/225.1.5.72:1382
+#EXTINF:-1 tvg-id="江苏卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江苏卫视4K.png" group-title="河南安阳组播 河南联通",江苏卫视4K
+http://221.13.234.81:8899/rtp/225.1.5.71:1381
+#EXTINF:-1 tvg-id="湖南卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖南卫视4K.png" group-title="河南安阳组播 河南联通",湖南卫视4K
+http://221.13.234.81:8899/rtp/225.1.5.76:1386
+#EXTINF:-1 tvg-id="广东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东卫视4K.png" group-title="河南安阳组播 河南联通",广东卫视4K
+http://221.13.234.81:8899/rtp/225.1.5.69:1379
+#EXTINF:-1 tvg-id="深圳卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/深圳卫视4K.png" group-title="河南安阳组播 河南联通",深圳卫视4K
+http://221.13.234.81:8899/rtp/225.1.5.68:1378
+#EXTINF:-1 tvg-id="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东卫视4K.png" group-title="河南安阳组播 河南联通",山东卫视4K
+http://221.13.234.81:8899/rtp/225.1.5.73:1383
+#EXTINF:-1 tvg-id="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/四川卫视4K.png" group-title="河南安阳组播 河南联通",四川卫视4K
+http://221.13.234.81:8899/rtp/225.1.5.75:1385
+#EXTINF:-1 tvg-id="河南卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南卫视4K.png" group-title="河南安阳组播 河南联通",河南卫视4K
+http://221.13.234.81:8899/rtp/225.1.4.254:1300
+#EXTINF:-1 tvg-id="河南卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南卫视4K.png" group-title="河南安阳组播 河南联通",河南卫视4K
+http://221.13.234.81:8899/rtp/225.1.4.254:1300
+#EXTINF:-1 tvg-id="爱上-4k" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/爱上-4k.png" group-title="河南安阳组播 河南联通",爱上-4k
+http://221.13.234.81:8899/rtp/225.1.4.162:1204
+#EXTINF:-1 tvg-id="湖南卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖南卫视高清.png" group-title="河南安阳组播 河南联通",湖南卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.82:1111
+#EXTINF:-1 tvg-id="江苏卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江苏卫视高清.png" group-title="河南安阳组播 河南联通",江苏卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.83:1112
+#EXTINF:-1 tvg-id="浙江卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/浙江卫视高清.png" group-title="河南安阳组播 河南联通",浙江卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.84:1113
+#EXTINF:-1 tvg-id="北京卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/北京卫视高清.png" group-title="河南安阳组播 河南联通",北京卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.81:1110
+#EXTINF:-1 tvg-id="东方卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东方卫视高清.png" group-title="河南安阳组播 河南联通",东方卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.85:1114
+#EXTINF:-1 tvg-id="天津卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天津卫视高清.png" group-title="河南安阳组播 河南联通",天津卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.86:1115
+#EXTINF:-1 tvg-id="山东卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东卫视高清.png" group-title="河南安阳组播 河南联通",山东卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.88:1117
+#EXTINF:-1 tvg-id="安徽卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/安徽卫视高清.png" group-title="河南安阳组播 河南联通",安徽卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.87:1116
+#EXTINF:-1 tvg-id="深圳卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/深圳卫视高清.png" group-title="河南安阳组播 河南联通",深圳卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.90:1119
+#EXTINF:-1 tvg-id="江西卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江西卫视高清.png" group-title="河南安阳组播 河南联通",江西卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.139:1305
+#EXTINF:-1 tvg-id="湖北卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖北卫视高清.png" group-title="河南安阳组播 河南联通",湖北卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.89:1118
+#EXTINF:-1 tvg-id="四川卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/四川卫视高清.png" group-title="河南安阳组播 河南联通",四川卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.151:1306
+#EXTINF:-1 tvg-id="黑龙江卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/黑龙江卫视高清.png" group-title="河南安阳组播 河南联通",黑龙江卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.91:1120
+#EXTINF:-1 tvg-id="云南卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/云南卫视高清.png" group-title="河南安阳组播 河南联通",云南卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.152:1307
+#EXTINF:-1 tvg-id="贵州卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/贵州卫视高清.png" group-title="河南安阳组播 河南联通",贵州卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.122:1302
+#EXTINF:-1 tvg-id="辽宁卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/辽宁卫视高清.png" group-title="河南安阳组播 河南联通",辽宁卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.167:1208
+#EXTINF:-1 tvg-id="东南卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东南卫视高清.png" group-title="河南安阳组播 河南联通",东南卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.228:1274
+#EXTINF:-1 tvg-id="重庆卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/重庆卫视高清.png" group-title="河南安阳组播 河南联通",重庆卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.157:1308
+#EXTINF:-1 tvg-id="广东卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东卫视高清.png" group-title="河南安阳组播 河南联通",广东卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.166:1207
+#EXTINF:-1 tvg-id="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广西卫视.png" group-title="河南安阳组播 河南联通",广西卫视
+http://221.13.234.81:8899/rtp/225.1.4.31:1060
+#EXTINF:-1 tvg-id="河北卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河北卫视高清.png" group-title="河南安阳组播 河南联通",河北卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.123:1304
+#EXTINF:-1 tvg-id="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/海南卫视.png" group-title="河南安阳组播 河南联通",海南卫视
+http://221.13.234.81:8899/rtp/225.1.4.25:1054
+#EXTINF:-1 tvg-id="吉林卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/吉林卫视高清.png" group-title="河南安阳组播 河南联通",吉林卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.174:1309
+#EXTINF:-1 tvg-id="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山西卫视.png" group-title="河南安阳组播 河南联通",山西卫视
+http://221.13.234.81:8899/rtp/225.1.4.38:1067
+#EXTINF:-1 tvg-id="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西卫视.png" group-title="河南安阳组播 河南联通",陕西卫视
+http://221.13.234.81:8899/rtp/225.1.4.39:1068
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/甘肃卫视.png" group-title="河南安阳组播 河南联通",甘肃卫视
+http://221.13.234.81:8899/rtp/225.1.4.42:1071
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宁夏卫视.png" group-title="河南安阳组播 河南联通",宁夏卫视
+http://221.13.234.81:8899/rtp/225.1.4.43:1072
+#EXTINF:-1 tvg-id="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/青海卫视.png" group-title="河南安阳组播 河南联通",青海卫视
+http://221.13.234.81:8899/rtp/225.1.4.44:1073
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/内蒙古卫视.png" group-title="河南安阳组播 河南联通",内蒙古卫视
+http://221.13.234.81:8899/rtp/225.1.4.45:1074
+#EXTINF:-1 tvg-id="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/西藏卫视.png" group-title="河南安阳组播 河南联通",西藏卫视
+http://221.13.234.81:8899/rtp/225.1.4.46:1075
+#EXTINF:-1 tvg-id="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/新疆卫视.png" group-title="河南安阳组播 河南联通",新疆卫视
+http://221.13.234.81:8899/rtp/225.1.4.47:1076
+#EXTINF:-1 tvg-id="卡酷动画" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/卡酷动画.png" group-title="河南安阳组播 河南联通",卡酷动画
+http://221.13.234.81:8899/rtp/225.1.4.48:1077
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/金鹰卡通.png" group-title="河南安阳组播 河南联通",金鹰卡通
+http://221.13.234.81:8899/rtp/225.1.4.49:1078
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/嘉佳卡通.png" group-title="河南安阳组播 河南联通",嘉佳卡通
+http://221.13.234.81:8899/rtp/225.1.4.92:1121
+#EXTINF:-1 tvg-id="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/厦门卫视.png" group-title="河南安阳组播 河南联通",厦门卫视
+http://221.13.234.81:8899/rtp/225.1.4.95:1124
+#EXTINF:-1 tvg-id="金鹰纪实高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/金鹰纪实高清.png" group-title="河南安阳组播 河南联通",金鹰纪实高清
+http://221.13.234.81:8899/rtp/225.1.4.172:1711
+#EXTINF:-1 tvg-id="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/兵团卫视.png" group-title="河南安阳组播 河南联通",兵团卫视
+http://221.13.234.81:8899/rtp/225.1.4.97:1126
+#EXTINF:-1 tvg-id="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东教育.png" group-title="河南安阳组播 河南联通",山东教育
+http://221.13.234.81:8899/rtp/225.1.4.164:1205
+#EXTINF:-1 tvg-id="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/三沙卫视.png" group-title="河南安阳组播 河南联通",三沙卫视
+http://221.13.234.81:8899/rtp/225.1.4.234:1280
+#EXTINF:-1 tvg-id="海南卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/海南卫视高清.png" group-title="河南安阳组播 河南联通",海南卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.195:1310
+#EXTINF:-1 tvg-id="河南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南卫视.png" group-title="河南安阳组播 河南联通",河南卫视
+http://221.13.234.81:8899/rtp/225.1.4.51:1080
+#EXTINF:-1 tvg-id="浙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/浙江卫视.png" group-title="河南安阳组播 河南联通",浙江卫视
+http://221.13.234.81:8899/rtp/225.1.4.19:1048
+#EXTINF:-1 tvg-id="东方卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东方卫视.png" group-title="河南安阳组播 河南联通",东方卫视
+http://221.13.234.81:8899/rtp/225.1.4.22:1051
+#EXTINF:-1 tvg-id="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天津卫视.png" group-title="河南安阳组播 河南联通",天津卫视
+http://221.13.234.81:8899/rtp/225.1.4.24:1053
+#EXTINF:-1 tvg-id="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/安徽卫视.png" group-title="河南安阳组播 河南联通",安徽卫视
+http://221.13.234.81:8899/rtp/225.1.4.20:1049
+#EXTINF:-1 tvg-id="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东卫视.png" group-title="河南安阳组播 河南联通",山东卫视
+http://221.13.234.81:8899/rtp/225.1.4.27:1056
+#EXTINF:-1 tvg-id="湖北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖北卫视.png" group-title="河南安阳组播 河南联通",湖北卫视
+http://221.13.234.81:8899/rtp/225.1.4.35:1064
+#EXTINF:-1 tvg-id="深圳卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/深圳卫视.png" group-title="河南安阳组播 河南联通",深圳卫视
+http://221.13.234.81:8899/rtp/225.1.4.23:1052
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/黑龙江卫视.png" group-title="河南安阳组播 河南联通",黑龙江卫视
+http://221.13.234.81:8899/rtp/225.1.4.28:1057
+#EXTINF:-1 tvg-id="北京卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/北京卫视.png" group-title="河南安阳组播 河南联通",北京卫视
+http://221.13.234.81:8899/rtp/225.1.4.21:1050
+#EXTINF:-1 tvg-id="湖南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖南卫视.png" group-title="河南安阳组播 河南联通",湖南卫视
+http://221.13.234.81:8899/rtp/225.1.4.17:1046
+#EXTINF:-1 tvg-id="江苏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江苏卫视.png" group-title="河南安阳组播 河南联通",江苏卫视
+http://221.13.234.81:8899/rtp/225.1.4.18:1047
+#EXTINF:-1 tvg-id="广东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东卫视.png" group-title="河南安阳组播 河南联通",广东卫视
+http://221.13.234.81:8899/rtp/225.1.4.30:1059
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/辽宁卫视.png" group-title="河南安阳组播 河南联通",辽宁卫视
+http://221.13.234.81:8899/rtp/225.1.4.26:1055
+#EXTINF:-1 tvg-id="爱体育高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/爱体育高清.png" group-title="河南安阳组播 河南联通",爱体育高清
+http://221.13.234.81:8899/rtp/225.1.4.168:1220
+#EXTINF:-1 tvg-id="高清纪实" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/高清纪实.png" group-title="河南安阳组播 河南联通",高清纪实
+http://221.13.234.81:8899/rtp/225.1.4.170:1222
+#EXTINF:-1 tvg-id="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东南卫视.png" group-title="河南安阳组播 河南联通",东南卫视
+http://221.13.234.81:8899/rtp/225.1.4.32:1061
+#EXTINF:-1 tvg-id="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/贵州卫视.png" group-title="河南安阳组播 河南联通",贵州卫视
+http://221.13.234.81:8899/rtp/225.1.4.41:1070
+#EXTINF:-1 tvg-id="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河北卫视.png" group-title="河南安阳组播 河南联通",河北卫视
+http://221.13.234.81:8899/rtp/225.1.4.34:1063
+#EXTINF:-1 tvg-id="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江西卫视.png" group-title="河南安阳组播 河南联通",江西卫视
+http://221.13.234.81:8899/rtp/225.1.4.37:1066
+#EXTINF:-1 tvg-id="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/四川卫视.png" group-title="河南安阳组播 河南联通",四川卫视
+http://221.13.234.81:8899/rtp/225.1.4.40:1069
+#EXTINF:-1 tvg-id="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/云南卫视.png" group-title="河南安阳组播 河南联通",云南卫视
+http://221.13.234.81:8899/rtp/225.1.4.33:1062
+#EXTINF:-1 tvg-id="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/重庆卫视.png" group-title="河南安阳组播 河南联通",重庆卫视
+http://221.13.234.81:8899/rtp/225.1.4.29:1058
+#EXTINF:-1 tvg-id="吉林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/吉林卫视.png" group-title="河南安阳组播 河南联通",吉林卫视
+http://221.13.234.81:8899/rtp/225.1.4.36:1065
+#EXTINF:-1 tvg-id="大象新闻" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/大象新闻.png" group-title="河南安阳组播 河南联通",大象新闻
+http://221.13.234.81:8899/rtp/225.1.5.45:1355
+#EXTINF:-1 tvg-id="现场直播" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/现场直播.png" group-title="河南安阳组播 河南联通",现场直播
+http://221.13.234.81:8899/rtp/225.1.5.42:1352
+#EXTINF:-1 tvg-id="河南IPTV-导视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南IPTV-导视.png" group-title="河南安阳组播 河南联通",河南IPTV-导视
+http://221.13.234.81:8899/rtp/225.1.4.194:1244
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC家庭影院.png" group-title="河南安阳组播 河南联通",CHC家庭影院
+http://221.13.234.81:8899/rtp/225.1.4.209:1262
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC动作电影.png" group-title="河南安阳组播 河南联通",CHC动作电影
+http://221.13.234.81:8899/rtp/225.1.4.208:1261
+#EXTINF:-1 tvg-id="CHC高清电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC高清电影.png" group-title="河南安阳组播 河南联通",CHC高清电影
+http://221.13.234.81:8899/rtp/225.1.4.207:1260
+#EXTINF:-1 tvg-id="调解剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/调解剧场.png" group-title="河南安阳组播 河南联通",调解剧场
+http://221.13.234.81:8899/rtp/225.1.5.49:1359
+#EXTINF:-1 tvg-id="体育竞技高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/体育竞技高清.png" group-title="河南安阳组播 河南联通",体育竞技高清
+http://221.13.234.81:8899/rtp/225.1.4.235:1281
+#EXTINF:-1 tvg-id="网络棋牌" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/网络棋牌.png" group-title="河南安阳组播 河南联通",网络棋牌
+http://221.13.234.81:8899/rtp/225.1.4.211:1264
+#EXTINF:-1 tvg-id="乒羽频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/乒羽频道.png" group-title="河南安阳组播 河南联通",乒羽频道
+http://221.13.234.81:8899/rtp/225.1.4.210:1263
+#EXTINF:-1 tvg-id="新动漫" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/新动漫.png" group-title="河南安阳组播 河南联通",新动漫
+http://221.13.234.81:8899/rtp/225.1.4.212:1265
+#EXTINF:-1 tvg-id="音乐现场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/音乐现场.png" group-title="河南安阳组播 河南联通",音乐现场
+http://221.13.234.81:8899/rtp/225.1.4.184:1224
+#EXTINF:-1 tvg-id="爱生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/爱生活.png" group-title="河南安阳组播 河南联通",爱生活
+http://221.13.234.81:8899/rtp/225.1.4.176:1225
+#EXTINF:-1 tvg-id="好学生" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/好学生.png" group-title="河南安阳组播 河南联通",好学生
+http://221.13.234.81:8899/rtp/225.1.4.177:1226
+#EXTINF:-1 tvg-id="国学" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/国学.png" group-title="河南安阳组播 河南联通",国学
+http://221.13.234.81:8899/rtp/225.1.4.178:1227
+#EXTINF:-1 tvg-id="早教" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/早教.png" group-title="河南安阳组播 河南联通",早教
+http://221.13.234.81:8899/rtp/225.1.4.179:1228
+#EXTINF:-1 tvg-id="高网" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/高网.png" group-title="河南安阳组播 河南联通",高网
+http://221.13.234.81:8899/rtp/225.1.4.180:1229
+#EXTINF:-1 tvg-id="军事" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/军事.png" group-title="河南安阳组播 河南联通",军事
+http://221.13.234.81:8899/rtp/225.1.4.181:1230
+#EXTINF:-1 tvg-id="美妆" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/美妆.png" group-title="河南安阳组播 河南联通",美妆
+http://221.13.234.81:8899/rtp/225.1.4.182:1231
+#EXTINF:-1 tvg-id="地理" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/地理.png" group-title="河南安阳组播 河南联通",地理
+http://221.13.234.81:8899/rtp/225.1.4.183:1232
+#EXTINF:-1 tvg-id="经典电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/经典电影.png" group-title="河南安阳组播 河南联通",经典电影
+http://221.13.234.81:8899/rtp/225.1.4.175:1233
+#EXTINF:-1 tvg-id="精选" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/精选.png" group-title="河南安阳组播 河南联通",精选
+http://221.13.234.81:8899/rtp/225.1.4.253:1299
+#EXTINF:-1 tvg-id="美食汇" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/美食汇.png" group-title="河南安阳组播 河南联通",美食汇
+http://221.13.234.81:8899/rtp/225.1.5.52:1362
+#EXTINF:-1 tvg-id="棋牌汇" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/棋牌汇.png" group-title="河南安阳组播 河南联通",棋牌汇
+http://221.13.234.81:8899/rtp/225.1.5.51:1361
+#EXTINF:-1 tvg-id="足球" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/足球.png" group-title="河南安阳组播 河南联通",足球
+http://221.13.234.81:8899/rtp/225.1.4.200:1250
+#EXTINF:-1 tvg-id="IPTV谍战剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IPTV谍战剧场.png" group-title="河南安阳组播 河南联通",IPTV谍战剧场
+http://221.13.234.81:8899/rtp/225.1.4.185:1240
+#EXTINF:-1 tvg-id="IPTV相声小品" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IPTV相声小品.png" group-title="河南安阳组播 河南联通",IPTV相声小品
+http://221.13.234.81:8899/rtp/225.1.4.186:1235
+#EXTINF:-1 tvg-id="IPTV野外" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IPTV野外.png" group-title="河南安阳组播 河南联通",IPTV野外
+http://221.13.234.81:8899/rtp/225.1.4.187:1236
+#EXTINF:-1 tvg-id="IPTV法治" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IPTV法治.png" group-title="河南安阳组播 河南联通",IPTV法治
+http://221.13.234.81:8899/rtp/225.1.4.188:1237
+#EXTINF:-1 tvg-id="少儿动画" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/少儿动画.png" group-title="河南安阳组播 河南联通",少儿动画
+http://221.13.234.81:8899/rtp/225.1.4.189:1238
+#EXTINF:-1 tvg-id="热播剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/热播剧场.png" group-title="河南安阳组播 河南联通",热播剧场
+http://221.13.234.81:8899/rtp/225.1.4.190:1239
+#EXTINF:-1 tvg-id="魅力时尚" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/魅力时尚.png" group-title="河南安阳组播 河南联通",魅力时尚
+http://221.13.234.81:8899/rtp/225.1.4.205:1253
+#EXTINF:-1 tvg-id="爱综艺" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/爱综艺.png" group-title="河南安阳组播 河南联通",爱综艺
+http://221.13.234.81:8899/rtp/225.1.4.204:1252
+#EXTINF:-1 tvg-id="爱体育" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/爱体育.png" group-title="河南安阳组播 河南联通",爱体育
+http://221.13.234.81:8899/rtp/225.1.4.5:1034
+#EXTINF:-1 tvg-id="爱电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/爱电影.png" group-title="河南安阳组播 河南联通",爱电影
+http://221.13.234.81:8899/rtp/225.1.4.6:1035
+#EXTINF:-1 tvg-id="爱大剧" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/爱大剧.png" group-title="河南安阳组播 河南联通",爱大剧
+http://221.13.234.81:8899/rtp/225.1.4.8:1037
+#EXTINF:-1 tvg-id="收视指南" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/收视指南.png" group-title="河南安阳组播 河南联通",收视指南
+http://221.13.234.81:8899/rtp/225.1.4.50:1079
+#EXTINF:-1 tvg-id="环球购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/环球购物.png" group-title="河南安阳组播 河南联通",环球购物
+http://221.13.234.81:8899/rtp/225.1.4.229:1275
+#EXTINF:-1 tvg-id="家有购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/家有购物.png" group-title="河南安阳组播 河南联通",家有购物
+http://221.13.234.81:8899/rtp/225.1.4.223:1273
+#EXTINF:-1 tvg-id="央广购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/央广购物.png" group-title="河南安阳组播 河南联通",央广购物
+http://221.13.234.81:8899/rtp/225.1.4.230:1276
+#EXTINF:-1 tvg-id="快乐购" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/快乐购.png" group-title="河南安阳组播 河南联通",快乐购
+http://221.13.234.81:8899/rtp/225.1.4.231:1277
+#EXTINF:-1 tvg-id="好享购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/好享购物.png" group-title="河南安阳组播 河南联通",好享购物
+http://221.13.234.81:8899/rtp/225.1.4.232:1278
+#EXTINF:-1 tvg-id="风尚购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/风尚购物.png" group-title="河南安阳组播 河南联通",风尚购物
+http://221.13.234.81:8899/rtp/225.1.4.233:1279
+#EXTINF:-1 tvg-id="国学频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/国学频道.png" group-title="河南安阳组播 河南联通",国学频道
+http://221.13.234.81:8899/rtp/225.1.4.196:1311
+#EXTINF:-1 tvg-id="河南移动电视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南移动电视.png" group-title="河南安阳组播 河南联通",河南移动电视
+http://221.13.234.81:8899/rtp/225.1.5.40:1350
+#EXTINF:-1 tvg-id="河南卫视高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南卫视高清.png" group-title="河南安阳组播 河南联通",河南卫视高清
+http://221.13.234.81:8899/rtp/225.1.4.98:1127
+#EXTINF:-1 tvg-id="河南都市频道高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南都市频道高清.png" group-title="河南安阳组播 河南联通",河南都市频道高清
+http://221.13.234.81:8899/rtp/225.1.4.52:1081
+#EXTINF:-1 tvg-id="河南民生频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南民生频道.png" group-title="河南安阳组播 河南联通",河南民生频道
+http://221.13.234.81:8899/rtp/225.1.4.53:1082
+#EXTINF:-1 tvg-id="河南法治频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南法治频道.png" group-title="河南安阳组播 河南联通",河南法治频道
+http://221.13.234.81:8899/rtp/225.1.4.54:1083
+#EXTINF:-1 tvg-id="河南电视剧频道高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南电视剧频道高清.png" group-title="河南安阳组播 河南联通",河南电视剧频道高清
+http://221.13.234.81:8899/rtp/225.1.4.55:1084
+#EXTINF:-1 tvg-id="河南新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南新闻频道.png" group-title="河南安阳组播 河南联通",河南新闻频道
+http://221.13.234.81:8899/rtp/225.1.4.56:1085
+#EXTINF:-1 tvg-id="河南欢腾购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南欢腾购物.png" group-title="河南安阳组播 河南联通",河南欢腾购物
+http://221.13.234.81:8899/rtp/225.1.4.57:1086
+#EXTINF:-1 tvg-id="河南公共频道高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南公共频道高清.png" group-title="河南安阳组播 河南联通",河南公共频道高清
+http://221.13.234.81:8899/rtp/225.1.4.58:1087
+#EXTINF:-1 tvg-id="河南乡村频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南乡村频道.png" group-title="河南安阳组播 河南联通",河南乡村频道
+http://221.13.234.81:8899/rtp/225.1.4.120:1149
+#EXTINF:-1 tvg-id="河南国际频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南国际频道.png" group-title="河南安阳组播 河南联通",河南国际频道
+http://221.13.234.81:8899/rtp/225.1.4.102:1131
+#EXTINF:-1 tvg-id="睛彩中原" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睛彩中原.png" group-title="河南安阳组播 河南联通",睛彩中原
+http://221.13.234.81:8899/rtp/225.1.4.163:1203
+#EXTINF:-1 tvg-id="移动戏曲" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/移动戏曲.png" group-title="河南安阳组播 河南联通",移动戏曲
+http://221.13.234.81:8899/rtp/225.1.4.206:1254
+#EXTINF:-1 tvg-id="河南文物宝库" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南文物宝库.png" group-title="河南安阳组播 河南联通",河南文物宝库
+http://221.13.234.81:8899/rtp/225.1.4.100:1129
+#EXTINF:-1 tvg-id="河南梨园频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南梨园频道.png" group-title="河南安阳组播 河南联通",河南梨园频道
+http://221.13.234.81:8899/rtp/225.1.4.99:1128
+#EXTINF:-1 tvg-id="河南武术世界" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南武术世界.png" group-title="河南安阳组播 河南联通",河南武术世界
+http://221.13.234.81:8899/rtp/225.1.4.101:1130
+#EXTINF:-1 tvg-id="郑州时政高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/郑州时政高清.png" group-title="河南安阳组播 河南联通",郑州时政高清
+http://221.13.234.81:8899/rtp/225.1.4.140:1176
+#EXTINF:-1 tvg-id="郑州商都高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/郑州商都高清.png" group-title="河南安阳组播 河南联通",郑州商都高清
+http://221.13.234.81:8899/rtp/225.1.4.141:1177
+#EXTINF:-1 tvg-id="郑州文体高清" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/郑州文体高清.png" group-title="河南安阳组播 河南联通",郑州文体高清
+http://221.13.234.81:8899/rtp/225.1.4.142:1178
+#EXTINF:-1 tvg-id="郑州影视戏曲" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/郑州影视戏曲.png" group-title="河南安阳组播 河南联通",郑州影视戏曲
+http://221.13.234.81:8899/rtp/225.1.4.146:1182
+#EXTINF:-1 tvg-id="郑州妇女儿童" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/郑州妇女儿童.png" group-title="河南安阳组播 河南联通",郑州妇女儿童
+http://221.13.234.81:8899/rtp/225.1.4.147:1183
+#EXTINF:-1 tvg-id="郑州都市生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/郑州都市生活.png" group-title="河南安阳组播 河南联通",郑州都市生活
+http://221.13.234.81:8899/rtp/225.1.4.149:1185
+#EXTINF:-1 tvg-id="郑州市教育电视台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/郑州市教育电视台.png" group-title="河南安阳组播 河南联通",郑州市教育电视台
+http://221.13.234.81:8899/rtp/225.1.4.191:1241
+#EXTINF:-1 tvg-id="新密综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/新密综合.png" group-title="河南安阳组播 河南联通",新密综合
+http://221.13.234.81:8899/rtp/225.1.4.239:1285
+#EXTINF:-1 tvg-id="登封综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/登封综合.png" group-title="河南安阳组播 河南联通",登封综合
+http://221.13.234.81:8899/rtp/225.1.4.240:1286
+#EXTINF:-1 tvg-id="中牟综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/中牟综合.png" group-title="河南安阳组播 河南联通",中牟综合
+http://221.13.234.81:8899/rtp/225.1.4.244:1290
+#EXTINF:-1 tvg-id="欢腾购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/欢腾购物.png" group-title="河南安阳组播 河南联通",欢腾购物
+http://221.13.234.81:8899/rtp/225.1.4.236:1282
+#EXTINF:-1 tvg-id="健康中原" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/健康中原.png" group-title="河南安阳组播 河南联通",健康中原
+http://221.13.234.81:8899/rtp/225.1.5.48:1358
+#EXTINF:-1 tvg-id="巩义综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/巩义综合.png" group-title="河南安阳组播 河南联通",巩义综合
+http://221.13.234.81:8899/rtp/225.1.5.50:1360
+#EXTINF:-1 tvg-id="新郑综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/新郑综合.png" group-title="河南安阳组播 河南联通",新郑综合
+http://221.13.234.81:8899/rtp/225.1.4.243:1289
+#EXTINF:-1 tvg-id="中央新影中学生" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/中央新影中学生.png" group-title="河南安阳组播 河南联通",中央新影中学生
+http://221.13.234.81:8899/rtp/225.1.5.20:1331
+#EXTINF:-1 tvg-id="环球旅游" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/环球旅游.png" group-title="河南安阳组播 河南联通",环球旅游
+http://221.13.234.81:8899/rtp/225.1.5.18:1329
+#EXTINF:-1 tvg-id="乐游" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/乐游.png" group-title="河南安阳组播 河南联通",乐游
+http://221.13.234.81:8899/rtp/225.1.5.13:1324
+#EXTINF:-1 tvg-id="都市剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/都市剧场.png" group-title="河南安阳组播 河南联通",都市剧场
+http://221.13.234.81:8899/rtp/225.1.5.7:1318
+#EXTINF:-1 tvg-id="欢笑剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/欢笑剧场.png" group-title="河南安阳组播 河南联通",欢笑剧场
+http://221.13.234.81:8899/rtp/225.1.5.8:1319
+#EXTINF:-1 tvg-id="动漫秀场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/动漫秀场.png" group-title="河南安阳组播 河南联通",动漫秀场
+http://221.13.234.81:8899/rtp/225.1.5.9:1320
+#EXTINF:-1 tvg-id="优优宝贝" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/优优宝贝.png" group-title="河南安阳组播 河南联通",优优宝贝
+http://221.13.234.81:8899/rtp/225.1.5.17:1328
+#EXTINF:-1 tvg-id="四海钓鱼" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/四海钓鱼.png" group-title="河南安阳组播 河南联通",四海钓鱼
+http://221.13.234.81:8899/rtp/225.1.5.12:1323
+#EXTINF:-1 tvg-id="法治世界" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/法治世界.png" group-title="河南安阳组播 河南联通",法治世界
+http://221.13.234.81:8899/rtp/225.1.5.21:1332
+#EXTINF:-1 tvg-id="游戏风云" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/游戏风云.png" group-title="河南安阳组播 河南联通",游戏风云
+http://221.13.234.81:8899/rtp/225.1.5.14:1325
+#EXTINF:-1 tvg-id="金色学堂" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/金色学堂.png" group-title="河南安阳组播 河南联通",金色学堂
+http://221.13.234.81:8899/rtp/225.1.5.15:1326
+#EXTINF:-1 tvg-id="快乐垂钓" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/快乐垂钓.png" group-title="河南安阳组播 河南联通",快乐垂钓
+http://221.13.234.81:8899/rtp/225.1.5.10:1321
+#EXTINF:-1 tvg-id="茶频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/茶频道.png" group-title="河南安阳组播 河南联通",茶频道
+http://221.13.234.81:8899/rtp/225.1.5.11:1321
+#EXTINF:-1 tvg-id="信阳新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/信阳新闻综合.png" group-title="河南安阳组播 河南联通",信阳新闻综合
+http://221.13.234.81:8899/rtp/225.1.4.130:1166
+#EXTINF:-1 tvg-id="信阳文旅" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/信阳文旅.png" group-title="河南安阳组播 河南联通",信阳文旅
+http://221.13.234.81:8899/rtp/225.1.4.137:1173
+#EXTINF:-1 tvg-id="信阳浉河广电" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/信阳浉河广电.png" group-title="河南安阳组播 河南联通",信阳浉河广电
+http://221.13.234.81:8899/rtp/225.1.5.43:1353
+#EXTINF:-1 tvg-id="信阳平桥广电" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/信阳平桥广电.png" group-title="河南安阳组播 河南联通",信阳平桥广电
+http://221.13.234.81:8899/rtp/225.1.5.44:1354
+#EXTINF:-1 tvg-id="洛阳新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/洛阳新闻综合.png" group-title="河南安阳组播 河南联通",洛阳新闻综合
+http://221.13.234.81:8899/rtp/225.1.4.104:1133
+#EXTINF:-1 tvg-id="洛阳新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/洛阳新闻综合.png" group-title="河南安阳组播 河南联通",洛阳新闻综合
+http://221.13.234.81:8899/rtp/225.1.4.107:1135
+#EXTINF:-1 tvg-id="洛阳科教" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/洛阳科教.png" group-title="河南安阳组播 河南联通",洛阳科教
+http://221.13.234.81:8899/rtp/225.1.4.105:1134
+#EXTINF:-1 tvg-id="洛阳文旅" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/洛阳文旅.png" group-title="河南安阳组播 河南联通",洛阳文旅
+http://221.13.234.81:8899/rtp/225.1.4.106:1135
+#EXTINF:-1 tvg-id="淅川电视台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/淅川电视台.png" group-title="河南安阳组播 河南联通",淅川电视台
+http://221.13.234.81:8899/rtp/225.1.4.112:1292
+#EXTINF:-1 tvg-id="孟津综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/孟津综合.png" group-title="河南安阳组播 河南联通",孟津综合
+http://221.13.234.81:8899/rtp/225.1.5.22:1333
+#EXTINF:-1 tvg-id="宜阳综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宜阳综合.png" group-title="河南安阳组播 河南联通",宜阳综合
+http://221.13.234.81:8899/rtp/225.1.5.47:1357
+#EXTINF:-1 tvg-id="嵩县新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/嵩县新闻综合.png" group-title="河南安阳组播 河南联通",嵩县新闻综合
+http://221.13.234.81:8899/rtp/225.1.5.23:1335
+#EXTINF:-1 tvg-id="焦作综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/焦作综合.png" group-title="河南安阳组播 河南联通",焦作综合
+http://221.13.234.81:8899/rtp/225.1.4.128:1164
+#EXTINF:-1 tvg-id="焦作公共" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/焦作公共.png" group-title="河南安阳组播 河南联通",焦作公共
+http://221.13.234.81:8899/rtp/225.1.4.129:1165
+#EXTINF:-1 tvg-id="济源电视台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/济源电视台.png" group-title="河南安阳组播 河南联通",济源电视台
+http://221.13.234.81:8899/rtp/225.1.4.118:1147
+#EXTINF:-1 tvg-id="许昌综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/许昌综合.png" group-title="河南安阳组播 河南联通",许昌综合
+http://221.13.234.81:8899/rtp/225.1.4.108:1137
+#EXTINF:-1 tvg-id="许昌农业科教" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/许昌农业科教.png" group-title="河南安阳组播 河南联通",许昌农业科教
+http://221.13.234.81:8899/rtp/225.1.4.110:1139
+#EXTINF:-1 tvg-id="禹州电视台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/禹州电视台.png" group-title="河南安阳组播 河南联通",禹州电视台
+http://221.13.234.81:8899/rtp/225.1.4.238:1284
+#EXTINF:-1 tvg-id="临颍综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/临颍综合.png" group-title="河南安阳组播 河南联通",临颍综合
+http://221.13.234.81:8899/rtp/225.1.5.26:1337
+#EXTINF:-1 tvg-id="驻马店新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/驻马店新闻综合.png" group-title="河南安阳组播 河南联通",驻马店新闻综合
+http://221.13.234.81:8899/rtp/225.1.4.132:1168
+#EXTINF:-1 tvg-id="驻马店公共" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/驻马店公共.png" group-title="河南安阳组播 河南联通",驻马店公共
+http://221.13.234.81:8899/rtp/225.1.4.136:1172
+#EXTINF:-1 tvg-id="驻马店科教" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/驻马店科教.png" group-title="河南安阳组播 河南联通",驻马店科教
+http://221.13.234.81:8899/rtp/225.1.4.133:1168
+#EXTINF:-1 tvg-id="西平电视台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/西平电视台.png" group-title="河南安阳组播 河南联通",西平电视台
+http://221.13.234.81:8899/rtp/225.1.5.29:1341
+#EXTINF:-1 tvg-id="漯河新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/漯河新闻综合.png" group-title="河南安阳组播 河南联通",漯河新闻综合
+http://221.13.234.81:8899/rtp/225.1.4.126:1162
+#EXTINF:-1 tvg-id="漯河文旅" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/漯河文旅.png" group-title="河南安阳组播 河南联通",漯河文旅
+http://221.13.234.81:8899/rtp/225.1.4.127:1163
+#EXTINF:-1 tvg-id="舞阳新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/舞阳新闻综合.png" group-title="河南安阳组播 河南联通",舞阳新闻综合
+http://221.13.234.81:8899/rtp/225.1.5.27:1339
+#EXTINF:-1 tvg-id="南阳新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南阳新闻综合.png" group-title="河南安阳组播 河南联通",南阳新闻综合
+http://221.13.234.81:8899/rtp/225.1.4.114:1142
+#EXTINF:-1 tvg-id="南阳新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南阳新闻综合.png" group-title="河南安阳组播 河南联通",南阳新闻综合
+http://221.13.234.81:8899/rtp/225.1.4.115:1144
+#EXTINF:-1 tvg-id="南阳科教" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南阳科教.png" group-title="河南安阳组播 河南联通",南阳科教
+http://221.13.234.81:8899/rtp/225.1.4.116:1145
+#EXTINF:-1 tvg-id="邓州综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/邓州综合.png" group-title="河南安阳组播 河南联通",邓州综合
+http://221.13.234.81:8899/rtp/225.1.4.193:1243
+#EXTINF:-1 tvg-id="镇平新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/镇平新闻综合.png" group-title="河南安阳组播 河南联通",镇平新闻综合
+http://221.13.234.81:8899/rtp/225.1.5.24:1336
+#EXTINF:-1 tvg-id="三门峡新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/三门峡新闻综合.png" group-title="河南安阳组播 河南联通",三门峡新闻综合
+http://221.13.234.81:8899/rtp/225.1.4.134:1170
+#EXTINF:-1 tvg-id="三门峡文旅" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/三门峡文旅.png" group-title="河南安阳组播 河南联通",三门峡文旅
+http://221.13.234.81:8899/rtp/225.1.4.135:1171
+#EXTINF:-1 tvg-id="渑池新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/渑池新闻综合.png" group-title="河南安阳组播 河南联通",渑池新闻综合
+http://221.13.234.81:8899/rtp/225.1.4.246:1290
+#EXTINF:-1 tvg-id="卢氏综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/卢氏综合.png" group-title="河南安阳组播 河南联通",卢氏综合
+http://221.13.234.81:8899/rtp/225.1.5.57:1367
+#EXTINF:-1 tvg-id="陕州综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕州综合.png" group-title="河南安阳组播 河南联通",陕州综合
+http://221.13.234.81:8899/rtp/225.1.5.59:1369
+#EXTINF:-1 tvg-id="平顶山新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/平顶山新闻综合.png" group-title="河南安阳组播 河南联通",平顶山新闻综合
+http://221.13.234.81:8899/rtp/225.1.4.124:1160
+#EXTINF:-1 tvg-id="平顶山城市频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/平顶山城市频道.png" group-title="河南安阳组播 河南联通",平顶山城市频道
+http://221.13.234.81:8899/rtp/225.1.4.125:1161
+#EXTINF:-1 tvg-id="平顶山公共频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/平顶山公共频道.png" group-title="河南安阳组播 河南联通",平顶山公共频道
+http://221.13.234.81:8899/rtp/225.1.4.138:1173
+#EXTINF:-1 tvg-id="平教育台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/平教育台.png" group-title="河南安阳组播 河南联通",平教育台
+http://221.13.234.81:8899/rtp/225.1.5.55:1365
+#EXTINF:-1 tvg-id="舞钢电视台1" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/舞钢电视台1.png" group-title="河南安阳组播 河南联通",舞钢电视台1
+http://221.13.234.81:8899/rtp/225.1.4.218:1271
+#EXTINF:-1 tvg-id="郏县综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/郏县综合.png" group-title="河南安阳组播 河南联通",郏县综合
+http://221.13.234.81:8899/rtp/225.1.5.25:1337
+#EXTINF:-1 tvg-id="BRTV纪实科教" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BRTV纪实科教.png" group-title="河南安阳组播 河南联通",BRTV纪实科教
+http://221.13.234.81:8899/rtp/225.1.5.74:1384
+#EXTINF:-1 tvg-id="中华特产" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/中华特产.png" group-title="河南安阳组播 河南联通",中华特产
+http://221.13.234.81:8899/rtp/225.1.5.19:1330
+#EXTINF:-1 tvg-id="郑州新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/郑州新闻综合.png" group-title="河南安阳组播 河南联通",郑州新闻综合
+http://221.13.234.81:8899/rtp/225.1.4.140:1176
+#EXTINF:-1 tvg-id="郑州商都频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/郑州商都频道.png" group-title="河南安阳组播 河南联通",郑州商都频道
+http://221.13.234.81:8899/rtp/225.1.4.141:1177
+#EXTINF:-1 tvg-id="郑州文体旅游" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/郑州文体旅游.png" group-title="河南安阳组播 河南联通",郑州文体旅游
+http://221.13.234.81:8899/rtp/225.1.4.142:1178
+#EXTINF:-1 tvg-id="郑州豫剧频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/郑州豫剧频道.png" group-title="河南安阳组播 河南联通",郑州豫剧频道
+http://221.13.234.81:8899/rtp/225.1.4.146:1182
+#EXTINF:-1 tvg-id="郑州妇女儿童" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/郑州妇女儿童.png" group-title="河南安阳组播 河南联通",郑州妇女儿童
+http://221.13.234.81:8899/rtp/225.1.4.147:1183
+#EXTINF:-1 tvg-id="郑州都市生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/郑州都市生活.png" group-title="河南安阳组播 河南联通",郑州都市生活
+http://221.13.234.81:8899/rtp/225.1.4.149:1185
+#EXTINF:-1 tvg-id="郑州教育台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/郑州教育台.png" group-title="河南安阳组播 河南联通",郑州教育台
+http://221.13.234.81:8899/rtp/225.1.4.191:1241
+#EXTINF:-1 tvg-id="新郑综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/新郑综合.png" group-title="河南安阳组播 河南联通",新郑综合
+http://221.13.234.81:8899/rtp/225.1.4.243:1289
+#EXTINF:-1 tvg-id="巩义综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/巩义综合.png" group-title="河南安阳组播 河南联通",巩义综合
+http://221.13.234.81:8899/rtp/225.1.5.50:1360
+#EXTINF:-1 tvg-id="登封综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/登封综合.png" group-title="河南安阳组播 河南联通",登封综合
+http://221.13.234.81:8899/rtp/225.1.4.240:1286
+#EXTINF:-1 tvg-id="新密综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/新密综合.png" group-title="河南安阳组播 河南联通",新密综合
+http://221.13.234.81:8899/rtp/225.1.4.239:1285
+#EXTINF:-1 tvg-id="欢腾购物+" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/欢腾购物+.png" group-title="河南安阳组播 河南联通",欢腾购物+
+http://221.13.234.81:8899/rtp/225.1.4.236:1282
+#EXTINF:-1 tvg-id="健康河南" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/健康河南.png" group-title="河南安阳组播 河南联通",健康河南
+http://221.13.234.81:8899/rtp/225.1.5.48:1358
