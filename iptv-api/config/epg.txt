@@ -9,3 +9,10 @@ https://raw.githubusercontent.com/kuke31/xmlgz/main/e.xml.gz
 
 # 回看七天压缩包（含当天）文件
 https://raw.githubusercontent.com/kuke31/xmlgz/main/all.xml.gz
+
+
+# 香港
+https://iptv-epg.org/files/epg-hk.xml.gz
+
+# 台湾
+https://iptv-epg.org/files/epg-tw.xml.gz
