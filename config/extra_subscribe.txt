@@ -24,6 +24,25 @@ https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 https://gitee.com/lwr851/live/raw/master/iptv.m3u
 
 
+
+# 临时 iptv-org
+# iptv-org（中国）
+https://iptv-org.github.io/iptv/countries/cn.m3u
+# iptv-org（香港）
+https://iptv-org.github.io/iptv/countries/hk.m3u
+# iptv-org（澳门）
+https://iptv-org.github.io/iptv/countries/mo.m3u
+# iptv-org（台湾）
+https://iptv-org.github.io/iptv/countries/tw.m3u
+
+
+https://epg.pw/test_channels_taiwan.m3u
+
+
+
+
+
+
 # 想让某些订阅不参与测速、始终排结果最前，可以在下面写 [WHITELIST] 段再列链接：
 # [WHITELIST]
 # 
