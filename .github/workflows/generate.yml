@@ -86,6 +86,8 @@ jobs:
           pipenv install --deploy
       - name: Generate playlist
         working-directory: iptv-api
+        env:
+          IPTV_API_ARTIFACT_BASE_URL: https://javin-66.github.io/iptv-probe/epg
         run: pipenv run dev
 
       - name: Collect results
