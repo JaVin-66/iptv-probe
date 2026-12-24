@@ -66,6 +66,13 @@ jobs:
             echo "无 config/extra_subscribe.txt，跳过固定订阅"
           fi
 
+      # 每轮清理上一轮提交回仓库的历史日志与订阅快照，避免 Pages 包越滚越大
+      - name: Clean previous artifacts
+        run: |
+          rm -rf output/log/subscribe output/log/*.jsonl output/log/*.log output/screenshots
+          rm -rf iptv-api/output
+          echo "已清理历史产物；剩余 output 文件数: $(find output -type f 2>/dev/null | wc -l)"
+
       - uses: actions/setup-python@v6
         with:
           python-version: '3.14'
