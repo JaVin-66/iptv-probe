@@ -14,6 +14,13 @@ https://gitee.com/lwr851/live/raw/master/iptv.m3u
 # 虎牙一起看（肥羊）
 https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/huyayqk.m3u
 
+# 中国香港 M3U 直播源（AutoM3U）
+https://a.autom3u.com/playlist/country/hk.m3u
+
+# 中国台湾 M3U 直播源（AutoM3U）
+https://a.autom3u.com/playlist/country/tw.m3u
+
+
 # 想让某些订阅不参与测速、始终排结果最前，可以在下面写 [WHITELIST] 段再列链接：
 # [WHITELIST]
 # 
