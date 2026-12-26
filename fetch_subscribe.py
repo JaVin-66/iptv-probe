@@ -3,7 +3,14 @@
 """
 daily-subscribe: 从 IPTV神器Pro 收集「新上线/存活」IP 的直出订阅链接，
 生成 iptv-api 可直接读取的 config/subscribe.txt。
-不做测速、不做频道表格解析、不生成播放列表本身。
+
+本版在 fetch_subscribe_gd.py 基础上改动：
+  1. 新增「广东地区专页」：t=<type>&province=gd&limit=20&page=N
+     （与官网地区下拉框一致的参数），不再靠全量翻页碰运气。
+  2. 广东专页的行优先纳入 picked，再由地区保底稳定排序推到队首。
+  3. 广东行被筛时打印原始 status 全文，便于判断"存活两三天"为什么没收。
+  4. 页失败单独重试 1 次（429 退避耗尽时救回该页）。
+  其余（签名、直出自检、MAX_PER_TYPE=20、地区保底、年龄上限、汇总格式）全部不变。
 """
 import os
 import re
@@ -23,13 +30,16 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
 BASE = "https://iptv.cqshushu.com/index.php"
 
 TYPES = ["multicast", "hotel", "migu", "other"]
-MAX_PAGES = 6          # 每类最多翻几页（原 4；多翻两页，避免地区被前几页挤掉）
-MAX_PER_TYPE = 20      # 每类最多保留几条直出链接（下游测速容量，保持不变）
+MAX_PAGES = 6          # 全量列表每类最多翻几页
+MAX_PER_TYPE = 20      # 每类最多保留几条直出链接（下游测速容量，不变）
 MAX_PICK = 60          # 每类内部候选上限，仅用于筛选，不等于请求数
-# 地区保底：类型描述里含这些词的 IP 会被稳定排到前面，保证不被 20 条上限截断
 PRIORITY_KEYWORDS = ("广东", "汕头", "潮州", "揭阳", "汕尾")
-MAX_AGE_HOURS = 96     # 其他地区：只保留最近 N 小时更新过的
-PRIORITY_AGE_HOURS = 168  # 广东/潮汕类型单独放宽到 7 天；只对这类生效，不带入其他地区
+MAX_AGE_HOURS = 96        # 其他地区：只保留最近 N 小时更新过的
+PRIORITY_AGE_HOURS = 168  # 广东/潮汕类型单独放宽到 7 天
+GD_PROVINCE = "gd"        # 官网下拉框里「广东」的 code
+GD_PAGES = 3              # 广东专页最多翻几页（每页 1 个签名请求，很轻）
+GD_QUOTA = 10             # 广东最多占该类的前 N 条，避免整类只剩广东
+PAGE_FAIL_RETRY = 1       # 页失败额外重试次数
 DELAY = 0.8            # 请求间隔，防 429
 RETRIES = 5
 OUT_FILE = "config/subscribe.txt"
@@ -137,6 +147,24 @@ def build_direct_url(s, t, fmt):
     return BASE + "?" + urlencode({"s": s, "t": t, "channels": 1, "format": fmt})
 
 
+def fetch_page(q, sess, t, page, tag):
+    """取一页并解析；页失败额外重试 PAGE_FAIL_RETRY 次。返回 rows 或 None。"""
+    for extra in range(PAGE_FAIL_RETRY + 1):
+        try:
+            data = signed_get(q, sess).json()
+            if data.get("status") != "success":
+                print(f"  [{t}] {tag}第{page}页返回 {data.get('status')}")
+                return None
+            return parse_rows(data.get("html", ""))
+        except Exception as e:
+            if extra >= PAGE_FAIL_RETRY:
+                print(f"  [{t}] {tag}第{page}页失败: {type(e).__name__} {e}")
+                return None
+            print(f"  [{t}] {tag}第{page}页失败，{30}s 后重试一次: {type(e).__name__}")
+            time.sleep(30)
+    return None
+
+
 def main():
     now = datetime.now(CN_TZ)
     sess = requests.Session()
@@ -144,26 +172,14 @@ def main():
     seen_p = set()
 
     print("===== daily-subscribe 开始 =====")
-    print(f"北京时间: {now:%Y-%m-%d %H:%M:%S} | 新鲜度上限: {MAX_AGE_HOURS}h")
+    print(f"北京时间: {now:%Y-%m-%d %H:%M:%S} | 新鲜度上限: {MAX_AGE_HOURS}h（广东 {PRIORITY_AGE_HOURS}h）")
 
     for t in TYPES:
         picked = []
-        for page in range(1, MAX_PAGES + 1):
-            q = urlencode({"t": t, "limit": 20, "page": page})
-            try:
-                r = signed_get(q, sess)
-                data = r.json()
-            except Exception as e:
-                print(f"  [{t}] 第{page}页失败: {type(e).__name__} {e}")
-                break
-            if data.get("status") != "success":
-                print(f"  [{t}] 第{page}页返回 {data.get('status')}")
-                break
-            rows = parse_rows(data.get("html", ""))
-            gd_rows = [r for r in rows if any(k in r["type"] for k in PRIORITY_KEYWORDS)]
-            print(f"  [{t}] 第{page}页 {len(rows)} 行（其中广东类型 {len(gd_rows)} 行）")
-            if not rows:
-                break
+
+        def collect(rows, tag):
+            """把一批行按 usable 纳入 picked，广东行被筛时打印诊断。"""
+            added = 0
             for row in rows:
                 is_gd = any(k in row["type"] for k in PRIORITY_KEYWORDS)
                 if row["p"] in seen_p:
@@ -171,12 +187,47 @@ def main():
                 if not usable(row, now):
                     if is_gd:
                         dt = parse_dt(row["update"]) or parse_dt(row["online"])
-                        why = "状态不符" if not ("新上线" in row["status"] or "存活" in row["status"]) else (
-                            f"超龄 {(now-dt).total_seconds()/3600:.1f}h" if dt else "时间不可解析")
+                        if not ("新上线" in row["status"] or "存活" in row["status"]):
+                            why = f"状态不符（原始状态='{row['status']}'）"
+                        else:
+                            why = (f"超龄 {(now - dt).total_seconds() / 3600:.1f}h" if dt
+                                   else "时间不可解析")
                         print(f"    [诊断] 广东行被筛: {row['host']} | {row['type']} | {why}")
                     continue
                 seen_p.add(row["p"])
                 picked.append(row)
+                added += 1
+            return added
+
+        # ---- ① 广东地区专页：与官网下拉框一致，直接拿广东的列表 ----
+        gd_pages_ok = 0
+        if t in ("multicast", "hotel", "migu"):
+            for gp in range(1, GD_PAGES + 1):
+                q = urlencode({"t": t, "province": GD_PROVINCE, "limit": 20, "page": gp})
+                rows = fetch_page(q, sess, t, gp, "广东专页")
+                if rows is None:
+                    break
+                gd_rows = [r for r in rows if any(k in r["type"] for k in PRIORITY_KEYWORDS)]
+                print(f"  [{t}] 广东专页第{gp}页 {len(rows)} 行（其中广东类型 {len(gd_rows)} 行）")
+                if not rows:
+                    break
+                collect(rows, "广东专页")
+                gd_pages_ok += 1
+                if len(picked) >= MAX_PICK:
+                    break
+            print(f"  [{t}] 广东专页成功 {gd_pages_ok} 页，当前候选 {len(picked)} 个")
+
+        # ---- ② 全量列表翻页（保持原有逻辑，补其他地区）----
+        for page in range(1, MAX_PAGES + 1):
+            q = urlencode({"t": t, "limit": 20, "page": page})
+            rows = fetch_page(q, sess, t, page, "")
+            if rows is None:
+                break
+            gd_rows = [r for r in rows if any(k in r["type"] for k in PRIORITY_KEYWORDS)]
+            print(f"  [{t}] 第{page}页 {len(rows)} 行（其中广东类型 {len(gd_rows)} 行）")
+            if not rows:
+                break
+            collect(rows, "")
             if len(picked) >= MAX_PICK:
                 break
 
@@ -184,10 +235,15 @@ def main():
         picked.sort(key=lambda r: 0 if any(k in r["type"] for k in PRIORITY_KEYWORDS) else 1)
         gd_picked = [r for r in picked if any(k in r["type"] for k in PRIORITY_KEYWORDS)]
         print(f"  [{t}] 入选 {len(picked)} 个 IP（地区保底已启用；其中广东类型 {len(gd_picked)} 个）")
+
         got = 0
+        gd_got = 0
         for row in picked:
             if got >= MAX_PER_TYPE:
                 break
+            is_gd = any(k in row["type"] for k in PRIORITY_KEYWORDS)
+            if is_gd and gd_got >= GD_QUOTA:
+                continue
             try:
                 d = signed_get(urlencode({"p": row["p"], "t": t}), sess)
                 s = find_s_token(d.text)
@@ -210,6 +266,8 @@ def main():
                     continue
                 results.append((t, row["type"], url, row["host"], row["status"], row["update"]))
                 got += 1
+                if is_gd:
+                    gd_got += 1
                 print(f"    [+] {row['host']} | {row['type']} | {row['status']}")
             except Exception as e:
                 print(f"    [-] {row['host']} 异常 {type(e).__name__}: {e}")
