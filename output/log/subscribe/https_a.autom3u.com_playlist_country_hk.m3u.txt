@@ -1,9 +1,9 @@
 #EXTM3U x-tvg-url="https://epg.pw/xmltv/epg_HK.xml.gz"
-#EXTINF:-1 tvg-id="b19287c3-013a-54ae-a633-e54d65aad18d" tvg-name="RTHK TV 31" group-title="General" tvg-country="HK" tvg-language="en",RTHK TV 31
-https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
-#EXTINF:-1 tvg-id="3212802f-7e6b-56aa-a2de-6047a25d321e" tvg-name="RTHK TV 31 (港台電視31)" group-title="General" tvg-country="HK" tvg-language="zh",RTHK TV 31 (港台電視31)
-https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="9e41bce4-fc27-51e8-8616-5dc9fb10bd13" tvg-name="NewsWorld" group-title="News" tvg-country="HK" tvg-language="zh",NewsWorld
 https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8
 #EXTINF:-1 tvg-id="4d4be295-5afe-5d38-8897-d4609c5b7ff1" tvg-name="Pet Club TV" group-title="Entertainment" tvg-country="HK" tvg-language="en",Pet Club TV
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="b19287c3-013a-54ae-a633-e54d65aad18d" tvg-name="RTHK TV 31" group-title="General" tvg-country="HK" tvg-language="en",RTHK TV 31
+https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
+#EXTINF:-1 tvg-id="3212802f-7e6b-56aa-a2de-6047a25d321e" tvg-name="RTHK TV 31 (港台電視31)" group-title="General" tvg-country="HK" tvg-language="zh",RTHK TV 31 (港台電視31)
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
