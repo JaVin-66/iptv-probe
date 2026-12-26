@@ -26,6 +26,8 @@ https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/huyayqk.m3u
 https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/douyuyqk.m3u
 # YY轮播
 https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/yylunbo.m3u
+# Mursor的IPTV直播源
+https://free.ottiptv.cc/iptv.m3u?userid=9208350858&sign=41cc43368aa03ebb8788726eceb47e0406fa50f896cd0e56d5750769a492ff90ed34c2e6e9b3f053b5f958faf683a5826ebad07f23926ef8dbd18bf08e4149a4dde9e2cfeb6dac&auth_token=f43aae1c257f3b6d21f114b09524e343
 
 # 想让某些订阅不参与测速、始终排结果最前，可以在下面写 [WHITELIST] 段再列链接：
 # [WHITELIST]
