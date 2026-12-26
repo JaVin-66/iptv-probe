@@ -1,0 +1,39 @@
+#EXTM3U x-tvg-url="https://epg.pw/xmltv/epg_TW.xml.gz"
+#EXTINF:-1 tvg-id="c996eab5-8d18-594b-a181-a8a64e5dfc7b" tvg-name="TVBS Asia" group-title="Entertainment" tvg-country="TW" tvg-language="zh",TVBS Asia
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-id="4086cad7-6b81-5cb3-8c68-f48d93e6a529" tvg-name="Taiwan Indigenous TV" group-title="General" tvg-country="TW" tvg-language="en",Taiwan Indigenous TV
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-id="b433fdf6-a7fd-50b3-af87-a8f10190d6c9" tvg-name="Beautiful Life TV" group-title="Religious" tvg-country="TW" tvg-language="en",Beautiful Life TV
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="ff04a4ab-5ea1-544d-b346-9ce6ec1dd00f" tvg-name="GOOD TV CH2 真理台" group-title="Religious" tvg-country="TW" tvg-language="zh",GOOD TV CH2 真理台
+https://live.streamingfast.net/osmflivech2.m3u8
+#EXTINF:-1 tvg-id="6f39eb20-4ca0-5e46-813e-76b73cfa3b16" tvg-name="CGNTV Chinese" group-title="Religious" tvg-country="TW" tvg-language="en",CGNTV Chinese
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-id="3f305249-cdfb-5cef-a886-d61de6908d00" tvg-name="GOOD TV CH1 綜合台" group-title="Religious" tvg-country="TW" tvg-language="zh",GOOD TV CH1 綜合台
+https://live.streamingfast.net/osmflivech1.m3u8
+#EXTINF:-1 tvg-id="4d5a5fa5-0532-5729-af92-16250ce68e24" tvg-name="Congress Channel 1 Ⓨ" group-title="Taiwan" tvg-country="TW" tvg-language="zh",Congress Channel 1 Ⓨ
+https://www.youtube.com/watch?v=x6XVbD7Ln78
+#EXTINF:-1 tvg-id="7e47b46b-bfe9-5743-afea-41fb1a1208a5" tvg-name="FTV News (民視新聞台) Ⓨ" group-title="Taiwan" tvg-country="TW" tvg-language="en",FTV News (民視新聞台) Ⓨ
+https://www.youtube.com/watch?v=ylYJSBUgaMA
+#EXTINF:-1 tvg-id="8b5ee646-6120-528f-8fca-cc436d093e0b" tvg-name="唯心電視" group-title="Religious" tvg-country="TW" tvg-language="zh",唯心電視
+https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 tvg-id="dd27e41b-eaba-5457-a5e9-4993d6bd3c1e" tvg-name="CTV (中視) Ⓨ" group-title="Taiwan" tvg-country="TW" tvg-language="zh",CTV (中視) Ⓨ
+https://www.youtube.com/c/twctvnews/live
+#EXTINF:-1 tvg-id="53399881-a51f-5c58-8685-2752bdbdd23e" tvg-name="PTS (公視主頻) Ⓨ" group-title="Taiwan" tvg-country="TW" tvg-language="en",PTS (公視主頻) Ⓨ
+https://www.youtube.com/channel/UCXgIO9jJVsX5_2ideiSkfvA/live
+#EXTINF:-1 tvg-id="5c0cecdb-56da-5981-bbad-097063c5e17e" tvg-name="TTV News (台視新聞台) Ⓨ" group-title="Taiwan" tvg-country="TW" tvg-language="zh",TTV News (台視新聞台) Ⓨ
+https://www.youtube.com/@TTV_NEWS/live
+#EXTINF:-1 tvg-id="c6f6454f-805f-53bf-8138-caef9db47442" tvg-name="Dali TV (大立電視台)" group-title="General" tvg-country="TW" tvg-language="zh",Dali TV (大立電視台)
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+#EXTINF:-1 tvg-id="772a7585-a533-5c90-bbc6-60aa08fb52b0" tvg-name="PTS Taigi (公視台語台) Ⓨ Ⓖ" group-title="Taiwan" tvg-country="TW" tvg-language="zh",PTS Taigi (公視台語台) Ⓨ Ⓖ
+https://www.youtube.com/watch?v=6KlRR_DGhmI
+#EXTINF:-1 tvg-id="0becb8ff-f81a-56a2-bb63-42a5ec9b51f9" tvg-name="Congress Channel 2 Ⓨ" group-title="Taiwan" tvg-country="TW" tvg-language="en",Congress Channel 2 Ⓨ
+https://www.youtube.com/watch?v=Lj8OWF6nzcg
+#EXTINF:-1 tvg-id="c19aaa0b-a23b-5079-ae77-5fea04f95c14" tvg-name="TTV Main Channel (臺灣電視台) Ⓨ Ⓖ" group-title="Taiwan" tvg-country="TW" tvg-language="zh",TTV Main Channel (臺灣電視台) Ⓨ Ⓖ
+https://www.youtube.com/watch?v=uDqQo8a7Xmk
+#EXTINF:-1 tvg-id="001d1ed1-7766-5126-ba92-52365710bec8" tvg-name="Supreme Master TV" group-title="General" tvg-country="TW" tvg-language="en",Supreme Master TV
+https://lbs-us1.suprememastertv.com/720p.m3u8
+#EXTINF:-1 tvg-id="77129ec4-eeae-5af5-aeb1-6dfc91c4d2d9" tvg-name="CTV News Channel (中視新聞台) Ⓨ" group-title="Taiwan" tvg-country="TW" tvg-language="zh",CTV News Channel (中視新聞台) Ⓨ
+https://www.youtube.com/watch?v=TCnaIE_SAtM
+#EXTINF:-1 tvg-id="8e560635-22b2-554b-9b9d-b6985c9a329b" tvg-name="TaiwanPlus Ⓨ" group-title="Taiwan" tvg-country="TW" tvg-language="en",TaiwanPlus Ⓨ
+https://www.youtube.com/watch?v=dZp87qnWelE
