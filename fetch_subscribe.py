@@ -25,10 +25,11 @@ BASE = "https://iptv.cqshushu.com/index.php"
 TYPES = ["multicast", "hotel", "migu", "other"]
 MAX_PAGES = 6          # 每类最多翻几页（原 4；多翻两页，避免地区被前几页挤掉）
 MAX_PER_TYPE = 20      # 每类最多保留几条直出链接（下游测速容量，保持不变）
-MAX_PICK = 40          # 每类内部候选上限，仅用于筛选，不等于请求数
+MAX_PICK = 60          # 每类内部候选上限，仅用于筛选，不等于请求数
 # 地区保底：类型描述里含这些词的 IP 会被稳定排到前面，保证不被 20 条上限截断
 PRIORITY_KEYWORDS = ("广东", "汕头", "潮州", "揭阳", "汕尾")
-MAX_AGE_HOURS = 96     # 只保留最近 N 小时更新过的
+MAX_AGE_HOURS = 96     # 其他地区：只保留最近 N 小时更新过的
+PRIORITY_AGE_HOURS = 168  # 广东/潮汕类型单独放宽到 7 天；只对这类生效，不带入其他地区
 DELAY = 0.8            # 请求间隔，防 429
 RETRIES = 5
 OUT_FILE = "config/subscribe.txt"
@@ -112,7 +113,10 @@ def usable(row, now):
     dt = parse_dt(row["update"]) or parse_dt(row["online"])
     if dt is None:
         return False
-    return (now - dt).total_seconds() / 3600 <= MAX_AGE_HOURS
+    age_limit = (PRIORITY_AGE_HOURS
+                 if any(k in row["type"] for k in PRIORITY_KEYWORDS)
+                 else MAX_AGE_HOURS)
+    return (now - dt).total_seconds() / 3600 <= age_limit
 
 
 def find_s_token(detail_text):
@@ -156,11 +160,20 @@ def main():
                 print(f"  [{t}] 第{page}页返回 {data.get('status')}")
                 break
             rows = parse_rows(data.get("html", ""))
-            print(f"  [{t}] 第{page}页 {len(rows)} 行")
+            gd_rows = [r for r in rows if any(k in r["type"] for k in PRIORITY_KEYWORDS)]
+            print(f"  [{t}] 第{page}页 {len(rows)} 行（其中广东类型 {len(gd_rows)} 行）")
             if not rows:
                 break
             for row in rows:
-                if (row["p"] in seen_p or not usable(row, now)):
+                is_gd = any(k in row["type"] for k in PRIORITY_KEYWORDS)
+                if row["p"] in seen_p:
+                    continue
+                if not usable(row, now):
+                    if is_gd:
+                        dt = parse_dt(row["update"]) or parse_dt(row["online"])
+                        why = "状态不符" if not ("新上线" in row["status"] or "存活" in row["status"]) else (
+                            f"超龄 {(now-dt).total_seconds()/3600:.1f}h" if dt else "时间不可解析")
+                        print(f"    [诊断] 广东行被筛: {row['host']} | {row['type']} | {why}")
                     continue
                 seen_p.add(row["p"])
                 picked.append(row)
@@ -169,7 +182,8 @@ def main():
 
         # 稳定排序：优先地区在前，同组内保持网站原始顺序
         picked.sort(key=lambda r: 0 if any(k in r["type"] for k in PRIORITY_KEYWORDS) else 1)
-        print(f"  [{t}] 入选 {len(picked)} 个 IP（地区保底已启用）")
+        gd_picked = [r for r in picked if any(k in r["type"] for k in PRIORITY_KEYWORDS)]
+        print(f"  [{t}] 入选 {len(picked)} 个 IP（地区保底已启用；其中广东类型 {len(gd_picked)} 个）")
         got = 0
         for row in picked:
             if got >= MAX_PER_TYPE:
