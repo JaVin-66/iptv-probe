@@ -29,10 +29,10 @@ CCTV-风云足球
 CCTV-电视指南
 CCTV-世界地理
 CCTV-兵器科技
-CETV-1 综合教育
-CETV-2 空中课堂
-CETV-3 北京地面
-CETV-4 职业教育
+CETV-1
+CETV-2
+CETV-3
+CETV-4
 
 📡卫视频道,#genre#
 广东卫视
