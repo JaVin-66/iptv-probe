@@ -1,144 +1,144 @@
 #EXTM3U x-tvg-url="https://javin-66.github.io/iptv-probe/epg/epg.gz"
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-1.png" group-title="🕘️更新时间",2026-12-27 07:53:08
+#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-1.png" group-title="🕘️更新时间",2026-12-27 18:56:24
 http://113.90.154.189:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" group-title="📺央视频道",CCTV-1
 http://113.90.154.189:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" group-title="📺央视频道",CCTV-1
-http://122.136.195.178:8085/hls/1/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-1.png" group-title="📺央视频道",CCTV-1
-http://183.6.101.149:4023/rtp/239.77.0.86:5146
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-1.png" group-title="📺央视频道",CCTV-1
 http://27.223.171.126:4002/rtp/239.253.254.77:8000
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-1.png" group-title="📺央视频道",CCTV-1
-http://183.6.101.149:4023/rtp/239.77.0.129:5146
+http://183.6.101.149:4023/rtp/239.77.0.86:5146
+#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-1.png" group-title="📺央视频道",CCTV-1
+http://122.246.144.119:8188/rtp/233.50.201.118:5140
+#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-1.png" group-title="📺央视频道",CCTV-1
+http://27.223.169.172:4004/rtp/239.253.254.77:8000
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png" group-title="📺央视频道",CCTV-2
 http://113.90.154.189:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png" group-title="📺央视频道",CCTV-2
-http://222.169.85.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-2.png" group-title="📺央视频道",CCTV-2
-http://183.6.101.149:4023/rtp/239.77.0.137:5146
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-2.png" group-title="📺央视频道",CCTV-2
 http://122.246.145.231:8188/rtp/233.50.200.25:5140
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-2.png" group-title="📺央视频道",CCTV-2
-http://122.246.144.119:8188/rtp/233.50.200.25:5140
+http://122.246.145.231:8188/rtp/233.50.201.119:5140
+#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-2.png" group-title="📺央视频道",CCTV-2
+http://183.6.101.149:4023/rtp/239.77.1.158:5146
+#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-2.png" group-title="📺央视频道",CCTV-2
+http://27.223.171.126:4002/rtp/239.253.254.232:8000
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV3.png" group-title="📺央视频道",CCTV-3
 http://113.90.154.189:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV3.png" group-title="📺央视频道",CCTV-3
-http://122.136.195.178:8085/hls/3/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV3.png" group-title="📺央视频道",CCTV-3
-http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-3.png" group-title="📺央视频道",CCTV-3
+http://122.246.144.119:8188/rtp/233.50.200.107:5140
+#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-3.png" group-title="📺央视频道",CCTV-3
+http://27.223.169.172:4004/rtp/239.253.254.191:8000
+#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-3.png" group-title="📺央视频道",CCTV-3
+http://60.223.78.230:7000/rtp/226.0.2.208:9576
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-3.png" group-title="📺央视频道",CCTV-3
 http://27.223.171.126:4002/rtp/239.253.254.191:8000
-#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-3.png" group-title="📺央视频道",CCTV-3
-http://183.6.101.149:4023/rtp/239.77.1.7:5146
+#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png" group-title="📺央视频道",CCTV-4
+http://173.208.234.146/live/cctv4.m3u8
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png" group-title="📺央视频道",CCTV-4
 http://107.150.60.122/live/cctv4hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png" group-title="📺央视频道",CCTV-4
 http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png" group-title="📺央视频道",CCTV-4
-http://173.208.234.146/live/cctv4.m3u8
-#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png" group-title="📺央视频道",CCTV-4
-http://122.136.195.178:8085/hls/4/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png" group-title="📺央视频道",CCTV-4
 http://113.90.154.189:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png" group-title="📺央视频道",CCTV-4
+http://36.136.38.87:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" group-title="📺央视频道",CCTV-5
-http://113.90.154.189:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" group-title="📺央视频道",CCTV-5
-http://122.136.195.178:8085/hls/5/index.m3u8
+http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-5.png" group-title="📺央视频道",CCTV-5
+http://122.246.145.231:8188/rtp/233.50.201.193:5140
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-5.png" group-title="📺央视频道",CCTV-5
 http://183.6.101.149:4023/rtp/239.77.1.8:5146
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-5.png" group-title="📺央视频道",CCTV-5
-http://183.6.101.149:4023/rtp/239.77.0.170:5146
+http://122.246.144.119:8188/rtp/233.50.201.108:5140
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-5.png" group-title="📺央视频道",CCTV-5
-http://27.223.171.126:4002/rtp/239.253.254.192:8000
+http://122.246.145.231:8188/rtp/233.50.201.194:5140
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" group-title="📺央视频道",CCTV-5+
 http://45.192.97.170:8880/play/1837.m3u8
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" group-title="📺央视频道",CCTV-5+
 http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-5+.png" group-title="📺央视频道",CCTV-5+
+http://27.223.169.172:4004/rtp/239.253.254.80:8000
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5+.png" group-title="📺央视频道",CCTV-5+
 http://113.90.154.189:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-5+.png" group-title="📺央视频道",CCTV-5+
-http://183.6.101.149:4023/rtp/239.77.1.31:5146
-#EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-5+.png" group-title="📺央视频道",CCTV-5+
-http://27.223.171.126:4002/rtp/239.253.254.80:8000
-#EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV6.png" group-title="📺央视频道",CCTV-6
-http://69.30.245.50/live/cctv6.m3u8
+http://122.246.145.231:8188/rtp/233.50.201.220:5140
 #EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV6.png" group-title="📺央视频道",CCTV-6
 http://107.150.60.122/live/cctv6hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV6.png" group-title="📺央视频道",CCTV-6
-http://113.90.154.189:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+http://69.30.245.50/live/cctv6.m3u8
+#EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-6.png" group-title="📺央视频道",CCTV-6
+http://122.246.145.231:8188/rtp/233.50.201.198:5140
 #EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-6.png" group-title="📺央视频道",CCTV-6
 http://183.6.101.149:4023/rtp/239.77.0.171:5146
-#EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV6.png" group-title="📺央视频道",CCTV-6
-http://122.136.195.178:8085/hls/6/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-6.png" group-title="📺央视频道",CCTV-6
+http://27.223.171.126:4002/rtp/239.253.254.193:8000
+#EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png" group-title="📺央视频道",CCTV-7
+http://107.150.60.122/live/cctv7hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png" group-title="📺央视频道",CCTV-7
 http://113.90.154.189:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png" group-title="📺央视频道",CCTV-7
-http://107.150.60.122/live/cctv7hd.m3u8
+http://36.136.38.87:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-7.png" group-title="📺央视频道",CCTV-7
-http://183.6.101.149:4023/rtp/239.77.1.159:5146
+http://27.223.171.126:4002/rtp/239.253.254.233:8000
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-7.png" group-title="📺央视频道",CCTV-7
-http://183.6.101.149:4023/rtp/239.77.0.138:5146
-#EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-7.png" group-title="📺央视频道",CCTV-7
-http://122.246.144.119:8188/rtp/233.50.200.24:5140
-#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png" group-title="📺央视频道",CCTV-8
-http://113.90.154.189:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png" group-title="📺央视频道",CCTV-8
-http://104.152.209.49:8181/720p/cctv8.m3u8
-#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png" group-title="📺央视频道",CCTV-8
-http://122.136.195.178:8085/hls/8/index.m3u8
+http://122.246.145.231:8188/rtp/233.50.201.120:5140
+#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-8.png" group-title="📺央视频道",CCTV-8
+http://27.223.171.126:4002/rtp/239.253.254.194:8000
+#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-8.png" group-title="📺央视频道",CCTV-8
+http://122.246.145.231:8188/rtp/233.50.200.110:5140
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-8.png" group-title="📺央视频道",CCTV-8
 http://183.6.101.149:4023/rtp/239.77.1.10:5146
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-8.png" group-title="📺央视频道",CCTV-8
 http://183.6.101.149:4023/rtp/239.77.0.172:5146
+#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-8.png" group-title="📺央视频道",CCTV-8
+http://122.246.144.119:8188/rtp/233.50.201.199:5140
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png" group-title="📺央视频道",CCTV-9
 http://45.192.97.170:8880/play/1841.m3u8
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png" group-title="📺央视频道",CCTV-9
 http://192.151.150.154/live/cctv9hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png" group-title="📺央视频道",CCTV-9
-http://38.75.136.137:98/gslb/dsdqpub/cctv9hd.m3u8?auth=testpub
+http://173.208.234.146/live/cctv9.m3u8
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png" group-title="📺央视频道",CCTV-9
 http://38.75.136.137:98/gslb/dsdqbv/cctv9hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png" group-title="📺央视频道",CCTV-9
-http://173.208.234.146/live/cctv9.m3u8
+http://38.75.136.137:98/gslb/dsdqpub/cctv9hd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV10.png" group-title="📺央视频道",CCTV-10
 http://173.208.234.146/live/cctv10.m3u8
-#EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV10.png" group-title="📺央视频道",CCTV-10
-http://113.90.154.189:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-10.png" group-title="📺央视频道",CCTV-10
+http://122.246.145.231:8188/rtp/233.50.201.122:5140
+#EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-10.png" group-title="📺央视频道",CCTV-10
+http://27.223.169.172:4004/rtp/239.253.254.234:8000
 #EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-10.png" group-title="📺央视频道",CCTV-10
 http://183.6.101.149:4023/rtp/239.77.0.134:5146
 #EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-10.png" group-title="📺央视频道",CCTV-10
-http://183.6.101.149:4023/rtp/239.77.1.113:5146
-#EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-10.png" group-title="📺央视频道",CCTV-10
-http://122.246.144.119:8188/rtp/233.50.201.122:5140
+http://27.223.171.126:4002/rtp/239.253.254.234:8000
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png" group-title="📺央视频道",CCTV-11
 http://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/chunklist_w744036192_b1000000.m3u8
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png" group-title="📺央视频道",CCTV-11
 http://113.90.154.189:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png" group-title="📺央视频道",CCTV-11
-http://104.152.209.49:8181/720p/cctv11.m3u8
-#EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png" group-title="📺央视频道",CCTV-11
-http://122.136.195.178:8085/hls/11/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-11.png" group-title="📺央视频道",CCTV-11
+http://27.223.171.126:4002/rtp/239.253.254.169:8000
+#EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-11.png" group-title="📺央视频道",CCTV-11
+http://113.95.146.237:8880/rtp/239.77.1.108:5146
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-11.png" group-title="📺央视频道",CCTV-11
 http://183.6.101.149:4023/rtp/239.77.1.108:5146
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV12.png" group-title="📺央视频道",CCTV-12
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv12hd
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV12.png" group-title="📺央视频道",CCTV-12
 http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV12.png" group-title="📺央视频道",CCTV-12
-http://113.90.154.189:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV12.png" group-title="📺央视频道",CCTV-12
-http://122.136.195.178:8085/hls/12/index.m3u8
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-12.png" group-title="📺央视频道",CCTV-12
 http://27.223.171.126:4002/rtp/239.253.254.235:8000
+#EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-12.png" group-title="📺央视频道",CCTV-12
+http://27.223.169.172:4004/rtp/239.253.254.235:8000
+#EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-12.png" group-title="📺央视频道",CCTV-12
+http://183.6.101.149:4023/rtp/239.77.0.136:5146
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV13.png" group-title="📺央视频道",CCTV-13
 http://38.75.136.137:98/gslb/dsdqpub/cctv13hd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV13.png" group-title="📺央视频道",CCTV-13
-http://113.90.154.189:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV13.png" group-title="📺央视频道",CCTV-13
-http://124.90.45.52:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV13.png" group-title="📺央视频道",CCTV-13
-http://122.136.195.178:8085/hls/13/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-13.png" group-title="📺央视频道",CCTV-13
+http://27.223.169.172:4004/rtp/239.253.254.175:8000
+#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-13.png" group-title="📺央视频道",CCTV-13
+http://27.223.171.126:4002/rtp/239.253.254.175:8000
+#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-13.png" group-title="📺央视频道",CCTV-13
+http://60.223.78.230:7000/rtp/226.0.2.165:9232
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-13.png" group-title="📺央视频道",CCTV-13
 http://183.6.101.149:4023/rtp/239.77.0.188:5146
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV14.png" group-title="📺央视频道",CCTV-14
@@ -146,97 +146,97 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV14.png" group-title="📺央视频道",CCTV-14
 http://107.150.60.122/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV14.png" group-title="📺央视频道",CCTV-14
-http://113.90.154.189:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV14.png" group-title="📺央视频道",CCTV-14
-http://122.136.195.178:8085/hls/14/index.m3u8
+http://36.136.38.87:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-14.png" group-title="📺央视频道",CCTV-14
+http://27.223.169.172:4004/rtp/239.253.254.236:8000
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-14.png" group-title="📺央视频道",CCTV-14
 http://183.6.101.149:4023/rtp/239.77.0.133:5146
 #EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV15.png" group-title="📺央视频道",CCTV-15
-http://113.90.154.189:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+http://36.136.38.87:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV15.png" group-title="📺央视频道",CCTV-15
-http://122.136.195.178:8085/hls/15/index.m3u8
+http://113.90.154.189:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-15.png" group-title="📺央视频道",CCTV-15
-http://183.6.101.149:4023/rtp/239.77.1.120:5146
+http://183.6.101.149:4023/rtp/239.77.1.239:5146
 #EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-15.png" group-title="📺央视频道",CCTV-15
 http://27.223.171.126:4002/rtp/239.253.254.170:8000
 #EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-15.png" group-title="📺央视频道",CCTV-15
-http://183.6.101.149:4023/rtp/239.77.1.239:5146
-#EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV16.png" group-title="📺央视频道",CCTV-16
-http://45.192.97.170:8880/play/1847.m3u8
+http://183.6.101.149:4023/rtp/239.77.1.120:5146
 #EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV16.png" group-title="📺央视频道",CCTV-16
 http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV16.png" group-title="📺央视频道",CCTV-16
+http://45.192.97.170:8880/play/1847.m3u8
 #EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV16.png" group-title="📺央视频道",CCTV-16
 http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV16.png" group-title="📺央视频道",CCTV-16
 http://173.208.234.146/live/cctv16.m3u8
 #EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-16.png" group-title="📺央视频道",CCTV-16
-http://122.246.145.231:8188/rtp/233.50.201.63:5140
+http://122.246.144.119:8188/rtp/233.50.201.192:5140
+#EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV17.png" group-title="📺央视频道",CCTV-17
+http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV17.png" group-title="📺央视频道",CCTV-17
 http://45.192.97.170:8880/play/1848.m3u8
 #EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV17.png" group-title="📺央视频道",CCTV-17
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd
+#EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-17.png" group-title="📺央视频道",CCTV-17
+http://27.223.171.126:4002/rtp/239.253.254.168:8000
 #EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV17.png" group-title="📺央视频道",CCTV-17
 http://38.75.136.137:98/gslb/dsdqpub/cctv17hd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV17.png" group-title="📺央视频道",CCTV-17
-http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV17.png" group-title="📺央视频道",CCTV-17
-http://122.136.195.178:8085/hls/17/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-文化精品" tvg-name="CCTV-文化精品" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/文化精品.png" group-title="📺央视频道",CCTV-文化精品
-http://173.208.212.130:8181/720p/ysjp.m3u8
 #EXTINF:-1 tvg-id="CCTV-文化精品" tvg-name="CCTV-文化精品" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-文化精品.png" group-title="📺央视频道",CCTV-文化精品
 http://183.6.101.149:4023/rtp/239.253.43.27:5146
 #EXTINF:-1 tvg-id="CCTV-文化精品" tvg-name="CCTV-文化精品" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-文化精品.png" group-title="📺央视频道",CCTV-文化精品
-http://183.164.84.146:4022/rtp/238.1.79.54:4568
+http://183.6.101.149:4023/rtp/239.253.43.13:5146
 #EXTINF:-1 tvg-id="CCTV-文化精品" tvg-name="CCTV-文化精品" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-文化精品.png" group-title="📺央视频道",CCTV-文化精品
-http://183.164.38.117:4022/rtp/238.1.79.54:4568
+http://60.223.78.230:7000/rtp/226.0.2.219:9664
+#EXTINF:-1 tvg-id="CCTV-文化精品" tvg-name="CCTV-文化精品" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/文化精品.png" group-title="📺央视频道",CCTV-文化精品
+http://173.208.212.130:8181/720p/ysjp.m3u8
 #EXTINF:-1 tvg-id="CCTV-文化精品" tvg-name="CCTV-文化精品" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-文化精品.png" group-title="📺央视频道",CCTV-文化精品
 http://113.95.146.237:8880/rtp/239.253.43.13:5146
 #EXTINF:-1 tvg-id="CCTV-央视台球" tvg-name="CCTV-央视台球" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/央视台球.png" group-title="📺央视频道",CCTV-央视台球
 http://173.208.212.130:8181/720p/ystq.m3u8
 #EXTINF:-1 tvg-id="CCTV-央视台球" tvg-name="CCTV-央视台球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-央视台球.png" group-title="📺央视频道",CCTV-央视台球
+http://183.6.101.149:4023/rtp/239.253.43.11:5146
+#EXTINF:-1 tvg-id="CCTV-央视台球" tvg-name="CCTV-央视台球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-央视台球.png" group-title="📺央视频道",CCTV-央视台球
 http://183.6.101.149:4023/rtp/239.253.43.21:5146
 #EXTINF:-1 tvg-id="CCTV-央视台球" tvg-name="CCTV-央视台球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-央视台球.png" group-title="📺央视频道",CCTV-央视台球
+http://60.223.78.230:7000/rtp/226.0.2.216:9640
+#EXTINF:-1 tvg-id="CCTV-央视台球" tvg-name="CCTV-央视台球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-央视台球.png" group-title="📺央视频道",CCTV-央视台球
 http://183.164.84.146:4022/rtp/238.1.79.59:4608
-#EXTINF:-1 tvg-id="CCTV-央视台球" tvg-name="CCTV-央视台球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-央视台球.png" group-title="📺央视频道",CCTV-央视台球
-http://183.164.38.117:4022/rtp/238.1.79.59:4608
-#EXTINF:-1 tvg-id="CCTV-央视台球" tvg-name="CCTV-央视台球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-央视台球.png" group-title="📺央视频道",CCTV-央视台球
-http://113.95.146.237:8880/rtp/239.253.43.11:5146
 #EXTINF:-1 tvg-id="CCTV-风云音乐" tvg-name="CCTV-风云音乐" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/风云音乐.png" group-title="📺央视频道",CCTV-风云音乐
 http://173.208.212.130:8181/720p/fyyy.m3u8
 #EXTINF:-1 tvg-id="CCTV-风云音乐" tvg-name="CCTV-风云音乐" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-风云音乐.png" group-title="📺央视频道",CCTV-风云音乐
 http://183.6.101.149:4023/rtp/239.253.43.29:5146
 #EXTINF:-1 tvg-id="CCTV-风云音乐" tvg-name="CCTV-风云音乐" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-风云音乐.png" group-title="📺央视频道",CCTV-风云音乐
-http://183.6.101.149:4023/rtp/239.253.43.6:5146
+http://60.223.78.230:7000/rtp/226.0.2.220:9672
 #EXTINF:-1 tvg-id="CCTV-风云音乐" tvg-name="CCTV-风云音乐" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-风云音乐.png" group-title="📺央视频道",CCTV-风云音乐
 http://183.164.84.146:4022/rtp/238.1.79.64:4648
 #EXTINF:-1 tvg-id="CCTV-风云音乐" tvg-name="CCTV-风云音乐" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-风云音乐.png" group-title="📺央视频道",CCTV-风云音乐
-http://183.164.38.117:4022/rtp/238.1.79.64:4648
+http://113.95.146.237:8880/rtp/239.253.43.6:5146
 #EXTINF:-1 tvg-id="CCTV-第一剧场" tvg-name="CCTV-第一剧场" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/第一剧场.png" group-title="📺央视频道",CCTV-第一剧场
 http://173.208.212.130:8181/720p/dyjc.m3u8
 #EXTINF:-1 tvg-id="CCTV-第一剧场" tvg-name="CCTV-第一剧场" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-第一剧场.png" group-title="📺央视频道",CCTV-第一剧场
-http://183.6.101.149:4023/rtp/239.253.43.15:5146
+http://183.6.101.149:4023/rtp/239.253.43.28:5146
+#EXTINF:-1 tvg-id="CCTV-第一剧场" tvg-name="CCTV-第一剧场" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-第一剧场.png" group-title="📺央视频道",CCTV-第一剧场
+http://60.223.78.230:7000/rtp/226.0.2.221:9680
 #EXTINF:-1 tvg-id="CCTV-第一剧场" tvg-name="CCTV-第一剧场" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-第一剧场.png" group-title="📺央视频道",CCTV-第一剧场
 http://183.164.84.146:4022/rtp/238.1.79.63:4640
 #EXTINF:-1 tvg-id="CCTV-第一剧场" tvg-name="CCTV-第一剧场" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-第一剧场.png" group-title="📺央视频道",CCTV-第一剧场
-http://183.6.101.149:4023/rtp/239.253.43.28:5146
-#EXTINF:-1 tvg-id="CCTV-第一剧场" tvg-name="CCTV-第一剧场" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-第一剧场.png" group-title="📺央视频道",CCTV-第一剧场
-http://183.164.38.117:4022/rtp/238.1.79.63:4640
+http://183.6.101.149:4023/rtp/239.253.43.15:5146
 #EXTINF:-1 tvg-id="CCTV-风云剧场" tvg-name="CCTV-风云剧场" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/风云剧场.png" group-title="📺央视频道",CCTV-风云剧场
 http://173.208.212.130:8181/720p/fyjc.m3u8
 #EXTINF:-1 tvg-id="CCTV-风云剧场" tvg-name="CCTV-风云剧场" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-风云剧场.png" group-title="📺央视频道",CCTV-风云剧场
 http://183.6.101.149:4023/rtp/239.253.43.16:5146
 #EXTINF:-1 tvg-id="CCTV-风云剧场" tvg-name="CCTV-风云剧场" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-风云剧场.png" group-title="📺央视频道",CCTV-风云剧场
-http://183.164.84.146:4022/rtp/238.1.79.62:4632
-#EXTINF:-1 tvg-id="CCTV-风云剧场" tvg-name="CCTV-风云剧场" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-风云剧场.png" group-title="📺央视频道",CCTV-风云剧场
-http://183.164.38.117:4022/rtp/238.1.79.62:4632
+http://60.223.78.230:7000/rtp/226.0.2.227:9728
 #EXTINF:-1 tvg-id="CCTV-风云剧场" tvg-name="CCTV-风云剧场" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-风云剧场.png" group-title="📺央视频道",CCTV-风云剧场
 http://113.95.146.237:8880/rtp/239.253.43.16:5146
+#EXTINF:-1 tvg-id="CCTV-风云剧场" tvg-name="CCTV-风云剧场" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-风云剧场.png" group-title="📺央视频道",CCTV-风云剧场
+http://183.6.101.149:4023/rtp/239.253.43.26:5146
 #EXTINF:-1 tvg-id="CCTV-怀旧剧场" tvg-name="CCTV-怀旧剧场" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/怀旧剧场.png" group-title="📺央视频道",CCTV-怀旧剧场
 http://173.208.212.130:8181/720p/hjjc.m3u8
 #EXTINF:-1 tvg-id="CCTV-怀旧剧场" tvg-name="CCTV-怀旧剧场" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-怀旧剧场.png" group-title="📺央视频道",CCTV-怀旧剧场
 http://183.6.101.149:4023/rtp/239.253.43.5:5146
 #EXTINF:-1 tvg-id="CCTV-怀旧剧场" tvg-name="CCTV-怀旧剧场" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-怀旧剧场.png" group-title="📺央视频道",CCTV-怀旧剧场
-http://183.164.38.117:4022/rtp/238.1.79.61:4624
+http://60.223.78.230:7000/rtp/226.0.2.224:9704
 #EXTINF:-1 tvg-id="CCTV-怀旧剧场" tvg-name="CCTV-怀旧剧场" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-怀旧剧场.png" group-title="📺央视频道",CCTV-怀旧剧场
 http://183.6.101.149:4023/rtp/239.253.43.25:5146
 #EXTINF:-1 tvg-id="CCTV-怀旧剧场" tvg-name="CCTV-怀旧剧场" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-怀旧剧场.png" group-title="📺央视频道",CCTV-怀旧剧场
@@ -244,461 +244,421 @@ http://183.164.84.146:4022/rtp/238.1.79.61:4624
 #EXTINF:-1 tvg-id="CCTV-女性时尚" tvg-name="CCTV-女性时尚" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/女性时尚.png" group-title="📺央视频道",CCTV-女性时尚
 http://173.208.212.130:8181/720p/nxss.m3u8
 #EXTINF:-1 tvg-id="CCTV-女性时尚" tvg-name="CCTV-女性时尚" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-女性时尚.png" group-title="📺央视频道",CCTV-女性时尚
-http://183.6.101.149:4023/rtp/239.253.43.8:5146
-#EXTINF:-1 tvg-id="CCTV-女性时尚" tvg-name="CCTV-女性时尚" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-女性时尚.png" group-title="📺央视频道",CCTV-女性时尚
-http://183.164.84.146:4022/rtp/238.1.79.55:4576
-#EXTINF:-1 tvg-id="CCTV-女性时尚" tvg-name="CCTV-女性时尚" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-女性时尚.png" group-title="📺央视频道",CCTV-女性时尚
 http://183.6.101.149:4023/rtp/239.253.43.23:5146
 #EXTINF:-1 tvg-id="CCTV-女性时尚" tvg-name="CCTV-女性时尚" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-女性时尚.png" group-title="📺央视频道",CCTV-女性时尚
-http://183.164.38.117:4022/rtp/238.1.79.55:4576
+http://60.223.78.230:7000/rtp/226.0.2.226:9720
+#EXTINF:-1 tvg-id="CCTV-女性时尚" tvg-name="CCTV-女性时尚" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-女性时尚.png" group-title="📺央视频道",CCTV-女性时尚
+http://183.6.101.149:4023/rtp/239.253.43.8:5146
+#EXTINF:-1 tvg-id="CCTV-高尔夫网球" tvg-name="CCTV-高尔夫网球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-高尔夫网球.png" group-title="📺央视频道",CCTV-高尔夫网球
+http://183.6.101.149:4023/rtp/239.253.43.12:5146
 #EXTINF:-1 tvg-id="CCTV-高尔夫网球" tvg-name="CCTV-高尔夫网球" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/cctv高尔夫网球.png" group-title="📺央视频道",CCTV-高尔夫网球
 http://173.208.212.130:8181/720p/gefwq.m3u8
 #EXTINF:-1 tvg-id="CCTV-高尔夫网球" tvg-name="CCTV-高尔夫网球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-高尔夫网球.png" group-title="📺央视频道",CCTV-高尔夫网球
-http://183.6.101.149:4023/rtp/239.253.43.12:5146
-#EXTINF:-1 tvg-id="CCTV-高尔夫网球" tvg-name="CCTV-高尔夫网球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-高尔夫网球.png" group-title="📺央视频道",CCTV-高尔夫网球
-http://183.6.101.149:4023/rtp/239.253.43.22:5146
+http://60.223.78.230:7000/rtp/226.0.2.217:9648
 #EXTINF:-1 tvg-id="CCTV-高尔夫网球" tvg-name="CCTV-高尔夫网球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-高尔夫网球.png" group-title="📺央视频道",CCTV-高尔夫网球
 http://183.164.84.146:4022/rtp/238.1.79.58:4600
 #EXTINF:-1 tvg-id="CCTV-高尔夫网球" tvg-name="CCTV-高尔夫网球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-高尔夫网球.png" group-title="📺央视频道",CCTV-高尔夫网球
-http://183.164.38.117:4022/rtp/238.1.79.58:4600
+http://113.95.146.237:8880/rtp/239.253.43.22:5146
 #EXTINF:-1 tvg-id="CCTV-风云足球" tvg-name="CCTV-风云足球" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/风云足球.png" group-title="📺央视频道",CCTV-风云足球
 http://173.208.212.130:8181/720p/fyzq.m3u8
 #EXTINF:-1 tvg-id="CCTV-风云足球" tvg-name="CCTV-风云足球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-风云足球.png" group-title="📺央视频道",CCTV-风云足球
-http://183.6.101.149:4023/rtp/239.253.43.20:5146
-#EXTINF:-1 tvg-id="CCTV-风云足球" tvg-name="CCTV-风云足球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-风云足球.png" group-title="📺央视频道",CCTV-风云足球
 http://183.6.101.149:4023/rtp/239.253.43.14:5146
 #EXTINF:-1 tvg-id="CCTV-风云足球" tvg-name="CCTV-风云足球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-风云足球.png" group-title="📺央视频道",CCTV-风云足球
-http://183.164.84.146:4022/rtp/238.1.79.57:4592
+http://183.6.101.149:4023/rtp/239.253.43.20:5146
 #EXTINF:-1 tvg-id="CCTV-风云足球" tvg-name="CCTV-风云足球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-风云足球.png" group-title="📺央视频道",CCTV-风云足球
-http://183.164.38.117:4022/rtp/238.1.79.57:4592
+http://60.223.78.230:7000/rtp/226.0.2.225:9712
+#EXTINF:-1 tvg-id="CCTV-风云足球" tvg-name="CCTV-风云足球" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-风云足球.png" group-title="📺央视频道",CCTV-风云足球
+http://113.95.146.237:8880/rtp/239.253.43.14:5146
 #EXTINF:-1 tvg-id="CCTV-电视指南" tvg-name="CCTV-电视指南" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV-电视指南.png" group-title="📺央视频道",CCTV-电视指南
 http://173.208.212.130:8181/720p/dszn.m3u8
+#EXTINF:-1 tvg-id="CCTV-电视指南" tvg-name="CCTV-电视指南" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-电视指南.png" group-title="📺央视频道",CCTV-电视指南
+http://183.6.101.149:4023/rtp/239.253.43.19:5146
 #EXTINF:-1 tvg-id="CCTV-电视指南" tvg-name="CCTV-电视指南" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-电视指南.png" group-title="📺央视频道",CCTV-电视指南
 http://183.6.101.149:4023/rtp/239.253.43.10:5146
 #EXTINF:-1 tvg-id="CCTV-电视指南" tvg-name="CCTV-电视指南" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-电视指南.png" group-title="📺央视频道",CCTV-电视指南
 http://183.164.84.146:4022/rtp/238.1.79.53:4560
 #EXTINF:-1 tvg-id="CCTV-电视指南" tvg-name="CCTV-电视指南" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-电视指南.png" group-title="📺央视频道",CCTV-电视指南
-http://183.6.101.149:4023/rtp/239.253.43.19:5146
-#EXTINF:-1 tvg-id="CCTV-电视指南" tvg-name="CCTV-电视指南" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-电视指南.png" group-title="📺央视频道",CCTV-电视指南
-http://183.164.38.117:4022/rtp/238.1.79.53:4560
+http://60.223.78.230:7000/rtp/226.0.2.218:9656
 #EXTINF:-1 tvg-id="CCTV-世界地理" tvg-name="CCTV-世界地理" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/世界地理.png" group-title="📺央视频道",CCTV-世界地理
 http://173.208.212.130:8181/720p/sjdl.m3u8
 #EXTINF:-1 tvg-id="CCTV-世界地理" tvg-name="CCTV-世界地理" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-世界地理.png" group-title="📺央视频道",CCTV-世界地理
-http://183.6.101.149:4023/rtp/239.253.43.7:5146
-#EXTINF:-1 tvg-id="CCTV-世界地理" tvg-name="CCTV-世界地理" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-世界地理.png" group-title="📺央视频道",CCTV-世界地理
-http://183.164.84.146:4022/rtp/238.1.79.60:4616
-#EXTINF:-1 tvg-id="CCTV-世界地理" tvg-name="CCTV-世界地理" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-世界地理.png" group-title="📺央视频道",CCTV-世界地理
-http://183.6.101.149:4023/rtp/239.253.43.24:5146
-#EXTINF:-1 tvg-id="CCTV-世界地理" tvg-name="CCTV-世界地理" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-世界地理.png" group-title="📺央视频道",CCTV-世界地理
-http://183.164.38.117:4022/rtp/238.1.79.60:4616
+http://60.223.78.230:7000/rtp/226.0.2.222:9688
 #EXTINF:-1 tvg-id="CCTV-兵器科技" tvg-name="CCTV-兵器科技" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/兵器科技.png" group-title="📺央视频道",CCTV-兵器科技
 http://173.208.212.130:8181/720p/gfjs.m3u8
 #EXTINF:-1 tvg-id="CCTV-兵器科技" tvg-name="CCTV-兵器科技" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-兵器科技.png" group-title="📺央视频道",CCTV-兵器科技
-http://183.164.84.146:4022/rtp/238.1.79.56:4584
+http://60.223.78.230:7000/rtp/226.0.2.223:9696
 #EXTINF:-1 tvg-id="CCTV-兵器科技" tvg-name="CCTV-兵器科技" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-兵器科技.png" group-title="📺央视频道",CCTV-兵器科技
-http://183.164.38.117:4022/rtp/238.1.79.56:4584
-#EXTINF:-1 tvg-id="CCTV-兵器科技" tvg-name="CCTV-兵器科技" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-兵器科技.png" group-title="📺央视频道",CCTV-兵器科技
-http://183.6.101.149:4023/rtp/239.253.43.18:5146
-#EXTINF:-1 tvg-id="CCTV-兵器科技" tvg-name="CCTV-兵器科技" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV-兵器科技.png" group-title="📺央视频道",CCTV-兵器科技
-http://113.95.146.237:8880/rtp/239.253.43.18:5146
-#EXTINF:-1 tvg-id="CETV-1 综合教育" tvg-name="CETV-1 综合教育" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-1 综合教育.png" group-title="📺央视频道",CETV-1 综合教育
-http://183.6.101.149:4023/rtp/239.77.0.200:5146
+http://183.6.101.149:4023/rtp/239.253.43.9:5146
 #EXTINF:-1 tvg-id="CETV-1 综合教育" tvg-name="CETV-1 综合教育" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-1 综合教育.png" group-title="📺央视频道",CETV-1 综合教育
 http://27.223.171.126:4002/rtp/239.253.254.110:8000
 #EXTINF:-1 tvg-id="CETV-1 综合教育" tvg-name="CETV-1 综合教育" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-1 综合教育.png" group-title="📺央视频道",CETV-1 综合教育
-http://122.246.145.231:8188/rtp/233.50.200.169:5140
+http://27.223.169.172:4004/rtp/239.253.254.110:8000
 #EXTINF:-1 tvg-id="CETV-1 综合教育" tvg-name="CETV-1 综合教育" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-1 综合教育.png" group-title="📺央视频道",CETV-1 综合教育
 http://122.246.144.119:8188/rtp/233.50.200.169:5140
 #EXTINF:-1 tvg-id="CETV-1 综合教育" tvg-name="CETV-1 综合教育" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-1 综合教育.png" group-title="📺央视频道",CETV-1 综合教育
-http://27.223.190.187:4001/rtp/239.253.254.110:8000
+http://122.246.145.231:8188/rtp/233.50.200.169:5140
+#EXTINF:-1 tvg-id="CETV-1 综合教育" tvg-name="CETV-1 综合教育" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-1 综合教育.png" group-title="📺央视频道",CETV-1 综合教育
+http://183.6.101.149:4023/rtp/239.77.0.200:5146
 #EXTINF:-1 tvg-id="CETV-2 空中课堂" tvg-name="CETV-2 空中课堂" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-2 空中课堂.png" group-title="📺央视频道",CETV-2 空中课堂
-http://113.95.146.237:8880/rtp/239.77.1.69:5146
-#EXTINF:-1 tvg-id="CETV-2 空中课堂" tvg-name="CETV-2 空中课堂" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-2 空中课堂.png" group-title="📺央视频道",CETV-2 空中课堂
-http://171.213.160.104:8888/rtp/239.94.1.19:5140
+http://60.223.78.230:7000/rtp/226.0.2.69:8464
 #EXTINF:-1 tvg-id="CETV-2 空中课堂" tvg-name="CETV-2 空中课堂" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-2 空中课堂.png" group-title="📺央视频道",CETV-2 空中课堂
 http://113.95.146.237:8880/rtp/239.77.0.28:5146
 #EXTINF:-1 tvg-id="CETV-2 空中课堂" tvg-name="CETV-2 空中课堂" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-2 空中课堂.png" group-title="📺央视频道",CETV-2 空中课堂
-http://183.6.101.149:4023/rtp/239.77.0.28:5146
-#EXTINF:-1 tvg-id="CETV-2 空中课堂" tvg-name="CETV-2 空中课堂" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-2 空中课堂.png" group-title="📺央视频道",CETV-2 空中课堂
 http://183.6.101.149:4023/rtp/239.77.1.69:5146
+#EXTINF:-1 tvg-id="CETV-2 空中课堂" tvg-name="CETV-2 空中课堂" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-2 空中课堂.png" group-title="📺央视频道",CETV-2 空中课堂
+http://183.6.101.149:4023/rtp/239.77.0.28:5146
+#EXTINF:-1 tvg-id="CETV-2 空中课堂" tvg-name="CETV-2 空中课堂" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5910/022/152/202407181432_1721283773509_H169_1080.jpg" group-title="📺央视频道",CETV-2 空中课堂
+https://free.ottiptv.cc/mg/923287211.m3u8?userid=9208350858&sign=f97f9bf8f5e4fe06986ccfdfb1b32e4f9d9a5a57aa2760439b3cc4e28594994699f9760cc3a1230773bc441a544e06163738580d93bdd91923afcbf8cbf0975f61c3008e25b5ed4f8af5a47eb1fac1bdd4&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CETV-3 北京地面" tvg-name="CETV-3 北京地面" tvg-logo="https://live.fanmingming.cn/tv/CETV3.png" group-title="📺央视频道",CETV-3 北京地面
 http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226722/1.m3u8
 #EXTINF:-1 tvg-id="CETV-4 职业教育" tvg-name="CETV-4 职业教育" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-4 职业教育.png" group-title="📺央视频道",CETV-4 职业教育
 http://27.223.171.126:4002/rtp/239.253.254.116:8000
 #EXTINF:-1 tvg-id="CETV-4 职业教育" tvg-name="CETV-4 职业教育" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-4 职业教育.png" group-title="📺央视频道",CETV-4 职业教育
-http://183.6.101.149:4023/rtp/239.253.43.114:5146
+http://113.95.146.237:8880/rtp/239.253.43.114:5146
+#EXTINF:-1 tvg-id="CETV-4 职业教育" tvg-name="CETV-4 职业教育" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-4 职业教育.png" group-title="📺央视频道",CETV-4 职业教育
+http://122.246.145.231:8188/rtp/233.50.200.174:5140
+#EXTINF:-1 tvg-id="CETV-4 职业教育" tvg-name="CETV-4 职业教育" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-4 职业教育.png" group-title="📺央视频道",CETV-4 职业教育
+http://27.223.169.172:4004/rtp/239.253.254.116:8000
 #EXTINF:-1 tvg-id="CETV-4 职业教育" tvg-name="CETV-4 职业教育" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-4 职业教育.png" group-title="📺央视频道",CETV-4 职业教育
 http://183.6.101.149:4023/rtp/239.253.43.40:5146
-#EXTINF:-1 tvg-id="CETV-4 职业教育" tvg-name="CETV-4 职业教育" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-4 职业教育.png" group-title="📺央视频道",CETV-4 职业教育
-http://27.223.190.187:4001/rtp/239.253.254.116:8000
-#EXTINF:-1 tvg-id="CETV-4 职业教育" tvg-name="CETV-4 职业教育" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV-4 职业教育.png" group-title="📺央视频道",CETV-4 职业教育
-http://122.246.144.119:8188/rtp/233.50.200.174:5140
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东卫视.png" group-title="📡卫视频道",广东卫视
-http://183.6.101.149:4023/rtp/239.77.0.66:5146
+http://27.223.169.172:4004/rtp/239.253.254.90:8000
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东卫视.png" group-title="📡卫视频道",广东卫视
-http://122.246.144.119:8188/rtp/233.50.201.102:5140
+http://113.95.146.237:8880/rtp/239.77.1.152:5146
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东卫视.png" group-title="📡卫视频道",广东卫视
 http://27.223.171.126:4002/rtp/239.253.254.90:8000
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东卫视.png" group-title="📡卫视频道",广东卫视
-http://27.223.190.187:4001/rtp/239.253.254.90:8000
+http://183.6.101.149:4023/rtp/239.77.0.65:5146
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东卫视.png" group-title="📡卫视频道",广东卫视
-http://122.246.145.231:8188/rtp/233.50.201.102:5140
+http://60.223.78.230:7000/rtp/226.0.1.245:2120
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江卫视.png" group-title="📡卫视频道",浙江卫视
+http://183.6.101.149:4023/rtp/239.77.0.89:5146
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江卫视.png" group-title="📡卫视频道",浙江卫视
 http://183.6.101.149:4023/rtp/239.77.0.58:5146
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江卫视.png" group-title="📡卫视频道",浙江卫视
-http://122.246.145.231:8188/rtp/233.50.202.104:5140
+http://27.223.169.172:4004/rtp/239.253.254.84:8000
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江卫视.png" group-title="📡卫视频道",浙江卫视
-http://183.6.101.149:4023/rtp/239.77.1.33:5146
+http://27.223.171.126:4002/rtp/239.253.254.84:8000
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江卫视.png" group-title="📡卫视频道",浙江卫视
-http://122.246.144.119:8188/rtp/233.50.202.104:5140
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/浙江卫视.png" group-title="📡卫视频道",浙江卫视
-http://122.246.145.231:8188/rtp/233.50.200.145:5140
+http://60.223.78.230:7000/rtp/226.0.2.144:9064
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南卫视.png" group-title="📡卫视频道",湖南卫视
+http://27.223.171.126:4002/rtp/239.253.254.82:8000
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南卫视.png" group-title="📡卫视频道",湖南卫视
+http://27.223.169.172:4004/rtp/239.253.254.82:8000
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南卫视.png" group-title="📡卫视频道",湖南卫视
 http://183.6.101.149:4023/rtp/239.77.0.56:5146
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南卫视.png" group-title="📡卫视频道",湖南卫视
-http://122.246.145.231:8188/rtp/233.50.202.106:5140
+http://183.6.101.149:4023/rtp/239.77.0.88:5146
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南卫视.png" group-title="📡卫视频道",湖南卫视
-http://122.246.145.231:8188/rtp/233.50.201.103:5140
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南卫视.png" group-title="📡卫视频道",湖南卫视
-http://122.246.144.119:8188/rtp/233.50.202.106:5140
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南卫视.png" group-title="📡卫视频道",湖南卫视
-http://183.6.101.149:4023/rtp/239.77.1.5:5146
+http://60.223.78.230:7000/rtp/226.0.2.143:9056
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京卫视.png" group-title="📡卫视频道",北京卫视
 http://183.6.101.149:4023/rtp/239.77.0.3:5146
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京卫视.png" group-title="📡卫视频道",北京卫视
-http://122.246.144.119:8188/rtp/233.50.202.100:5140
+http://122.246.145.231:8188/rtp/233.50.201.107:5140
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京卫视.png" group-title="📡卫视频道",北京卫视
-http://122.246.145.231:8188/rtp/233.50.202.100:5140
+http://27.223.171.126:4002/rtp/239.253.254.85:8000
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京卫视.png" group-title="📡卫视频道",北京卫视
-http://122.246.144.119:8188/rtp/233.50.201.107:5140
+http://27.223.169.172:4004/rtp/239.253.254.85:8000
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京卫视.png" group-title="📡卫视频道",北京卫视
-http://183.164.84.146:4022/rtp/238.1.79.24:4304
+http://183.6.101.149:4023/rtp/239.77.0.2:5146
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北卫视.png" group-title="📡卫视频道",湖北卫视
-http://183.6.101.149:4023/rtp/239.77.1.93:5146
+http://183.6.101.149:4023/rtp/239.77.0.128:5146
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北卫视.png" group-title="📡卫视频道",湖北卫视
-http://122.246.145.231:8188/rtp/233.50.201.114:5140
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北卫视.png" group-title="📡卫视频道",湖北卫视
-http://183.6.101.149:4023/rtp/239.77.0.95:5146
+http://27.223.169.172:4004/rtp/239.253.254.88:8000
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北卫视.png" group-title="📡卫视频道",湖北卫视
 http://27.223.171.126:4002/rtp/239.253.254.88:8000
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北卫视.png" group-title="📡卫视频道",湖北卫视
-http://183.164.84.146:4022/rtp/238.1.78.168:7216
+http://122.246.144.119:8188/rtp/233.50.201.114:5140
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北卫视.png" group-title="📡卫视频道",湖北卫视
+http://60.223.78.230:7000/rtp/226.0.2.150:9112
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江卫视.png" group-title="📡卫视频道",黑龙江卫视
-http://183.6.101.149:4023/rtp/239.77.0.93:5146
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江卫视.png" group-title="📡卫视频道",黑龙江卫视
-http://183.6.101.149:4023/rtp/239.77.1.6:5146
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江卫视.png" group-title="📡卫视频道",黑龙江卫视
-http://122.246.144.119:8188/rtp/233.50.200.189:5140
+http://122.246.145.231:8188/rtp/233.50.201.115:5140
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江卫视.png" group-title="📡卫视频道",黑龙江卫视
 http://183.6.101.149:4023/rtp/239.77.1.179:5146
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江卫视.png" group-title="📡卫视频道",黑龙江卫视
-http://122.246.145.231:8188/rtp/233.50.201.115:5140
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安徽卫视.png" group-title="📡卫视频道",安徽卫视
-http://183.6.101.149:4023/rtp/239.77.1.92:5146
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安徽卫视.png" group-title="📡卫视频道",安徽卫视
-http://183.164.84.146:4022/rtp/238.1.78.150:7072
+http://183.6.101.149:4023/rtp/239.77.0.93:5146
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江卫视.png" group-title="📡卫视频道",黑龙江卫视
+http://122.246.144.119:8188/rtp/233.50.200.189:5140
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江卫视.png" group-title="📡卫视频道",黑龙江卫视
+http://27.223.171.126:4002/rtp/239.253.254.93:8000
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安徽卫视.png" group-title="📡卫视频道",安徽卫视
 http://27.223.171.126:4002/rtp/239.253.254.87:8000
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安徽卫视.png" group-title="📡卫视频道",安徽卫视
+http://113.95.146.237:8880/rtp/239.77.0.183:5146
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安徽卫视.png" group-title="📡卫视频道",安徽卫视
 http://122.246.145.231:8188/rtp/233.50.201.113:5140
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安徽卫视.png" group-title="📡卫视频道",安徽卫视
-http://183.6.101.149:4023/rtp/239.77.0.183:5146
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆卫视.png" group-title="📡卫视频道",重庆卫视
-http://183.6.101.149:4023/rtp/239.77.1.162:5146
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆卫视.png" group-title="📡卫视频道",重庆卫视
-http://122.246.144.119:8188/rtp/233.50.201.143:5140
+http://27.223.169.172:4004/rtp/239.253.254.87:8000
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安徽卫视.png" group-title="📡卫视频道",安徽卫视
+http://122.246.144.119:8188/rtp/233.50.200.106:5140
 #EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆卫视.png" group-title="📡卫视频道",重庆卫视
 http://183.6.101.149:4023/rtp/239.77.0.182:5146
 #EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆卫视.png" group-title="📡卫视频道",重庆卫视
-http://122.246.145.231:8188/rtp/233.50.200.114:5140
+http://27.223.169.172:4004/rtp/239.253.254.38:8000
 #EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆卫视.png" group-title="📡卫视频道",重庆卫视
-http://122.246.145.231:8188/rtp/233.50.201.143:5140
+http://122.246.144.119:8188/rtp/233.50.201.143:5140
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆卫视.png" group-title="📡卫视频道",重庆卫视
+http://183.6.101.149:4023/rtp/239.77.1.162:5146
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆卫视.png" group-title="📡卫视频道",重庆卫视
+http://27.223.171.126:4002/rtp/239.253.254.38:8000
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方卫视.png" group-title="📡卫视频道",东方卫视
-http://183.6.101.149:4023/rtp/239.77.0.59:5146
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方卫视.png" group-title="📡卫视频道",东方卫视
-http://122.246.144.119:8188/rtp/233.50.201.125:5140
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方卫视.png" group-title="📡卫视频道",东方卫视
-http://183.6.101.149:4023/rtp/239.77.1.218:5146
+http://122.246.145.231:8188/rtp/233.50.201.125:5140
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方卫视.png" group-title="📡卫视频道",东方卫视
 http://183.6.101.149:4023/rtp/239.77.0.98:5146
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方卫视.png" group-title="📡卫视频道",东方卫视
-http://27.223.171.126:4002/rtp/239.253.254.86:8000
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png" group-title="📡卫视频道",东南卫视
-http://183.6.101.149:4023/rtp/239.77.1.104:5146
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png" group-title="📡卫视频道",东南卫视
-http://183.6.101.149:4023/rtp/239.77.0.146:5146
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png" group-title="📡卫视频道",东南卫视
-http://122.246.145.231:8188/rtp/233.50.201.146:5140
+http://183.6.101.149:4023/rtp/239.77.0.59:5146
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方卫视.png" group-title="📡卫视频道",东方卫视
+http://183.6.101.149:4023/rtp/239.77.1.218:5146
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方卫视.png" group-title="📡卫视频道",东方卫视
+http://27.223.169.172:4004/rtp/239.253.254.86:8000
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png" group-title="📡卫视频道",东南卫视
 http://27.223.171.126:4002/rtp/239.253.254.105:8000
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png" group-title="📡卫视频道",东南卫视
-http://122.246.144.119:8188/rtp/233.50.201.146:5140
+http://27.223.169.172:4004/rtp/239.253.254.105:8000
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png" group-title="📡卫视频道",东南卫视
+http://122.246.144.119:8188/rtp/233.50.200.135:5140
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png" group-title="📡卫视频道",东南卫视
+http://183.6.101.149:4023/rtp/239.77.1.104:5146
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png" group-title="📡卫视频道",东南卫视
+http://122.246.145.231:8188/rtp/233.50.201.146:5140
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/甘肃卫视.png" group-title="📡卫视频道",甘肃卫视
-http://183.164.84.146:4022/rtp/238.1.79.36:4400
+http://122.246.145.231:8188/rtp/233.50.200.163:5140
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/甘肃卫视.png" group-title="📡卫视频道",甘肃卫视
 http://27.223.171.126:4002/rtp/239.253.254.74:8000
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/甘肃卫视.png" group-title="📡卫视频道",甘肃卫视
-http://27.223.190.187:4001/rtp/239.253.254.74:8000
+http://183.6.101.149:4023/rtp/239.77.0.189:5146
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/甘肃卫视.png" group-title="📡卫视频道",甘肃卫视
-http://122.246.144.119:8188/rtp/233.50.200.163:5140
+http://27.223.169.172:4004/rtp/239.253.254.74:8000
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/甘肃卫视.png" group-title="📡卫视频道",甘肃卫视
-http://171.213.160.104:8888/rtp/239.94.0.99:5140
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西卫视.png" group-title="📡卫视频道",广西卫视
-http://183.6.101.149:4023/rtp/239.253.43.36:5146
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西卫视.png" group-title="📡卫视频道",广西卫视
-http://27.223.171.126:4002/rtp/239.253.254.197:8000
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西卫视.png" group-title="📡卫视频道",广西卫视
-http://27.223.190.187:4001/rtp/239.253.254.197:8000
+http://60.223.78.230:7000/rtp/226.0.2.55:8352
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西卫视.png" group-title="📡卫视频道",广西卫视
 http://183.6.101.149:4023/rtp/239.77.0.139:5146
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西卫视.png" group-title="📡卫视频道",广西卫视
+http://183.6.101.149:4023/rtp/239.253.43.36:5146
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西卫视.png" group-title="📡卫视频道",广西卫视
+http://27.223.169.172:4004/rtp/239.253.254.197:8000
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西卫视.png" group-title="📡卫视频道",广西卫视
+http://27.223.171.126:4002/rtp/239.253.254.197:8000
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西卫视.png" group-title="📡卫视频道",广西卫视
 http://122.246.144.119:8188/rtp/233.50.200.136:5140
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贵州卫视.png" group-title="📡卫视频道",贵州卫视
-http://183.6.101.149:4023/rtp/239.77.0.230:5146
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贵州卫视.png" group-title="📡卫视频道",贵州卫视
-http://183.6.101.149:4023/rtp/239.77.1.221:5146
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贵州卫视.png" group-title="📡卫视频道",贵州卫视
 http://122.246.144.119:8188/rtp/233.50.201.142:5140
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贵州卫视.png" group-title="📡卫视频道",贵州卫视
-http://122.246.144.119:8188/rtp/233.50.200.139:5140
+http://27.223.169.172:4004/rtp/239.253.254.113:8000
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贵州卫视.png" group-title="📡卫视频道",贵州卫视
-http://122.246.145.231:8188/rtp/233.50.200.139:5140
-#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/海南卫视.png" group-title="📡卫视频道",海南卫视
-http://120.76.248.139/live/bfgd/4200000473.m3u8
+http://27.223.171.126:4002/rtp/239.253.254.113:8000
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贵州卫视.png" group-title="📡卫视频道",贵州卫视
+http://183.6.101.149:4023/rtp/239.77.1.221:5146
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贵州卫视.png" group-title="📡卫视频道",贵州卫视
+http://122.246.145.231:8188/rtp/233.50.201.142:5140
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海南卫视.png" group-title="📡卫视频道",海南卫视
 http://183.6.101.149:4023/rtp/239.253.43.35:5146
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海南卫视.png" group-title="📡卫视频道",海南卫视
-http://183.6.101.149:4023/rtp/239.253.43.101:5146
-#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海南卫视.png" group-title="📡卫视频道",海南卫视
 http://27.223.171.126:4002/rtp/239.253.254.179:8000
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海南卫视.png" group-title="📡卫视频道",海南卫视
-http://183.164.84.146:4022/rtp/238.1.79.49:4504
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/河北卫视.png" group-title="📡卫视频道",河北卫视
-http://120.76.248.139/live/bfgd/4200000108.m3u8
+http://183.6.101.149:4023/rtp/239.253.43.101:5146
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海南卫视.png" group-title="📡卫视频道",海南卫视
+http://60.223.78.230:7000/rtp/226.0.2.61:8400
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海南卫视.png" group-title="📡卫视频道",海南卫视
+http://122.246.145.231:8188/rtp/233.50.200.165:5140
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北卫视.png" group-title="📡卫视频道",河北卫视
+http://122.246.145.231:8188/rtp/233.50.201.140:5140
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北卫视.png" group-title="📡卫视频道",河北卫视
 http://183.6.101.149:4023/rtp/239.77.1.214:5146
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北卫视.png" group-title="📡卫视频道",河北卫视
-http://27.223.190.187:4001/rtp/239.253.254.112:8000
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北卫视.png" group-title="📡卫视频道",河北卫视
-http://183.6.101.149:4023/rtp/239.77.0.148:5146
+http://122.246.144.119:8188/rtp/233.50.201.140:5140
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北卫视.png" group-title="📡卫视频道",河北卫视
 http://27.223.171.126:4002/rtp/239.253.254.112:8000
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="📡卫视频道",河南卫视
-http://183.6.101.149:4023/rtp/239.77.1.229:5146
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="📡卫视频道",河南卫视
-http://183.6.101.149:4023/rtp/239.77.0.17:5146
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北卫视.png" group-title="📡卫视频道",河北卫视
+http://183.6.101.149:4023/rtp/239.77.0.148:5146
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="📡卫视频道",河南卫视
 http://27.223.171.126:4002/rtp/239.253.254.190:8000
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="📡卫视频道",河南卫视
-http://122.246.145.231:8188/rtp/233.50.201.144:5140
+http://183.6.101.149:4023/rtp/239.77.0.17:5146
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="📡卫视频道",河南卫视
-http://183.164.84.146:4022/rtp/238.1.79.65:4632
+http://183.6.101.149:4023/rtp/239.77.1.229:5146
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="📡卫视频道",河南卫视
+http://27.223.169.172:4004/rtp/239.253.254.190:8000
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河南卫视.png" group-title="📡卫视频道",河南卫视
+http://60.223.78.230:7000/rtp/226.0.2.52:8328
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林卫视.png" group-title="📡卫视频道",吉林卫视
-http://183.6.101.149:4023/rtp/239.77.0.150:5146
+http://27.223.171.126:4002/rtp/239.253.254.173:8000
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林卫视.png" group-title="📡卫视频道",吉林卫视
-http://183.6.101.149:4023/rtp/239.77.1.111:5146
+http://27.223.169.172:4004/rtp/239.253.254.173:8000
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林卫视.png" group-title="📡卫视频道",吉林卫视
-http://27.223.190.187:4001/rtp/239.253.254.173:8000
+http://60.223.78.230:7000/rtp/226.0.2.58:8376
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林卫视.png" group-title="📡卫视频道",吉林卫视
+http://60.223.78.230:7000/rtp/226.0.2.199:9504
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林卫视.png" group-title="📡卫视频道",吉林卫视
 http://183.164.84.146:4022/rtp/238.1.79.48:4496
-#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林卫视.png" group-title="📡卫视频道",吉林卫视
-http://122.246.145.231:8188/rtp/233.50.200.164:5140
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏卫视.png" group-title="📡卫视频道",江苏卫视
-http://183.6.101.149:4023/rtp/239.77.0.57:5146
+http://122.246.145.231:8188/rtp/233.50.200.144:5140
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏卫视.png" group-title="📡卫视频道",江苏卫视
-http://183.6.101.149:4023/rtp/239.77.0.90:5146
+http://27.223.169.172:4004/rtp/239.253.254.83:8000
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏卫视.png" group-title="📡卫视频道",江苏卫视
+http://122.246.144.119:8188/rtp/233.50.200.144:5140
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏卫视.png" group-title="📡卫视频道",江苏卫视
+http://122.246.145.231:8188/rtp/233.50.201.106:5140
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏卫视.png" group-title="📡卫视频道",江苏卫视
 http://122.246.144.119:8188/rtp/233.50.202.107:5140
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏卫视.png" group-title="📡卫视频道",江苏卫视
-http://183.6.101.149:4023/rtp/239.77.1.18:5146
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏卫视.png" group-title="📡卫视频道",江苏卫视
-http://122.246.145.231:8188/rtp/233.50.202.107:5140
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西卫视.png" group-title="📡卫视频道",江西卫视
-http://183.6.101.149:4023/rtp/239.77.1.219:5146
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西卫视.png" group-title="📡卫视频道",江西卫视
-http://183.6.101.149:4023/rtp/239.77.0.149:5146
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西卫视.png" group-title="📡卫视频道",江西卫视
 http://122.246.144.119:8188/rtp/233.50.201.145:5140
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西卫视.png" group-title="📡卫视频道",江西卫视
-http://122.246.145.231:8188/rtp/233.50.201.145:5140
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西卫视.png" group-title="📡卫视频道",江西卫视
 http://122.246.145.231:8188/rtp/233.50.200.119:5140
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西卫视.png" group-title="📡卫视频道",江西卫视
+http://27.223.169.172:4004/rtp/239.253.254.47:8000
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西卫视.png" group-title="📡卫视频道",江西卫视
+http://60.223.78.230:7000/rtp/226.0.2.54:8344
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西卫视.png" group-title="📡卫视频道",江西卫视
+http://183.6.101.149:4023/rtp/239.77.0.149:5146
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁卫视.png" group-title="📡卫视频道",辽宁卫视
-http://183.6.101.149:4023/rtp/239.77.1.103:5146
+http://122.246.145.231:8188/rtp/233.50.201.141:5140
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁卫视.png" group-title="📡卫视频道",辽宁卫视
+http://27.223.169.172:4004/rtp/239.253.254.92:8000
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁卫视.png" group-title="📡卫视频道",辽宁卫视
 http://27.223.171.126:4002/rtp/239.253.254.92:8000
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁卫视.png" group-title="📡卫视频道",辽宁卫视
-http://122.246.144.119:8188/rtp/233.50.201.141:5140
+http://122.246.144.119:8188/rtp/233.50.200.129:5140
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁卫视.png" group-title="📡卫视频道",辽宁卫视
-http://183.6.101.149:4023/rtp/239.77.0.123:5146
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁卫视.png" group-title="📡卫视频道",辽宁卫视
-http://122.246.145.231:8188/rtp/233.50.200.129:5140
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/内蒙古卫视.png" group-title="📡卫视频道",内蒙古卫视
-http://120.76.248.139/live/bfgd/4200000110.m3u8
+http://60.223.78.230:7000/rtp/226.0.2.173:9296
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙古卫视.png" group-title="📡卫视频道",内蒙古卫视
-http://183.6.101.149:4023/rtp/239.77.0.70:5146
+http://60.223.78.230:7000/rtp/226.0.2.63:8416
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙古卫视.png" group-title="📡卫视频道",内蒙古卫视
-http://183.164.38.117:4022/rtp/238.1.78.103:6696
+http://183.164.84.146:4022/rtp/238.1.78.103:6696
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙古卫视.png" group-title="📡卫视频道",内蒙古卫视
-http://171.213.160.104:8888/rtp/239.94.0.94:5140
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙古卫视.png" group-title="📡卫视频道",内蒙古卫视
-http://183.6.101.149:4023/rtp/239.77.1.55:5146
-#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/宁夏卫视.png" group-title="📡卫视频道",宁夏卫视
-http://120.76.248.139/live/bfgd/4200000118.m3u8
-#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/宁夏卫视.png" group-title="📡卫视频道",宁夏卫视
-http://183.6.101.149:4023/rtp/239.77.0.49:5146
-#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/宁夏卫视.png" group-title="📡卫视频道",宁夏卫视
-http://183.6.101.149:4023/rtp/239.77.1.246:5146
+http://183.162.96.165:4000/rtp/238.1.78.103:6696
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/宁夏卫视.png" group-title="📡卫视频道",宁夏卫视
 http://183.6.101.149:4023/rtp/239.77.1.28:5146
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/宁夏卫视.png" group-title="📡卫视频道",宁夏卫视
-http://122.246.145.231:8188/rtp/233.50.202.45:5140
+http://122.246.144.119:8188/rtp/233.50.202.45:5140
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/宁夏卫视.png" group-title="📡卫视频道",宁夏卫视
+http://60.223.78.230:7000/rtp/226.0.2.64:8424
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/宁夏卫视.png" group-title="📡卫视频道",宁夏卫视
+http://183.164.84.146:4022/rtp/238.1.78.109:6744
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/宁夏卫视.png" group-title="📡卫视频道",宁夏卫视
+http://183.162.96.165:4000/rtp/238.1.78.109:6744
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/青海卫视.png" group-title="📡卫视频道",青海卫视
-http://183.6.101.149:4023/rtp/239.253.43.125:5146
-#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/青海卫视.png" group-title="📡卫视频道",青海卫视
-http://27.223.190.187:4001/rtp/239.253.254.195:8000
+http://27.223.169.172:4004/rtp/239.253.254.195:8000
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/青海卫视.png" group-title="📡卫视频道",青海卫视
 http://27.223.171.126:4002/rtp/239.253.254.195:8000
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/青海卫视.png" group-title="📡卫视频道",青海卫视
-http://171.213.160.104:8888/rtp/239.94.0.95:5140
+http://60.223.78.230:7000/rtp/226.0.2.59:8384
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/青海卫视.png" group-title="📡卫视频道",青海卫视
-http://183.6.101.149:4023/rtp/239.77.1.70:5146
+http://183.164.84.146:4022/rtp/238.1.78.102:6688
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/青海卫视.png" group-title="📡卫视频道",青海卫视
+http://183.162.96.165:4000/rtp/238.1.78.102:6688
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东卫视.png" group-title="📡卫视频道",山东卫视
 http://122.246.144.119:8188/rtp/233.50.202.108:5140
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东卫视.png" group-title="📡卫视频道",山东卫视
-http://27.223.171.126:4002/rtp/239.253.254.78:8000
+http://122.246.145.231:8188/rtp/233.50.201.105:5140
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东卫视.png" group-title="📡卫视频道",山东卫视
 http://122.246.145.231:8188/rtp/233.50.202.108:5140
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东卫视.png" group-title="📡卫视频道",山东卫视
-http://122.246.144.119:8188/rtp/233.50.201.105:5140
+http://60.223.78.230:7000/rtp/226.0.1.251:2124
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东卫视.png" group-title="📡卫视频道",山东卫视
-http://27.223.190.187:4001/rtp/239.253.254.78:8000
+http://27.223.171.126:4002/rtp/239.253.254.78:8000
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png" group-title="📡卫视频道",山西卫视
-http://171.213.160.104:8888/rtp/239.94.0.93:5140
+http://60.223.78.230:7000/rtp/226.0.2.152:9128
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png" group-title="📡卫视频道",山西卫视
-http://183.164.38.117:4022/rtp/238.1.78.95:6632
+http://60.223.78.230:7000/rtp/226.0.2.11:8000
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png" group-title="📡卫视频道",山西卫视
+http://113.95.146.237:8880/rtp/239.77.1.74:5146
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png" group-title="📡卫视频道",山西卫视
 http://183.164.84.146:4022/rtp/238.1.78.95:6632
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png" group-title="📡卫视频道",山西卫视
-http://183.6.101.149:4023/rtp/239.77.1.74:5146
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png" group-title="📡卫视频道",山西卫视
-http://183.6.101.149:4023/rtp/239.77.0.69:5146
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/山西卫视.png" group-title="📡卫视频道",山西卫视
+https://zby.130519.xyz/PLTV/11/224/3221226113/index.m3u8
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西卫视.png" group-title="📡卫视频道",陕西卫视
-http://183.6.101.149:4023/rtp/239.77.1.54:5146
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西卫视.png" group-title="📡卫视频道",陕西卫视
-http://183.164.38.117:4022/rtp/238.1.78.88:6576
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西卫视.png" group-title="📡卫视频道",陕西卫视
-http://183.6.101.149:4023/rtp/239.77.0.68:5146
+http://60.223.78.230:7000/rtp/226.0.2.53:8336
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西卫视.png" group-title="📡卫视频道",陕西卫视
 http://183.164.84.146:4022/rtp/238.1.78.88:6576
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西卫视.png" group-title="📡卫视频道",陕西卫视
+http://183.6.101.149:4023/rtp/239.77.0.68:5146
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西卫视.png" group-title="📡卫视频道",陕西卫视
 http://113.95.146.237:8880/rtp/239.77.0.68:5146
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5910/020/475/202207191732_1658131375175_H169_1080.jpg" group-title="📡卫视频道",陕西卫视
+https://free.ottiptv.cc/mg/738910838.m3u8?userid=9208350858&sign=291cd2be2ff5db37bd8af4a1a2066038c93174644e0d066ada8aabea063f9539a82082801843c73a54c6c49a27ed4e87fcf0f0313c5d4eaefda4fc14332ad916f6dcee35b106e712fa4d75fcb971ba9f05&auth_token=f43aae1c257f3b6d21f114b09524e343
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/四川.png" group-title="📡卫视频道",四川卫视
+http://tv.305362.xyz/zhth/tv.php?f=f40ccd&id=c19d26
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/四川卫视.png" group-title="📡卫视频道",四川卫视
-http://183.6.101.149:4023/rtp/239.77.0.159:5146
+http://27.223.169.172:4004/rtp/239.253.254.180:8000
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/四川卫视.png" group-title="📡卫视频道",四川卫视
-http://122.246.144.119:8188/rtp/233.50.201.139:5140
+http://60.223.78.230:7000/rtp/226.0.1.250:2126
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/四川卫视.png" group-title="📡卫视频道",四川卫视
 http://122.246.144.119:8188/rtp/233.50.202.109:5140
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/四川卫视.png" group-title="📡卫视频道",四川卫视
-http://183.6.101.149:4023/rtp/239.77.0.60:5146
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/四川卫视.png" group-title="📡卫视频道",四川卫视
-http://122.246.145.231:8188/rtp/233.50.201.139:5140
+http://122.246.144.119:8188/rtp/233.50.200.118:5140
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/深圳卫视.png" group-title="📡卫视频道",深圳卫视
-http://122.246.144.119:8188/rtp/233.50.201.101:5140
+http://122.246.145.231:8188/rtp/233.50.201.101:5140
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/深圳卫视.png" group-title="📡卫视频道",深圳卫视
-http://183.6.101.149:4023/rtp/239.77.1.3:5146
+http://183.6.101.149:4023/rtp/239.77.0.130:5146
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/深圳卫视.png" group-title="📡卫视频道",深圳卫视
 http://27.223.171.126:4002/rtp/239.253.254.91:8000
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/深圳卫视.png" group-title="📡卫视频道",深圳卫视
-http://27.223.190.187:4001/rtp/239.253.254.91:8000
+http://60.223.78.230:7000/rtp/226.0.1.244:2119
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/深圳卫视.png" group-title="📡卫视频道",深圳卫视
-http://183.164.84.146:4022/rtp/238.1.79.26:4320
-#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三沙卫视.png" group-title="📡卫视频道",三沙卫视
-http://183.6.101.149:4023/rtp/239.253.43.113:5146
-#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三沙卫视.png" group-title="📡卫视频道",三沙卫视
-http://122.246.144.119:8188/rtp/233.50.200.175:5140
+http://122.246.144.119:8188/rtp/233.50.202.102:5140
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三沙卫视.png" group-title="📡卫视频道",三沙卫视
 http://122.246.145.231:8188/rtp/233.50.200.175:5140
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三沙卫视.png" group-title="📡卫视频道",三沙卫视
-http://171.213.160.104:8888/rtp/239.94.0.105:5140
+http://122.246.144.119:8188/rtp/233.50.200.175:5140
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三沙卫视.png" group-title="📡卫视频道",三沙卫视
-http://183.164.38.117:4022/rtp/238.1.78.27:6144
+http://183.164.84.146:4022/rtp/238.1.78.27:6144
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/三沙卫视.png" group-title="📡卫视频道",三沙卫视
+http://go.bkpcp.top/mg/sxws
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://wapx.cmvideo.cn/publish/poms/v1/image/5910/022/307/202512081329_1764320710893_H169_1080.jpg" group-title="📡卫视频道",三沙卫视
+https://free.ottiptv.cc/mg/961023778.m3u8?userid=9208350858&sign=978666360602b031c128077b27a9a0cad5ea999069aabc29504a14727558c321abc87dcef8e2c5b353b2c9667066a0f19f5c312836880b66a6149064884d9b0c950bf83d74497f8c6fa1b4c725609c48a2&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津卫视.png" group-title="📡卫视频道",天津卫视
-http://122.246.145.231:8188/rtp/233.50.200.104:5140
+http://27.223.169.172:4004/rtp/239.253.254.89:8000
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津卫视.png" group-title="📡卫视频道",天津卫视
-http://183.6.101.149:4023/rtp/239.77.1.182:5146
+http://60.223.78.230:7000/rtp/226.0.2.148:9096
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津卫视.png" group-title="📡卫视频道",天津卫视
+http://27.223.171.126:4002/rtp/239.253.254.89:8000
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津卫视.png" group-title="📡卫视频道",天津卫视
 http://122.246.144.119:8188/rtp/233.50.201.104:5140
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津卫视.png" group-title="📡卫视频道",天津卫视
-http://183.6.101.149:4023/rtp/239.77.0.97:5146
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津卫视.png" group-title="📡卫视频道",天津卫视
-http://183.6.101.149:4023/rtp/239.77.1.141:5146
+http://60.223.78.230:7000/rtp/226.0.2.56:8360
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/西藏卫视.png" group-title="📡卫视频道",西藏卫视
-http://183.6.101.149:4023/rtp/239.77.0.46:5146
+http://60.223.78.230:7000/rtp/226.0.2.66:8440
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/西藏卫视.png" group-title="📡卫视频道",西藏卫视
-http://122.246.144.119:8188/rtp/233.50.202.43:5140
+http://183.164.84.146:4022/rtp/238.1.78.101:6680
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/西藏卫视.png" group-title="📡卫视频道",西藏卫视
-http://183.6.101.149:4023/rtp/239.77.1.26:5146
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/西藏卫视.png" group-title="📡卫视频道",西藏卫视
-http://122.246.145.231:8188/rtp/233.50.202.43:5140
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/西藏卫视.png" group-title="📡卫视频道",西藏卫视
-http://171.213.160.104:8888/rtp/239.94.0.97:5140
-#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新疆卫视.png" group-title="📡卫视频道",新疆卫视
-http://183.6.101.149:4023/rtp/239.77.1.25:5146
+http://183.162.96.165:4000/rtp/238.1.78.101:6680
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新疆卫视.png" group-title="📡卫视频道",新疆卫视
 http://183.6.101.149:4023/rtp/239.77.0.47:5146
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新疆卫视.png" group-title="📡卫视频道",新疆卫视
-http://183.6.101.149:4023/rtp/239.253.43.202:5146
+http://122.246.145.231:8188/rtp/233.50.202.46:5140
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新疆卫视.png" group-title="📡卫视频道",新疆卫视
 http://122.246.144.119:8188/rtp/233.50.202.46:5140
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新疆卫视.png" group-title="📡卫视频道",新疆卫视
-http://122.246.145.231:8188/rtp/233.50.202.46:5140
-#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/云南卫视.png" group-title="📡卫视频道",云南卫视
-http://183.6.101.149:4023/rtp/239.253.43.100:5146
-#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/云南卫视.png" group-title="📡卫视频道",云南卫视
-http://183.6.101.149:4023/rtp/239.253.43.37:5146
+http://183.162.96.165:4000/rtp/238.1.78.110:6752
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新疆卫视.png" group-title="📡卫视频道",新疆卫视
+http://60.223.78.230:7000/rtp/226.0.2.67:8448
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/云南卫视.png" group-title="📡卫视频道",云南卫视
 http://27.223.171.126:4002/rtp/239.253.254.196:8000
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/云南卫视.png" group-title="📡卫视频道",云南卫视
-http://122.246.144.119:8188/rtp/233.50.200.115:5140
+http://27.223.169.172:4004/rtp/239.253.254.196:8000
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/云南卫视.png" group-title="📡卫视频道",云南卫视
 http://122.246.145.231:8188/rtp/233.50.200.115:5140
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/厦门卫视.png" group-title="📡卫视频道",厦门卫视
-http://171.213.160.104:8888/rtp/239.94.0.104:5140
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/厦门卫视.png" group-title="📡卫视频道",厦门卫视
-http://183.6.101.149:4023/rtp/239.77.0.96:5146
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/厦门卫视.png" group-title="📡卫视频道",厦门卫视
-http://183.164.38.117:4022/rtp/238.1.78.246:7840
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/云南卫视.png" group-title="📡卫视频道",云南卫视
+http://122.246.144.119:8188/rtp/233.50.200.115:5140
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/云南卫视.png" group-title="📡卫视频道",云南卫视
+http://60.223.78.230:7000/rtp/226.0.2.60:8392
 #EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/厦门卫视.png" group-title="📡卫视频道",厦门卫视
 http://183.164.84.146:4022/rtp/238.1.78.246:7840
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/厦门卫视.png" group-title="📡卫视频道",厦门卫视
-http://113.95.146.237:8880/rtp/239.77.0.96:5146
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兵团卫视.png" group-title="📡卫视频道",兵团卫视
-http://183.6.101.149:4023/rtp/239.77.0.48:5146
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兵团卫视.png" group-title="📡卫视频道",兵团卫视
-http://183.6.101.149:4023/rtp/239.77.1.29:5146
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兵团卫视.png" group-title="📡卫视频道",兵团卫视
-http://122.246.145.231:8188/rtp/233.50.202.44:5140
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兵团卫视.png" group-title="📡卫视频道",兵团卫视
 http://122.246.144.119:8188/rtp/233.50.202.44:5140
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兵团卫视.png" group-title="📡卫视频道",兵团卫视
-http://171.213.160.104:8888/rtp/239.94.0.102:5140
-#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/延边卫视.png" group-title="📡卫视频道",延边卫视
-http://120.76.248.139/live/bfgd/4200000117.m3u8
-#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/延边卫视.png" group-title="📡卫视频道",延边卫视
-http://171.213.160.104:8888/rtp/239.94.0.107:5140
-#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/延边卫视.png" group-title="📡卫视频道",延边卫视
-http://183.6.101.149:4023/rtp/239.77.1.99:5146
-#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/延边卫视.png" group-title="📡卫视频道",延边卫视
-http://113.95.146.237:8880/rtp/239.77.0.10:5146
-#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/延边卫视.png" group-title="📡卫视频道",延边卫视
-http://183.6.101.149:4023/rtp/239.77.0.10:5146
-#EXTINF:-1 tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/康巴卫视.png" group-title="📡卫视频道",康巴卫视
-http://171.213.160.104:8888/rtp/239.94.0.78:5140
+http://60.223.78.230:7000/rtp/226.0.2.62:8408
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兵团卫视.png" group-title="📡卫视频道",兵团卫视
+http://183.6.101.149:4023/rtp/239.77.0.48:5146
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兵团卫视.png" group-title="📡卫视频道",兵团卫视
+http://122.246.145.231:8188/rtp/233.50.202.44:5140
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兵团卫视.png" group-title="📡卫视频道",兵团卫视
+http://183.162.96.165:4000/rtp/238.1.78.104:6704
 #EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/海峡卫视.png" group-title="📡卫视频道",海峡卫视
 http://r.jdshipin.com/WtYt3
 #EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://wapx.cmvideo.cn/publish/poms/v1/image/5910/022/183/202507151427_1690875414853_H169_1080.jpg" group-title="📡卫视频道",海峡卫视
-https://free.ottiptv.cc/mg/849119120.m3u8?userid=9208350858&sign=3524aad45c35bc8bc03524c97d5907c414010ddb87ce970b1352295c1457f6a4bdfa49e7a2a135ec0e7ca319c32215e8bffcf8bac111e9349ad978314cd8a3fc905e29b5292606c94e81e60efcbc57937d&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mg/849119120.m3u8?userid=9208350858&sign=4fea2fd51428f5a59f4b8f87b5c833d57cbc2b1576caed5ad17202127daf0f06a644f82c664220ef1a2dd3afde46972ee45ec0ebf1c91b9f84f1638c016ee6ed2104c189a62860d80c3e188c6b5a65235d&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/大湾区卫视.png" group-title="📡卫视频道",大湾区卫视
 http://113.95.146.237:8880/rtp/239.77.0.215:5146
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/大湾区卫视.png" group-title="📡卫视频道",大湾区卫视
@@ -710,15 +670,9 @@ http://14.145.131.162:8000/rtp/239.77.1.12:5146
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/大湾区卫视.png" group-title="📡卫视频道",大湾区卫视
 http://183.6.101.149:4023/rtp/239.77.0.215:5146
 #EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东教育卫视.png" group-title="📡卫视频道",山东教育卫视
-http://183.164.38.117:4022/rtp/238.1.78.254:7904
+http://60.223.78.230:7000/rtp/226.0.2.130:8952
 #EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东教育卫视.png" group-title="📡卫视频道",山东教育卫视
 http://183.164.84.146:4022/rtp/238.1.78.254:7904
-#EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东教育卫视.png" group-title="📡卫视频道",山东教育卫视
-http://113.95.146.237:8880/rtp/239.77.1.35:5146
-#EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东教育卫视.png" group-title="📡卫视频道",山东教育卫视
-http://183.6.101.149:4023/rtp/239.77.1.35:5146
-#EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东教育卫视.png" group-title="📡卫视频道",山东教育卫视
-http://171.213.160.104:8888/rtp/239.94.0.106:5140
 #EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东珠江.png" group-title="☘️广东频道",广东珠江
 http://113.95.146.237:8880/rtp/239.77.0.1:5146
 #EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东珠江.png" group-title="☘️广东频道",广东珠江
@@ -1036,81 +990,51 @@ http://14.145.131.162:8000/rtp/239.253.43.46:5146
 #EXTINF:-1 tvg-id="汕头经济生活" tvg-name="汕头经济生活" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/汕头经济生活.png" group-title="⛰️潮汕频道",汕头经济生活
 http://183.6.101.149:4023/rtp/239.77.1.131:5146
 #EXTINF:-1 tvg-id="揭阳新闻综合" tvg-name="揭阳综合" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/揭阳综合.png" group-title="⛰️潮汕频道",揭阳综合
-http://113.95.146.237:8880/rtp/239.77.0.229:5146
-#EXTINF:-1 tvg-id="揭阳新闻综合" tvg-name="揭阳综合" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/揭阳综合.png" group-title="⛰️潮汕频道",揭阳综合
 http://183.6.101.149:4023/rtp/239.77.0.229:5146
-#EXTINF:-1 tvg-id="汕尾新闻综合" tvg-name="汕尾综合" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/汕尾综合.png" group-title="⛰️潮汕频道",汕尾综合
-http://183.6.101.149:4023/rtp/239.77.0.25:5146
-#EXTINF:-1 tvg-id="汕尾新闻综合" tvg-name="汕尾综合" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/汕尾综合.png" group-title="⛰️潮汕频道",汕尾综合
-http://113.95.146.237:8880/rtp/239.77.0.25:5146
-#EXTINF:-1 tvg-id="鳳凰中文" tvg-name="鳳凰中文" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/凤凰中文.png" group-title="🌊港·澳·台",鳳凰中文
-#EXTVLCOPT:http-user-agent=FengWatch/5.4.14
-http://173.208.234.146/live/fhzw.m3u8?zbj
-#EXTINF:-1 tvg-id="鳳凰中文" tvg-name="鳳凰中文" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/鳳凰中文.png" group-title="🌊港·澳·台",鳳凰中文
-http://122.246.145.231:8188/rtp/233.50.202.35:5140
+#EXTINF:-1 tvg-id="揭阳新闻综合" tvg-name="揭阳综合" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/揭阳综合.png" group-title="⛰️潮汕频道",揭阳综合
+http://113.95.146.237:8880/rtp/239.77.0.229:5146
 #EXTINF:-1 tvg-id="鳳凰中文" tvg-name="鳳凰中文" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/鳳凰中文.png" group-title="🌊港·澳·台",鳳凰中文
 http://122.246.144.119:8188/rtp/233.50.202.35:5140
 #EXTINF:-1 tvg-id="鳳凰中文" tvg-name="鳳凰中文" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/鳳凰中文.png" group-title="🌊港·澳·台",鳳凰中文
-http://171.213.160.104:8888/rtp/239.94.2.51:5140
+http://122.246.145.231:8188/rtp/233.50.202.35:5140
+#EXTINF:-1 tvg-id="鳳凰中文" tvg-name="鳳凰中文" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/凤凰中文台.png" group-title="🌊港·澳·台",鳳凰中文
+http://r.jdshipin.com/cCCzW
+#EXTINF:-1 tvg-id="鳳凰中文" tvg-name="鳳凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视频道.png" group-title="🌊港·澳·台",鳳凰中文
+http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
 #EXTINF:-1 tvg-id="鳳凰中文" tvg-name="鳳凰中文" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/凤凰中文.png" group-title="🌊港·澳·台",鳳凰中文
 #EXTVLCOPT:http-user-agent=FengWatch/5.4.14
-http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
+https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
+#EXTINF:-1 tvg-id="鳳凰香港" tvg-name="鳳凰香港" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视香港台.png" group-title="🌊港·澳·台",鳳凰香港
+http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
 #EXTINF:-1 tvg-id="鳳凰香港" tvg-name="鳳凰香港" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/凤凰香港.png" group-title="🌊港·澳·台",鳳凰香港
 #EXTVLCOPT:http-user-agent=FengWatch/5.4.14
 http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
-#EXTINF:-1 tvg-id="鳳凰香港" tvg-name="鳳凰香港" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视香港台.png" group-title="🌊港·澳·台",鳳凰香港
-http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
-#EXTINF:-1 tvg-id="鳳凰香港" tvg-name="鳳凰香港" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/鳳凰香港.png" group-title="🌊港·澳·台",鳳凰香港
-https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 #EXTINF:-1 tvg-id="鳳凰香港" tvg-name="鳳凰香港" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/凤凰香港台.png" group-title="🌊港·澳·台",鳳凰香港
 http://r.jdshipin.com/yDoTN
 #EXTINF:-1 tvg-id="鳳凰香港" tvg-name="鳳凰香港" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/凤凰香港台.png" group-title="🌊港·澳·台",鳳凰香港
 http://r.jdshipin.com/NfC0f
-#EXTINF:-1 tvg-id="鳳凰資訊" tvg-name="鳳凰資訊" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/鳳凰資訊.png" group-title="🌊港·澳·台",鳳凰資訊
-http://122.246.144.119:8188/rtp/233.50.202.36:5140
+#EXTINF:-1 tvg-id="鳳凰香港" tvg-name="鳳凰香港" tvg-logo="https://live.fanmingming.cn/tv/凤凰香港频道.png" group-title="🌊港·澳·台",鳳凰香港
+http://php.jdshipin.com/TVOD/iptv.php?id=fhhk
 #EXTINF:-1 tvg-id="鳳凰資訊" tvg-name="鳳凰資訊" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/鳳凰資訊.png" group-title="🌊港·澳·台",鳳凰資訊
 http://122.246.145.231:8188/rtp/233.50.202.36:5140
-#EXTINF:-1 tvg-id="鳳凰資訊" tvg-name="鳳凰資訊" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/凤凰资讯台.png" group-title="🌊港·澳·台" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",鳳凰資訊
-#EXTVLCOPT:http-user-agent=iPhone
-http://101.35.240.114:88/phenix.php?id=fhzx
-#EXTINF:-1 tvg-id="鳳凰資訊" tvg-name="鳳凰資訊" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/鳳凰資訊.png" group-title="🌊港·澳·台",鳳凰資訊
-http://171.213.160.104:8888/rtp/239.94.2.49:5140
-#EXTINF:-1 tvg-id="鳳凰資訊" tvg-name="鳳凰資訊" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="🌊港·澳·台",鳳凰資訊
+#EXTINF:-1 tvg-id="鳳凰資訊" tvg-name="鳳凰資訊" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/凤凰资讯.png" group-title="🌊港·澳·台",鳳凰資訊
+#EXTVLCOPT:http-user-agent=FengWatch/5.4.14
 http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
+#EXTINF:-1 tvg-id="鳳凰資訊" tvg-name="鳳凰資訊" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/凤凰资讯台.png" group-title="🌊港·澳·台",鳳凰資訊
+http://r.jdshipin.com/0Rp07
+#EXTINF:-1 tvg-id="鳳凰資訊" tvg-name="鳳凰資訊" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯频道.png" group-title="🌊港·澳·台",鳳凰資訊
+http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
+#EXTINF:-1 tvg-id="鳳凰資訊" tvg-name="鳳凰資訊" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/凤凰资讯.png" group-title="🌊港·澳·台",鳳凰資訊
+#EXTVLCOPT:http-user-agent=FengWatch/5.4.14
+https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
 #EXTINF:-1 tvg-id="TVBS新聞" tvg-name="TVBS新聞" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBS新聞.png" group-title="🌊港·澳·台",TVBS新聞
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBS新聞" tvg-name="TVBS新聞" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/TVBS1.png" group-title="🌊港·澳·台",TVBS新聞
 http://61.221.215.25:8800/hls/9/index.m3u8
-#EXTINF:-1 tvg-id="TVBS新聞" tvg-name="TVBS新聞" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBS新聞.png" group-title="🌊港·澳·台",TVBS新聞
-https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
-#EXTINF:-1 tvg-id="TVBS" tvg-name="TVBS" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBS.png" group-title="🌊港·澳·台",TVBS
-https://hrtv.118138.xyz/hr/VFZCUw.m3u8
-#EXTINF:-1 tvg-id="NOW新聞" tvg-name="NOW新聞" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/NOW新聞.png" group-title="🌊港·澳·台",NOW新聞
-https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="NOW新聞" tvg-name="NOW新聞" tvg-logo="https://live.fanmingming.cn/tv/NOWNEWS.png" group-title="🌊港·澳·台",NOW新聞
 http://cdn.163189.xyz/163189/now
-#EXTINF:-1 tvg-id="NOW財經" tvg-name="NOW財經" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/NOW財經.png" group-title="🌊港·澳·台",NOW財經
-https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
-#EXTINF:-1 tvg-id="三立新聞" tvg-name="三立新聞" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三立新聞.png" group-title="🌊港·澳·台",三立新聞
-https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
-#EXTINF:-1 tvg-id="東森新聞" tvg-name="東森新聞" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/東森新聞.png" group-title="🌊港·澳·台",東森新聞
-https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
-#EXTINF:-1 tvg-id="中天新聞" tvg-name="中天新聞" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/中天新聞.png" group-title="🌊港·澳·台",中天新聞
-https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
-#EXTINF:-1 tvg-id="中視新聞" tvg-name="中視新聞" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/中視新聞.png" group-title="🌊港·澳·台",中視新聞
-https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="台視新聞" tvg-name="台視新聞" tvg-logo="https://live.fanmingming.cn/tv/台视新闻.png" group-title="🌊港·澳·台",台視新聞
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
-#EXTINF:-1 tvg-id="寰宇新聞" tvg-name="寰宇新聞" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/寰宇新聞.png" group-title="🌊港·澳·台",寰宇新聞
-https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
-#EXTINF:-1 tvg-id="寰宇新聞台灣" tvg-name="寰宇新聞台灣" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/寰宇新聞台灣.png" group-title="🌊港·澳·台",寰宇新聞台灣
-https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
-#EXTINF:-1 tvg-id="非凡新聞" tvg-name="非凡新聞" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/非凡新聞.png" group-title="🌊港·澳·台",非凡新聞
-https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
-#EXTINF:-1 tvg-id="東森綜合" tvg-name="東森綜合" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/東森綜合.png" group-title="🌊港·澳·台",東森綜合
-https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
-#EXTINF:-1 tvg-id="無綫新聞" tvg-name="無綫新聞" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/無綫新聞.png" group-title="🌊港·澳·台",無綫新聞
-https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
 #EXTINF:-1 tvg-id="無綫新聞" tvg-name="無綫新聞" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/无线新闻.png" group-title="🌊港·澳·台",無綫新聞
 http://r.jdshipin.com/CkuBd
 #EXTINF:-1 tvg-id="無綫新聞" tvg-name="無綫新聞" tvg-logo="https://live.fanmingming.cn/tv/无线新闻台.png" group-title="🌊港·澳·台",無綫新聞
@@ -1119,14 +1043,8 @@ http://cdn9.163189.xyz/smt1.1.php?id=inews_twn
 http://php.jdshipin.com:8880/smt.php?id=inews_twn
 #EXTINF:-1 tvg-id="無綫新聞" tvg-name="無綫新聞" tvg-logo="https://live.fanmingming.cn/tv/无线新闻台.png" group-title="🌊港·澳·台",無綫新聞
 http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
-#EXTINF:-1 tvg-id="TVB娛樂新聞" tvg-name="TVB娛樂新聞" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVB娛樂新聞.png" group-title="🌊港·澳·台",TVB娛樂新聞
-https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="TVB娛樂新聞" tvg-name="TVB娛樂新聞" tvg-logo="https://live.fanmingming.cn/tv/TVB娱乐新闻台.png" group-title="🌊港·澳·台",TVB娛樂新聞
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
-#EXTINF:-1 tvg-id="Mnews" tvg-name="Mnews" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/Mnews.png" group-title="🌊港·澳·台",Mnews
-https://hrtv.118138.xyz/hr/TW5ld3M.m3u8
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/翡翠台.png" group-title="🌊港·澳·台",翡翠台
-https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png" group-title="🌊港·澳·台",翡翠台
 http://r.jdshipin.com/qClQf
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png" group-title="🌊港·澳·台",翡翠台
@@ -1135,8 +1053,8 @@ http://r.jdshipin.com/qrfbg
 http://r.jdshipin.com/62WM7
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png" group-title="🌊港·澳·台",翡翠台
 http://r.jdshipin.com/n90gt
-#EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/明珠台.png" group-title="🌊港·澳·台",明珠台
-https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png" group-title="🌊港·澳·台",翡翠台
+http://r.jdshipin.com/GeWKr
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png" group-title="🌊港·澳·台",明珠台
 http://r.jdshipin.com/ZQ4kN
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png" group-title="🌊港·澳·台",明珠台
@@ -1145,8 +1063,6 @@ http://r.jdshipin.com/jUx8K
 http://cdn9.163189.xyz/smt1.1.php?id=pearl_twn
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://live.fanmingming.cn/tv/明珠台.png" group-title="🌊港·澳·台",明珠台
 http://php.jdshipin.com/TVOD/iptv.php?id=mzt2
-#EXTINF:-1 tvg-id="HOY 78" tvg-name="HOY 78" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/HOY 78.png" group-title="🌊港·澳·台",HOY 78
-https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
 #EXTINF:-1 tvg-id="HOY 78" tvg-name="HOY 78" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/HOY78.png" group-title="🌊港·澳·台",HOY 78
 http://cdn.163189.xyz/live/hoy/stream.m3u8
 #EXTINF:-1 tvg-id="TVB 星河粵" tvg-name="TVB 星河粵" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/TVB星河.png" group-title="🌊港·澳·台",TVB 星河粵
@@ -1157,8 +1073,6 @@ http://r.jdshipin.com/Voac4
 http://php.jdshipin.com:8880/smt.php?id=Xinhe
 #EXTINF:-1 tvg-id="TVB 星河粵" tvg-name="TVB 星河粵" tvg-logo="https://live.fanmingming.cn/tv/TVB星河.png" group-title="🌊港·澳·台",TVB 星河粵
 http://php.jdshipin.com/TVOD/iptv.php?id=xinghe
-#EXTINF:-1 tvg-id="TVB1" tvg-name="TVB1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVB1.png" group-title="🌊港·澳·台",TVB1
-https://hrtv.118138.xyz/hr/VFZCMQ.m3u8
 #EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/ViuTV.png" group-title="🌊港·澳·台",VIUTV
 http://r.jdshipin.com/vSJvl
 #EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/ViuTV.png" group-title="🌊港·澳·台",VIUTV
@@ -1173,58 +1087,40 @@ https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
 https://cdn5.163189.xyz/live/rthk31/stream.m3u8
 #EXTINF:-1 tvg-id="RHK31" tvg-name="港台電視31" tvg-logo="https://live.fanmingming.cn/tv/RTHK31.png" group-title="🌊港·澳·台",港台電視31
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31
-#EXTINF:-1 tvg-id="東森電影" tvg-name="東森電影" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/東森電影.png" group-title="🌊港·澳·台",東森電影
-https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
-#EXTINF:-1 tvg-id="中天娛樂" tvg-name="中天娛樂" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/中天娛樂.png" group-title="🌊港·澳·台",中天娛樂
-https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
-#EXTINF:-1 tvg-id="華視" tvg-name="華視" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/華視.png" group-title="🌊港·澳·台",華視
-https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
-#EXTINF:-1 tvg-id="壹電視" tvg-name="壹電視" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/壹電視.png" group-title="🌊港·澳·台",壹電視
-https://hrtv.118138.xyz/hr/5aO555S16KeG.m3u8
-#EXTINF:-1 tvg-id="緯來電影" tvg-name="緯來電影" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/緯來電影.png" group-title="🌊港·澳·台",緯來電影
-https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
-#EXTINF:-1 tvg-id="天映經典" tvg-name="天映經典" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天映經典.png" group-title="🌊港·澳·台",天映經典
-https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
 #EXTINF:-1 tvg-id="天映經典" tvg-name="天映經典" tvg-logo="https://live.fanmingming.cn/tv/天映经典.png" group-title="🌊港·澳·台",天映經典
 http://php.jdshipin.com:8880/smt.php?id=Celestial2
 #EXTINF:-1 tvg-id="龍華偶像" tvg-name="龍華偶像" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/LTV6.png" group-title="🌊港·澳·台",龍華偶像
 https://cdn8.163189.xyz/live/lhox/stream.m3u8
 #EXTINF:-1 tvg-id="龍華戲劇" tvg-name="龍華戲劇" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/LTV4.png" group-title="🌊港·澳·台",龍華戲劇
 https://cdn8.163189.xyz/live/lhxj/stream.m3u8
-#EXTINF:-1 tvg-id="龍華電影" tvg-name="龍華電影" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/龍華電影.png" group-title="🌊港·澳·台",龍華電影
-https://hrtv.118138.xyz/hr/6b6Z5Y2O55S15b2x.m3u8
 #EXTINF:-1 tvg-id="龍華電影" tvg-name="龍華電影" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/LTV1.png" group-title="🌊港·澳·台",龍華電影
 https://cdn8.163189.xyz/live/lhdy/stream.m3u8
-#EXTINF:-1 tvg-id="NOW星影粵" tvg-name="NOW星影粵" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/NOW星影粵.png" group-title="🌊港·澳·台",NOW星影粵
-https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
-#EXTINF:-1 tvg-id="NOW爆谷粵" tvg-name="NOW爆谷粵" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/NOW爆谷粵.png" group-title="🌊港·澳·台",NOW爆谷粵
-https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
 #EXTINF:-1 tvg-id="香港衛視" tvg-name="香港衛視" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/香港卫视.png" group-title="🌊港·澳·台",香港衛視
 http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CHC家庭影院.png" group-title="🎬电影频道",CHC家庭影院
+http://tv.305362.xyz/zhth/tv.php?f=f40ccd&id=8facb9
 #EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC家庭影院.png" group-title="🎬电影频道",CHC家庭影院
 http://27.223.171.126:4002/rtp/239.253.254.152:8000
 #EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC家庭影院.png" group-title="🎬电影频道",CHC家庭影院
-http://27.223.190.187:4001/rtp/239.253.254.152:8000
+http://27.223.169.172:4004/rtp/239.253.254.152:8000
 #EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC家庭影院.png" group-title="🎬电影频道",CHC家庭影院
-http://171.213.160.104:8888/rtp/239.94.1.173:5140
+http://60.223.78.230:7000/rtp/226.0.2.240:9820
 #EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CHC家庭影院.png" group-title="🎬电影频道",CHC家庭影院
 http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/554/911/202308221200_1692676825616_H169_1080.jpg" group-title="🎬电影频道",CHC家庭影院
-https://free.ottiptv.cc/mg/644368373.m3u8?userid=9208350858&sign=1a615a17fca13b5cdab41a7c7191ca981c4f22931e24a7938ab09372e045e534e457fc0ead0595417fd55257c5b4681c70df36602027f919b3fbbfe11afe16e9f848f252f300bfced7131b289746287ff5&auth_token=f43aae1c257f3b6d21f114b09524e343
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CHC动作电影.png" group-title="🎬电影频道",CHC动作电影
+http://tv.305362.xyz/zhth/tv.php?f=f40ccd&id=30f320
 #EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC动作电影.png" group-title="🎬电影频道",CHC动作电影
 http://27.223.171.126:4002/rtp/239.253.254.153:8000
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC动作电影.png" group-title="🎬电影频道",CHC动作电影
+http://27.223.169.172:4004/rtp/239.253.254.153:8000
 #EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CHC动作电影.png" group-title="🎬电影频道",CHC动作电影
 http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC动作电影.png" group-title="🎬电影频道",CHC动作电影
-http://171.213.160.104:8888/rtp/239.94.1.175:5140
-#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC动作电影.png" group-title="🎬电影频道",CHC动作电影
-http://27.223.190.187:4001/rtp/239.253.254.153:8000
 #EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/554/795/202308221159_1692676692674_H169_1080.jpg" group-title="🎬电影频道",CHC动作电影
-https://free.ottiptv.cc/mg/644368714.m3u8?userid=9208350858&sign=d8e96b1d731efc5b5d12b0f814d621edfd1df211abb88443394db25e9cfeca2240ab4d0b51a3e189b8dc291ef4e685b054c62e926a80d92ff265f5a5ba81a356018a247f38531911d0b2d3945bae4a661b&auth_token=f43aae1c257f3b6d21f114b09524e343
+https://free.ottiptv.cc/mg/644368714.m3u8?userid=9208350858&sign=839a9e6053357c6c5552bf62e8fa60e08368f8f0f90f584f127a045b9cc45b7374838d04b36410f42b5d669f3cdac390f086612dd85700ec796a23e17cb803d00c7f9b2d762bba17a500ba7978226a108c&auth_token=f43aae1c257f3b6d21f114b09524e343
 #EXTINF:-1 tvg-id="CHC高清电影" tvg-name="CHC高清电影" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC高清电影.png" group-title="🎬电影频道",CHC高清电影
 http://27.223.171.126:4002/rtp/239.253.254.154:8000
 #EXTINF:-1 tvg-id="CHC高清电影" tvg-name="CHC高清电影" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC高清电影.png" group-title="🎬电影频道",CHC高清电影
-http://27.223.190.187:4001/rtp/239.253.254.154:8000
+http://27.223.169.172:4004/rtp/239.253.254.154:8000
 #EXTINF:-1 tvg-id="淘剧场" tvg-name="淘剧场" tvg-logo="https://live.fanmingming.cn/tv/北京淘剧场.png" group-title="🎬电影频道",淘剧场
 http://[2409:8087:1:20:20::26]/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226553/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EQaJ92NID2SpQlY6_VJVogg%7E_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNOuQYJeiYEeFWTkFfE86Vq-%2CEND
 #EXTINF:-1 tvg-id="淘娱乐" tvg-name="淘娱乐" tvg-logo="https://live.fanmingming.cn/tv/北京淘娱乐.png" group-title="🎬电影频道",淘娱乐
@@ -1234,11 +1130,7 @@ http://[2409:8087:1:20:20::26]/otttv.bj.chinamobile.com/PLTV/88888888/224/322122
 #EXTINF:-1 tvg-id="NewTV惊悚悬疑" tvg-name="NewTV惊悚悬疑" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/NEWTV惊悚悬疑.png" group-title="🎬电影频道",NewTV惊悚悬疑
 http://[2409:8087:5e00:24::2d]:6610/000000001000/1/1000000004000024282/index.m3u8?channel-id=ystenlive&Contentid=1000000004000024282&livemode=1&stbId=YanG-1989
 #EXTINF:-1 tvg-id="经典电影" tvg-name="经典电影" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/经典电影.png" group-title="🎬电影频道",经典电影
-http://183.6.101.149:4023/rtp/239.77.0.104:5146
-#EXTINF:-1 tvg-id="经典电影" tvg-name="经典电影" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/经典电影.png" group-title="🎬电影频道",经典电影
-http://171.213.160.104:8888/rtp/239.94.1.21:5140
-#EXTINF:-1 tvg-id="IPTV经典电影" tvg-name="IPTV经典电影" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/IPTV经典电影.png" group-title="🎬电影频道",IPTV经典电影
-http://113.95.146.237:8880/rtp/239.77.1.89:5146
+http://113.95.146.237:8880/rtp/239.77.0.104:5146
 #EXTINF:-1 tvg-id="周星驰电影" tvg-name="周星驰电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="🎬电影频道",周星驰电影
 https://live.metshop.top/huya/11342412
 #EXTINF:-1 tvg-id="林正英电影" tvg-name="林正英电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="🎬电影频道",林正英电影
@@ -1415,8 +1307,6 @@ https://live.metshop.top/yy/1354936244
 https://lunbo.ottiptv.cc/yy/1354936244
 #EXTINF:-1 tvg-id="士兵突击" tvg-name="士兵突击" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/士兵突击.png" group-title="🎭剧集频道",士兵突击
 https://live.metshop.top/huya/11342430
-#EXTINF:-1 tvg-id="士兵突击" tvg-name="士兵突击" tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/b408d9ca92934a25bd0783e91e4dffb8.jpg?imageview/4/0/w/400/h/500/q/80" group-title="🎭剧集频道",士兵突击
-https://lunbo.ottiptv.cc/yy/1382768483
 #EXTINF:-1 tvg-id="特种兵之火凤凰" tvg-name="特种兵之火凤凰" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/特种兵之火凤凰.png" group-title="🎭剧集频道",特种兵之火凤凰
 https://live.metshop.top/huya/29982636
 #EXTINF:-1 tvg-id="我是特种兵之利刃出鞘" tvg-name="我是特种兵之利刃出鞘" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/利刃出鞘.png" group-title="🎭剧集频道",我是特种兵之利刃出鞘
