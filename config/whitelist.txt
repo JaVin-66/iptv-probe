@@ -81,11 +81,50 @@
 鳳凰中文,http
 鳳凰香港,http
 鳳凰資訊,http
+NOW新聞,http
+NOW財經,http
+創世電視,http
+無綫新聞,http
+TVB娛樂新聞,http
+翡翠台,http
+明珠台,http
+HOY 76,http
+HOY 77,http
+HOY 78,http
+TVB Plus,http
+TVB 功夫粵,http
+TVB 北京,http
+TVB 獎門人,http
+TVB 星河粵,http
+TVB1,http
+TVBE,http
+TVB劇場,http
+TVB識嘆,http
+TVB識食,http
+TVB亞洲劇集,http
+TVB劇集台,http
+VIUTV,http
+VIUTV6,http
+RHK31,http
+RTHK 32,http
+NOW星影粵,http
+NOW爆谷粵,http
+Now劇集,http
+Now華劇,http
+香港衛視,http
+THRILL,http
+TVB 粵語片台,http
+TVB 經典台,http
+TVB 華語劇台,http
+TVBJ1,http
+TVB生活台,http
+黃金翡翠台,http
+華麗翡翠台,http
+美亞電影台,http
+澳視澳門,http
 TVBS新聞,http
 TVBS亞洲,http
 TVBS,http
-NOW新聞,http
-NOW財經,http
 三立iNEWS,http
 三立新聞,http
 東森新聞,http
@@ -103,32 +142,9 @@ NOW財經,http
 非凡商業,http
 東森綜合,http
 愛爾達綜合,http
-創世電視,http
-無綫新聞,http
-TVB娛樂新聞,http
 亞洲旅遊,http
 靖天資訊,http
 Mnews,http
-翡翠台,http
-明珠台,http
-HOY 76,http
-HOY 77,http
-HOY 78,http
-TVB J2,http
-TVB 功夫粵,http
-TVB 北京,http
-TVB 獎門人,http
-TVB 星河粵,http
-TVB1,http
-TVBE,http
-TVB劇場,http
-TVB識嘆,http
-TVB識食,http
-TVB亞洲劇集,http
-TVB劇集台,http
-VIUTV,http
-VIUTV6,http
-港台電視31,http
 三立台灣,http
 東森電影,http
 東森洋片,http
@@ -157,10 +173,7 @@ VIUTV6,http
 靖天國際,http
 星衛娛樂,http
 衛視卡式,http
-星空衛視,http
 艾爾達娛樂,http
-天映電影,http
-天映經典,http
 龍華偶像,http
 龍華戲劇,http
 龍華電影,http
@@ -169,11 +182,23 @@ VIUTV6,http
 八大戲劇,http
 八大第一台,http
 八大綜合,http
-中國電影,http
-POPC,http
-NOW星影粵,http
-NOW爆谷粵,http
-Now劇集,http
-Now華劇,http
 美食星球,http
-香港衛視,http
+壹電視戲劇,http
+年代MUCH台,http
+原住民族電視台,http
+豬哥亮歌廳秀,http
+車迷TV,http
+金光布袋戲,http
+KMTV,http
+中視經典台,http
+龍華經典,http
+龍華日韓,http
+龍華洋片,http
+龍華卡通,http
+TaiwanPlus,http
+天映電影,http
+天映經典,http
+天映頻道,http
+POPC,http
+中國電影,http
+星空衛視,http
