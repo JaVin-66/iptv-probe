@@ -1,0 +1,16 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA-SEQUENCE:67142
+#EXT-X-TARGETDURATION:7
+#EXTINF:6.000,
+play.cec-tv.com.cn_cec-tv2-1798782356027.ts
+#EXTINF:6.200,
+play.cec-tv.com.cn_cec-tv2-1798782362061.ts
+#EXTINF:5.680,
+play.cec-tv.com.cn_cec-tv2-1798782368255.ts
+#EXTINF:5.480,
+play.cec-tv.com.cn_cec-tv2-1798782373907.ts
+#EXTINF:6.000,
+play.cec-tv.com.cn_cec-tv2-1798782379418.ts
+#EXTINF:5.720,
+play.cec-tv.com.cn_cec-tv2-1798782385424.ts
