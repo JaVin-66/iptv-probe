@@ -29,6 +29,8 @@ https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_s
 # 自定义单流频道（内容在 output/custom.txt，由 Pages 托管）
 https://javin-66.github.io/iptv-probe/custom.txt
 
+# 来源于https://freetv.us.ci/
+https://freetv.us.ci/live.m3u
 
 # 想让某些订阅不参与测速、始终排结果最前，可以在下面写 [WHITELIST] 段再列链接：
 # [WHITELIST]
