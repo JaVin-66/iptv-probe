@@ -17,7 +17,7 @@
 深圳都市,http
 深圳电视剧,http
 深圳少儿,http
-佛山新闻综合,http
+佛山综合,http
 佛山城市生活,http
 佛山南海,http
 佛山顺德,http
