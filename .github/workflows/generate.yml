@@ -90,6 +90,10 @@ jobs:
           IPTV_API_ARTIFACT_BASE_URL: https://javin-66.github.io/iptv-probe/epg
         run: pipenv run dev
 
+      # 依据本轮 speed_test.log 中已探出的 4K 接口，清理「同一组播流在其他入口探测失败而漏进结果」的线路
+      - name: Drop 4K leakage
+        run: python3 filter_4k_results.py --root iptv-api/output
+
       - name: Collect results
         run: |
           mkdir -p output
