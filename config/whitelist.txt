@@ -63,8 +63,8 @@
 饶平电视台,http
 汕头新闻综合,http
 汕头经济生活,http
-揭阳新闻综合,http
-汕尾新闻综合,http
+揭阳综合,http
+汕尾综合,http
 潮阳电视台,http
 澄海电视台,http
 潮南电视台,http
