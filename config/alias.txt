@@ -4,7 +4,7 @@
 # This is the alias list for channel names, used to map multiple names to a single name when fetching from the interface, improving the fetch volume and accuracy.
 # Format: Main name (corresponds to channel name in demo.txt template), alias1, alias2, alias3
 # Aliases support regex matching. Aliases starting with re: are recognized as regular expressions, e\.g\. CCTV-1,re:(?i)^\s*CCTV[-\s_]*0?1(?![0-9Kk+])[\s\S]*$
-# [对齐说明] 主名严格等于 demo.txt 的 360 个频道名并按其分组排列；旧主名/异写已降级为别名合并，不在 demo 的旧主名行已删除；繁体/海外落地写法与遗漏野名已补齐。
+# [对齐说明] 主名严格等于 demo.txt 的频道名并按其分组排列（港澳台段按香港/澳门/台湾/其他地区分类）；新增 25 个主名已建行，TVB J2 按 2027 口径改为 TVB Plus，原主名降为别名；异写/繁简体/官方全名已补齐。
 
 # === 📺央视频道 ===
 CCTV-1,re:(?i)^\s*CCTV[-\s_]*0?1(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV1,CCTV-01,CCTV-01_ITV,CCTV-01北联,CCTV-01电信,CCTV-01东联,CCTV-01高码,CCTV-01高清,CCTV-01广西,CCTV-01梅州,CCTV-01咪咕,CCTV-01汝阳,CCTV-01山东,CCTV-01上海,CCTV-01斯特,CCTV-01四川,CCTV-01太原,CCTV-01天津,CCTV-01影视,CCTV-01浙江,CCTV-01重庆,CCTV1综合,CCTV-1综合,CCTV1(B),CCTV1[1920*1080],CCTV1「IPV6」,CCTV1HD,CCTV-1HD,CCTV1-标清,CCTV-1高清,CCTV1-综合,CCTV-1综合ᴴᴰ,央视综合,cctv1-综合,cctv1 8m1080,[BD]cctv1 8m1080,[BD]cctv1,[BD]cctv-1,[BD]cctv1-综合,[BD]cctv-1综合,CCTV1HD 1080P,cctv1,央视综合Pdtv,备用源1:CCTV-1,备用源1:CCTV1,备用源2:CCTV1,CCTV-1 综合,CCTV-01 ITV,中央電視台 綜合頻道,备用源1:CCTV-1 (1080p),CCTV-1綜合,CCTV1綜合
@@ -152,17 +152,60 @@ CETV-4 职业教育,CETV-4,re:(?i)^\s*CETV[-\s_]*0?4(?![0-9])[\s\S]*$,CETV4,CETV
 陆丰电视台,陆丰,陆丰综合,陆丰电视台综合频道,陆丰一套,陆丰综合频道,陆丰公共
 海丰电视台,海丰,海丰综合,海丰电视台综合频道,海丰一套,海丰电视台HD,海丰电视台高清,海丰电视台4K,海丰电视台SD,海丰电视台超高清
 陆河电视台,陆河,陆河综合,陆河电视台综合频道,陆河一套,陆河电视台HD,陆河电视台高清,陆河电视台4K,陆河电视台SD,陆河电视台超高清
-# === 🌊港·澳·台 ===
+# === 🌊香港频道 ===
 鳳凰中文,凤凰中文,凤凰卫视中文台,鳳凰衛視中文,鳳凰中文台,凤凰卫视中文,[BD]鳳凰衛視中文,[BD]凤凰中文,[BD]凤凰卫视中文,凤凰中文Pdtv,凤凰中文hd,凤凰中文台,凤凰卫视,鳳凰衛視中文台,凤凰中文频晴,Phoenix Chinese Channel,凤凰卫视 中文台,凤凰卫视频陆,凤凰中文ipv6
 鳳凰香港,凤凰香港,凤凰卫视香港台,鳳凰香港台,鳳凰衛視香港,[BD]鳳凰衛視香港,[BD]凤凰卫视香港,凤凰香港Pdtv,鳳凰衛視香港台,凤凰香港频晴,凤凰香港频陆,备用源1:凤凰香港,备用源2:凤凰香港,Phoenix Hong Kong Channel,凤凰卫视 香港台
 鳳凰資訊,凤凰资讯,鳳凰資訊HD,鳳凰資訊台,鳳凰衛視資訊,[BD]凤凰卫视资讯,凤凰资讯Pdtv,凤凰资讯hd,凤凰资讯台,凤凰卫视资讯台,鳳凰衛視資訊台,凤凰资讯高清,凤凰信息频晴,凤凰资讯频陆,备用源1:凤凰资讯,Phoenix InfoNews Channel,凤凰卫视 资讯台,凤凰资讯ipv6
+NOW新聞,NOW新闻,NOW新闻台,NOW新聞台,NOW NEWS,now新闻台,Now新闻Pdtv,Now新闻频晴,Now新闻频伍,Now新闻频陆,now新聞台
+NOW財經,NOW财经,Now财经台,香港Now财经台,now Business News Channel,now財經台,nowBusinessNewsChannel,NOW财经频道,NOW财经台,NOW财经HD,NOW财经高清,NOW财经4K,NOW财经SD,NOW财经超高清,NOW財經台
+創世電視,创世电视,creationtv,香港创世电视,Creation TV,CreationTV,创世电视频道,创世电视台,创世电视HD,创世电视高清,创世电视4K,创世电视SD,创世电视超高清
+無綫新聞,无线新闻台,無綫新聞台,無線新聞台,无线新闻,TVB无线新闻,TVB无线新闻台,[BD]無線新聞台高清,[BD]無線新聞,[BD]无线新闻,无线新闻Pdtv,无线新闻台2,b无线,tvb无线新闻台,re:^无线新闻\s*\(.*?\).*$,TVB News,TVB無綫新聞,TVB無綫新聞台,无线新闻频晴,无线新闻高码,无线新闻频伍,无线新闻频陆,TVB新闻台,TVB-news,TVB无线新闻H.265,TVB無線新聞,TVB News Channel,TVB NEWS,TVB 无线新闻台,TVB无线新闻（备用）,TVB无线新闻 H.265,TVB无线新闻(备用),无线卫星新闻台,无线卫星,TVB互动新闻台
+TVB娛樂新聞,娱乐新闻台,娱乐,TVB 娱乐新闻台,無綫娛樂新聞台,TVB娛樂新聞台,无线娱乐Pdtv,无线娱乐频陆,无线娱乐新闻台,TVB Entertainment News,TVB娱乐新闻,TVB娱乐新闻台,无线娱乐台,无线娱乐频晴,无线娱乐,娛樂新聞台
+翡翠台,TVb翡翠台,tvb翡翠台,TVB翡翠台,翡翠台(字幕),翡翠台备,翡翠台超清[Jade HD+],翡翠台超清,Jade HD+,翡翠台(多音轨字幕),TVB翡翠,无线翡翠,翡翠,tvb翡翠,[BD]翡翠台,[BD]翡翠,无线翡翠Pdtv,翡翠台2,b翡翠,高清翡翠台,TVB翡翠台 4K,TVB翡翠台 1080P,無綫翡翠台,翡翠台北美版,无线翡翠频晴,无线翡翠高码,无线翡翠频伍,无线翡翠频陆,无线翡翠台,TVB翡翠台H.265,Jade,TVB Jade,TVB翡翠台4K,TVB翡翠台1080P,TVB翡翠台（备用）,TVB 翡翠台,TVB翡翠台 H.265,TVB jade,TVB翡翠(马来),TVB翡翠台(备用),翡翠台4K,无线翡翠4K,翡翠台4k,翡翠4K,无线翡翠4Ktv
+明珠台,TVb明珠台,tvb明珠台,TVB明珠台,TVB Pearl,明珠台(字幕),明珠,明珠台超清[Pearl HD+],明珠台超清,Pearl HD+,TVB明珠,明珠台(多音轨字幕),无线明珠,[BD]明珠台高清,[BD]明珠,无线明珠Pdtv,pearl,tvbpearl,re:^明珠台\s*\(.*?\).*$,無綫明珠台,TVBPearl,无线明珠频晴,无线明珠高码,无线明珠频陆,无线明珠台,Pearl,TVB 明珠台,TVBPEARL,bpearl
+HOY 76,HOY76,hoy76,HOY财经台,HOY 財經台,有线财经台,有線財經資訊台,有线赛讯台,有線賽訊台,有线赛讯频晴,有线赛讯高码,HOY76财经,HOY財經台,HOY國際財經台,HOY 76台
+HOY 77,HOY77,hoy77,HOY综合台,HOY 綜合台,有线综合台,有線綜合台,有线综合Pdtv,有线综合频晴,有线综合高码,有线综合频伍,HOY77综合,HOY綜合台,备用源1:HOY TV,HOY_TV_,HOY TV (1080p) [Geo-blocked],HOY 資訊台
+HOY 78,HOY78,hoy78,HOY新闻台,HOY 新聞台,有線新聞台,有线新闻Pdtv,有线新闻频晴,有线新闻高码,有线新闻频伍,有线新闻频陆,HOY78新闻,HOY新聞台,有線新聞
+TVB Plus,TVB J2,J2,bj2,j2,tvbj2,TVB j2,TVBJ2,TVB J2频道,TVBj2,无线J2,TVB J2 H.265,J2台,TVB J2台,TVBPLUS,TVBPlus,TVB Plus 82台,TVB PLUS
+TVB 功夫粵,TVB 功夫粤,TVB 功夫粤频道,TVB 功夫粤台,TVB 功夫粤HD,TVB 功夫粤高清,TVB 功夫粤4K,TVB 功夫粤SD,TVB 功夫粤超高清
+TVB 北京,TVB 北京频道,TVB 北京台,TVB 北京HD,TVB 北京高清,TVB 北京4K,TVB 北京SD,TVB 北京超高清
+TVB 獎門人,TVB 奖门人,TVB 奖门人频道,TVB 奖门人台,TVB 奖门人HD,TVB 奖门人高清,TVB 奖门人4K,TVB 奖门人SD,TVB 奖门人超高清
+TVB 星河粵,TVB 星河粤,TVB星河,无线星河,TVB星河国语,TVB星河(多音轨字幕),无线星河Pdtv,tvb星河,tvb星河频道,星河,TVB无线星河,无线星河频晴,星河频道,备用源1:TVB星河,备用源2:TVB星河,TVB星河频道,无线星河国,无线星河粤,TVB Xing He,TVB XingHe,星河粤,TVB 星河
+TVB1,TVB 1,TVB1频道,TVB1台
+TVBE,TVBE频道,TVBE台,TVBEHD,TVBE高清,TVBE4K,TVBESD,TVBE超高清
+TVB劇場,TVB剧场,b剧场,TVB剧场频道,TVB剧场台,TVB剧场HD,TVB剧场高清,TVB剧场4K,TVB剧场SD,TVB剧场超高清
+TVB識嘆,TVB识叹,SUPER识叹,super识叹,识叹,TVB识叹频道,TVB识叹台,TVB识叹HD,TVB识叹高清,TVB识叹4K,TVB识叹SD,TVB识叹超高清,SUPER識嘆
+TVB識食,TVB识食,SUPER识食,super识食,识食,TVB识食频道,TVB识食台,TVB识食HD,TVB识食高清,TVB识食4K,TVB识食SD,TVB识食超高清,SUPER識食
+TVB亞洲劇集,TVB亚洲剧集,亚洲剧台,香港亚洲剧台,Asian Drama,亞洲劇台,AsianDrama,TVB亚洲剧集台
+TVB劇集台,TVB剧集台,SUPER煲剧,TVB剧集,TVB剧集台HD,TVB剧集台高清,TVB剧集台4K,TVB剧集台SD,TVB剧集台超高清,SUPER煲劇
+VIUTV,ViuTV,ViuTV HD+,viutv高清,viutv,viutv香港,VIU TV,ViuTV1,ViuTV壹台,ViuTV-粤频晴,ViuTv_粤高码,ViuTv_英高码,ViuTV-英频晴,VIUTV'粤频晴,VIU TV H.265,备用源1:ViuTV,ViuTv粤高码,ViuTv英高码,VIUtv台粤,VIUTV1,VIUTV'粤,VIUTV台粤,VIUTV台-粤,备用源1:VIUTV
+VIUTV6,ViuTV6,ViuTV6 HD+,VIUTVSIX,viutv6高清,ViuTVsix,viutv6,viutvsix,VIU TV Six,ViuTV六台,VIUTV 6,ViuTV台英,VIUtv台英,VIUTV台英,VIUTV台-英,VIUTV6台
+RHK31,港台电视 31,re:(?i)^\s*(?:RTHK[-\s_]*31|港台[电视電視]*\s*31)(?![0-9])[\s\S]*$,港台電視 31,RTHK31,RTHK 31,RTHK-31,港台电视31,港臺電視31超清[RTHK TV 31 HD+],港臺電視31,RTHK TV 31,RTHK TV 31 HD+,港臺電視31超清,港臺電視31高清,[BD]港臺電視31高清,rthk31,RTHK-31高码,RTHK-31频陆,港台電視31,RTHK TV31
+NOW星影粵,NOW星影粤,now星影台,Now星影台,Now 星影台,NOW星影,星影,NOW星影粤频道,NOW星影粤台,NOW星影粤HD,NOW星影粤高清,NOW星影粤4K,NOW星影粤SD,NOW星影粤超高清,now爆谷星影台,NOW星影台
+NOW爆谷粵,NOW爆谷粤,Now爆谷台,香港Now爆谷台,now Baogu Movies,now爆谷台,nowBaoguMovies,爆谷,NOW爆谷,NOW爆谷台
+Now劇集,Now剧集,now剧集台,Now剧集台,NOW剧集,Now剧集频道,Now剧集HD,Now剧集高清,Now剧集4K,Now剧集SD,Now剧集超高清,now劇集台
+Now華劇,Now华剧,now华剧台,香港now华剧台,now Chinese Drama Channel,now華劇台,nowChineseDramaChannel,NOW华剧
+香港衛視,香港卫视,香港卫视高清,香港卫视 高清,香港卫视 8m1080,香港卫视HKS,香港卫视频晴,卫视频晴,HKS,香港卫视台
+THRILL,thrill,Thrill,THRILL台,THRILL電影台,惊悚台
+TVB 粵語片台,TVB 粤语片,TVB粵語片台,TVB粤语片台,粵語片台,粤语片台,TVB 粵語片,TVB 粤语片台,粵語片,粤语片
+TVB 經典台,TVB经典台,TVB 经典台,TVB經典,TVB经典,TVB 經典,TVB 经典,千禧經典台,千禧经典台
+TVB 華語劇台,TVB 华语剧,TVB華語劇台,TVB华语剧台,華語劇台,华语剧台,TVB 華語劇,黃金華劇台,黄金华剧台
+TVBJ1,TVBJ,TVB J1,tvbj1,TVBJ1 翡翠綜合台,翡翠綜合台,翡翠综合台,J1翡翠綜合台
+TVB生活台,TVB生活,TVB 生活台,TVB生活台HD,TVB生活台高清,tvblife
+黃金翡翠台,黄金翡翠台,黃金翡翠,黃金翡翠台HD,黄金翡翠台HD,黄金翡翠,黄金翡翠频晴,黄金翡翠频陆
+華麗翡翠台,华丽翡翠台,華麗翡翠,华丽翡翠,華麗翡翠台HD,华丽翡翠台HD,Astro華麗台
+RTHK 32,RTHK32,RHHK32,rthk32,港台電視32,港台电视32,RTHK 32台,港台電視32台,港台电视32台
+美亞電影台,美亚电影台,美亞電影,美亚电影,美亞電影台HD,美亚电影台HD,美亞電影台201
+
+# === 🌊澳门频道 ===
+澳視澳門,澳视澳门,澳視澳門台,澳视澳门台,TDM Ou Mun,TDM澳視澳門,澳廣視澳視澳門
+
+# === 🌊台湾频道 ===
 TVBS新聞,TVBS新闻,TVBS-Asia,TVBS网路新闻,tvbs新闻频晴,TVBS新闻频陆,tvbs新闻4Gtv,TVBS Asia,TVBS_Asia_,TVBS Asia (1080p),TVBSNEWS,TVBS ASIA,TVBS News,TVBS新闻台,tvbs新闻,tvbs新闻台,TVBS新聞台
 TVBS亞洲,TVBS亚洲,TVBS亚洲频道,TVBS亚洲台,TVBS亚洲HD,TVBS亚洲高清,TVBS亚洲4K,TVBS亚洲SD,TVBS亚洲超高清,TVBS亞洲台
 TVBS,tvbs,台湾TVBS,TVBS HD,Tvbs_HD频陆,Tvbs,TVBS频道,TVBS台,TVBSHD,TVBS高清,TVBS4K,TVBSSD,TVBS超高清
-NOW新聞,NOW新闻,NOW新闻台,NOW新聞台,NOW NEWS,now新闻台,Now新闻Pdtv,Now新闻频晴,Now新闻频伍,Now新闻频陆,now新聞台
-NOW財經,NOW财经,Now财经台,香港Now财经台,now Business News Channel,now財經台,nowBusinessNewsChannel,NOW财经频道,NOW财经台,NOW财经HD,NOW财经高清,NOW财经4K,NOW财经SD,NOW财经超高清,NOW財經台
 三立iNEWS,SET iNews,台湾SET iNews,SETiNews,三立新闻2台,三立INEWS,三立新闻INEWS,iNEWS
-三立新聞,三立新闻,三立新聞inews,三立INEWS HD,三立新闻台,SET News,三立NEWS+,三立新闻频晴,三立新闻频陆,三立新闻4Gtv,三立新聞台
+三立新聞,三立新闻,三立INEWS HD,三立新闻台,SET News,三立NEWS+,三立新闻频晴,三立新闻频陆,三立新闻4Gtv,三立新聞台
 東森新聞,东森新闻,EBC News,东森新闻频晴,东森新闻频陆,东森新闻4Gtv,东森新闻台,东森新闻频道,东森新闻HD,东森新闻高清,东森新闻4K,东森新闻SD,东森新闻超高清,東森新聞台
 中天新聞,中天新闻,[BD]中天新聞,中天新聞FHD,[BD]中天新闻,中天新闻台,CTi News,中天新闻Pdtv,中天新闻频晴,中天新闻频伍,中天新闻频陆,中天新闻4Gtv,中天新聞台
 中天綜合,中天综合,中天综合频晴,中天综合频陆,中天综合台,中天综合频道,中天综合HD,中天综合高清,中天综合4K,中天综合SD,中天综合超高清,中天綜合台
@@ -178,39 +221,16 @@ NOW財經,NOW财经,Now财经台,香港Now财经台,now Business News Channel,no
 非凡商業,非凡商业台,非凡商业,非凡商业频道,非凡商业HD,非凡商业高清,非凡商业4K,非凡商业SD,非凡商业超高清,非凡商業台
 東森綜合,東森综合频道,東森综合台,東森综合HD,東森综合高清,東森综合4K,東森综合SD,東森综合超高清,东森综合台,東森綜合2,東森綜合臺,東森綜合台,东森综合频晴,东森综合频陆,东森综合,東森综合
 愛爾達綜合,爱尔达综合,爱尔达综合台,爱尔达综合频道,爱尔达综合HD,爱尔达综合高清,爱尔达综合4K,爱尔达综合SD,爱尔达综合超高清,愛爾達綜合台
-創世電視,创世电视,creationtv,香港创世电视,Creation TV,CreationTV,创世电视频道,创世电视台,创世电视HD,创世电视高清,创世电视4K,创世电视SD,创世电视超高清
-無綫新聞,无线新闻台,無綫新聞台,無線新聞台,无线新闻,TVB无线新闻,TVB无线新闻台,[BD]無線新聞台高清,[BD]無線新聞,[BD]无线新闻,无线新闻Pdtv,无线新闻台2,b无线,tvb无线新闻台,re:^无线新闻\s*\(.*?\).*$,TVB News,TVB無綫新聞,TVB無綫新聞台,无线新闻频晴,无线新闻高码,无线新闻频伍,无线新闻频陆,TVB新闻台,TVB-news,TVB无线新闻H.265,TVB無線新聞,TVB News Channel,TVB NEWS,TVB 无线新闻台,TVB无线新闻（备用）,TVB无线新闻 H.265,TVB无线新闻(备用),无线卫星新闻台,无线卫星,TVB互动新闻台
-TVB娛樂新聞,娱乐新闻台,娱乐,TVB 娱乐新闻台,無綫娛樂新聞台,TVB娛樂新聞台,无线娱乐Pdtv,无线娱乐频陆,无线娱乐新闻台,TVB Entertainment News,TVB娱乐新闻,TVB娱乐新闻台,无线娱乐台,无线娱乐频晴,无线娱乐,娛樂新聞台
 亞洲旅遊,亚洲旅游,亚洲旅游台,台湾亚洲旅游台,Asia Travel TV,亞洲旅遊台,AsiaTravelTV,Asia Travel
 靖天資訊,靖天资讯台,靖天资讯,靖天资讯频道,靖天资讯HD,靖天资讯高清,靖天资讯4K,靖天资讯SD,靖天资讯超高清,靖天資訊台
 Mnews,镜新闻,镜新闻台,鏡電視新聞台,镜电视新闻台,镜电视,Mnews频道,Mnews台,MnewsHD,Mnews高清,Mnews4K,MnewsSD,Mnews超高清
-翡翠台,TVb翡翠台,tvb翡翠台,TVB翡翠台,翡翠台(字幕),翡翠台备,翡翠台超清[Jade HD+],翡翠台超清,Jade HD+,翡翠台(多音轨字幕),TVB翡翠,无线翡翠,翡翠,tvb翡翠,[BD]翡翠台,[BD]翡翠,无线翡翠Pdtv,翡翠台2,b翡翠,高清翡翠台,黄金翡翠,TVB翡翠台 4K,TVB翡翠台 1080P,無綫翡翠台,翡翠台北美版,无线翡翠频晴,无线翡翠高码,黄金翡翠频晴,无线翡翠频伍,无线翡翠频陆,无线翡翠台,TVB翡翠台H.265,Jade,TVB Jade,TVB翡翠台4K,TVB翡翠台1080P,TVB翡翠台（备用）,TVB 翡翠台,TVB翡翠台 H.265,黄金翡翠频陆,TVB jade,TVB翡翠(马来),TVB翡翠台(备用),翡翠台4K,无线翡翠4K,翡翠台4k,翡翠4K,无线翡翠4Ktv
-明珠台,TVb明珠台,tvb明珠台,TVB明珠台,TVB Pearl,明珠台(字幕),明珠,明珠台超清[Pearl HD+],明珠台超清,Pearl HD+,TVB明珠,明珠台(多音轨字幕),无线明珠,[BD]明珠台高清,[BD]明珠,无线明珠Pdtv,pearl,tvbpearl,re:^明珠台\s*\(.*?\).*$,無綫明珠台,TVBPearl,无线明珠频晴,无线明珠高码,无线明珠频陆,无线明珠台,Pearl,TVB 明珠台,TVBPEARL,bpearl
-HOY 76,HOY76,hoy76,HOY财经台,HOY 財經台,有线财经台,有線財經資訊台,有线赛讯台,有線賽訊台,有线赛讯频晴,有线赛讯高码,HOY76财经,HOY財經台,HOY國際財經台,HOY 76台
-HOY 77,HOY77,hoy77,HOY综合台,HOY 綜合台,有线综合台,有線綜合台,有线综合Pdtv,有线综合频晴,有线综合高码,有线综合频伍,HOY77综合,HOY綜合台,备用源1:HOY TV,HOY_TV_,HOY TV (1080p) [Geo-blocked],HOY 資訊台
-HOY 78,HOY78,hoy78,HOY新闻台,HOY 新聞台,有線新聞台,有线新闻Pdtv,有线新闻频晴,有线新闻高码,有线新闻频伍,有线新闻频陆,HOY78新闻,HOY新聞台,HOY資訊台,有線新聞,HOY 國際財經台
-TVB J2,J2,bj2,j2,tvbj2,TVB j2,TVBJ2,TVB J2频道,TVBj2,无线J2,TVB J2 H.265,J2台,TVB J2台
-TVB 功夫粵,TVB 功夫粤,TVB 功夫粤频道,TVB 功夫粤台,TVB 功夫粤HD,TVB 功夫粤高清,TVB 功夫粤4K,TVB 功夫粤SD,TVB 功夫粤超高清
-TVB 北京,TVB 北京频道,TVB 北京台,TVB 北京HD,TVB 北京高清,TVB 北京4K,TVB 北京SD,TVB 北京超高清
-TVB 獎門人,TVB 奖门人,TVB 奖门人频道,TVB 奖门人台,TVB 奖门人HD,TVB 奖门人高清,TVB 奖门人4K,TVB 奖门人SD,TVB 奖门人超高清
-TVB 星河粵,TVB 星河粤,TVB星河,无线星河,TVB星河国语,TVB星河(多音轨字幕),无线星河Pdtv,tvb星河,tvb星河频道,星河,TVB无线星河,无线星河频晴,星河频道,备用源1:TVB星河,备用源2:TVB星河,TVB星河频道,无线星河国,无线星河粤,TVB Xing He,TVB XingHe,星河粤,TVB 星河
-TVB1,TVB 1,TVB1频道,TVB1台
-TVBE,TVBE频道,TVBE台,TVBEHD,TVBE高清,TVBE4K,TVBESD,TVBE超高清
-TVB劇場,TVB剧场,b剧场,TVB剧场频道,TVB剧场台,TVB剧场HD,TVB剧场高清,TVB剧场4K,TVB剧场SD,TVB剧场超高清
-TVB識嘆,TVB识叹,SUPER识叹,super识叹,识叹,TVB识叹频道,TVB识叹台,TVB识叹HD,TVB识叹高清,TVB识叹4K,TVB识叹SD,TVB识叹超高清,SUPER識嘆
-TVB識食,TVB识食,SUPER识食,super识食,识食,TVB识食频道,TVB识食台,TVB识食HD,TVB识食高清,TVB识食4K,TVB识食SD,TVB识食超高清,SUPER識食
-TVB亞洲劇集,TVB亚洲剧集,亚洲剧台,香港亚洲剧台,Asian Drama,亞洲劇台,AsianDrama,TVB亚洲剧集台
-TVB劇集台,TVB剧集台,SUPER煲剧,TVB剧集,TVB剧集台HD,TVB剧集台高清,TVB剧集台4K,TVB剧集台SD,TVB剧集台超高清,SUPER煲劇
-VIUTV,ViuTV,ViuTV HD+,viutv高清,viutv,viutv香港,VIU TV,ViuTV1,ViuTV壹台,ViuTV-粤频晴,ViuTv_粤高码,ViuTv_英高码,ViuTV-英频晴,VIUTV'粤频晴,VIU TV H.265,备用源1:ViuTV,ViuTv粤高码,ViuTv英高码,VIUtv台粤,VIUTV1,VIUTV'粤,VIUTV台粤,VIUTV台-粤,备用源1:VIUTV
-VIUTV6,ViuTV6,ViuTV6 HD+,VIUTVSIX,viutv6高清,ViuTVsix,viutv6,viutvsix,VIU TV Six,ViuTV六台,VIUTV 6,ViuTV台英,VIUtv台英,VIUTV台英,VIUTV台-英,VIUTV6台
-RHK31,港台电视 31,re:(?i)^\s*(?:RTHK[-\s_]*31|港台[电视電視]*\s*31)(?![0-9])[\s\S]*$,港台電視 31,RTHK31,RTHK 31,RTHK-31,港台电视31,港臺電視31超清[RTHK TV 31 HD+],港臺電視31,RTHK TV 31,RTHK TV 31 HD+,港臺電視31超清,港臺電視31高清,[BD]港臺電視31高清,rthk31,RTHK-31高码,RTHK-31频陆,港台電視31,RTHK TV31
 三立台灣,三立台湾,三立台湾台,三立台湾频道,三立台湾HD,三立台湾高清,三立台湾4K,三立台湾SD,三立台湾超高清,三立台灣台
 東森電影,东森电影,東森電影 *ee,[BD]東森電影,[BD]東森電影 *ee,东森电影台,東森電影台,東森电影国,东森电影频晴
 東森洋片,东森洋片,東森洋片台,东森洋片频晴,东森洋片频陆,东森洋片台,东森洋片频道,东森洋片HD,东森洋片高清,东森洋片4K,东森洋片SD,东森洋片超高清
 東森超視,东森超视,东森超级电视台,EBC超视,东森超级,东森超视频道,东森超视台,东森超视HD,东森超视高清,东森超视4K,东森超视SD,东森超视超高清,東森超視台
 中天娛樂,中天娱乐,中天娱乐频晴,中天娱乐频陆,中天娱乐台,中天娱乐频道,中天娱乐HD,中天娱乐高清,中天娱乐4K,中天娱乐SD,中天娱乐超高清,中天娛樂台
 中視,中视,中視HD,中视 *a,[BD]中视,中视综合台,中国电视公司
-中視精彩,中视精彩,中视菁采,中视精彩台,中视青采台,中视菁采频晴,中视菁采台,中视精彩频道,中视精彩HD,中视精彩高清,中视精彩4K,中视精彩SD,中视精彩超高清,中視菁采台
+中視精彩,中视精彩,中视菁采,中视精彩台,中视青采台,中视菁采频晴,中视菁采台,中视精彩频道,中视精彩HD,中视精彩高清,中视精彩4K,中视精彩SD,中视精彩超高清,中視菁采台,中视箐采,中視菁采,BRAVO菁采台,菁采台,菁采,CTV-BRAVO,中視菁采台CTV-BRAVO
 華視,华视,华视综合台,中华电视公司,华视频道,华视台,华视HD,华视高清,华视4K,华视SD,华视超高清
 台視,台视,TTV,台湾电视台,台视频道,台视台,台视HD,台视高清,台视4K,台视SD,台视超高清
 台視綜合,台视综合台,台视综合,台视综合频道,台视综合HD,台视综合高清,台视综合4K,台视综合SD,台视综合超高清,台視綜合台
@@ -232,10 +252,7 @@ RHK31,港台电视 31,re:(?i)^\s*(?:RTHK[-\s_]*31|港台[电视電視]*\s*31)(?!
 靖天國際,靖天国际,klt靖天国际,靖天国际频道,靖天国际台,靖天国际HD,靖天国际高清,靖天国际4K,靖天国际SD,靖天国际超高清,靖天國際台
 星衛娛樂,星卫娱乐,星卫娱乐台,香港星卫娱乐台,Star Entertainment Channel,SEC,星衛娛樂台,星衛娱乐台,StarEntertainmentChannel
 衛視卡式,卫视卡式,卫视卡式台,STAR卡式台,卫视卡式频道,卫视卡式HD,卫视卡式高清,卫视卡式4K,卫视卡式SD,卫视卡式超高清,衛視卡式台
-星空衛視,星空卫视,星空,星空卫视高清,星空卫视频晴,Star TV,星空卫视中文台,星空卫视频道,星空卫视台,星空卫视HD,星空卫视4K,星空卫视SD,星空卫视超高清,星空衛視台
 艾爾達娛樂,艾尔达娱乐,爱尔达娱乐台,爱尔达娱乐,ELTA娱乐,艾尔达娱乐频道,艾尔达娱乐台,艾尔达娱乐HD,艾尔达娱乐高清,艾尔达娱乐4K,艾尔达娱乐SD,艾尔达娱乐超高清,愛爾達娛樂台
-天映電影,天映电影,天映电影频道,天映电影Pdtv,天映电影台,天映电影HD,天映电影高清,天映电影4K,天映电影SD,天映电影超高清,天映電影台
-天映經典,天映经典,天映经典频道,天映经典频晴,天映经典台,天映经典HD,天映经典高清,天映经典4K,天映经典SD,天映经典超高清,天映經典台
 龍華偶像,龙华偶像,龙华偶像Pdtv,龙华偶像台,龍華偶像台,龙华偶像频晴,龙华偶像频道,龙华偶像HD,龙华偶像高清,龙华偶像4K,龙华偶像SD,龙华偶像超高清
 龍華戲劇,龙华戏剧,龙华戏剧台,龍華戲劇台,龙华戏剧频晴,龙华戏剧Pdtv,龙华戏剧频道,龙华戏剧HD,龙华戏剧高清,龙华戏剧4K,龙华戏剧SD,龙华戏剧超高清
 龍華電影,龙华电影,[BD]龍華電影,龙华电影Pdtv,龙华电影台,龍華電影台,龙华电影频晴
@@ -244,14 +261,29 @@ RHK31,港台电视 31,re:(?i)^\s*(?:RTHK[-\s_]*31|港台[电视電視]*\s*31)(?!
 八大戲劇,八大戏剧台,八大戏剧,八大戲劇台,八大戏剧频晴,八大戏剧频陆,GTV戏剧台
 八大第一台,八大第一,GTV第一台,八大第一频陆,八大第一频晴,八大第一台HD,八大第一台高清,八大第一台4K,八大第一台SD,八大第一台超高清
 八大綜合,八大综合台,八大综合,GTV综合,八大综合频晴,八大综合频陆,八大综合频道,GTV综合台,八大綜合台
+美食星球,美食星球频道,美食星球台,美食星球HD,美食星球高清,美食星球4K,美食星球SD,美食星球超高清
+壹電視戲劇,壹电视戏剧,壹電視戲劇台,壹电视戏剧台,壹電視戲劇HD,壹电视戏剧HD
+年代MUCH台,年代MUCH,年代MUCH台HD,年代Much台,年代much台,年代MUCH TV
+原住民族電視台,原住民,原住民族电视台,原視,原视,TITV,原住民族電視台 TITV,原住民族電視台HD
+豬哥亮歌廳秀,猪哥亮歌厅秀,豬哥亮歌廳秀台,猪哥亮歌厅秀台,豬哥亮歌廳秀HD
+車迷TV,车迷TV,車迷tv,车迷tv,車迷TV 269,车迷TV 269
+金光布袋戲,金光布袋戏,金光布袋戲台,金光布袋戏台,金光布袋戲HD
+KMTV,kmtv,Kmtv,韓國娛樂台 KMTV,韩国娱乐台 KMTV,韓國娛樂台,韩国娱乐台
+中視經典台,中视经典,中視經典,中视经典台,CTV-Classic,中視經典台CTV-Classic,中視經典台HD
+龍華經典,龙华经典,龍華經典台,龙华经典台,龍華經典HD,LTV經典台
+龍華日韓,龙华日韩,龍華日韓台,龙华日韩台,龍華日韓HD
+龍華洋片,龙华洋片,龍華洋片台,龙华洋片台,龍華洋片HD,LTV Bravo
+龍華卡通,龙华卡通,龍華卡通台,龙华卡通台,龍華動畫台,龙华动画台,龍華卡通HD
+TaiwanPlus,TAIWAN PLUS,Taiwan Plus,taiwanplus,TAIWANPLUS,TaiwanPlus（官方・1080p）,TaiwanPlus（第三方後備・1080p・HTTP）
+
+# === 🌊其他频道 ===
+星空衛視,星空卫视,星空,星空卫视高清,星空卫视频晴,Star TV,星空卫视中文台,星空卫视频道,星空卫视台,星空卫视HD,星空卫视4K,星空卫视SD,星空卫视超高清,星空衛視台
+天映電影,天映电影,天映电影频道,天映电影Pdtv,天映电影台,天映电影HD,天映电影高清,天映电影4K,天映电影SD,天映电影超高清,天映電影台
+天映經典,天映经典,天映经典频道,天映经典频晴,天映经典台,天映经典HD,天映经典高清,天映经典4K,天映经典SD,天映经典超高清,天映經典台
 中國電影,中国电影,中国电影台,中国电影HD,中国电影高清,中国电影4K,中国电影SD,中国电影超高清
 POPC,PopC,noepg,popc,popcmusic,POPC台,POPC频道,POPCHD,POPC高清,POPC4K,POPCSD,POPC超高清
-NOW星影粵,NOW星影粤,now星影台,Now星影台,Now 星影台,NOW星影,星影,NOW星影粤频道,NOW星影粤台,NOW星影粤HD,NOW星影粤高清,NOW星影粤4K,NOW星影粤SD,NOW星影粤超高清,now爆谷星影台,NOW星影台
-NOW爆谷粵,NOW爆谷粤,Now爆谷台,香港Now爆谷台,now Baogu Movies,now爆谷台,nowBaoguMovies,爆谷,NOW爆谷,NOW爆谷台
-Now劇集,Now剧集,now剧集台,Now剧集台,NOW剧集,Now剧集频道,Now剧集HD,Now剧集高清,Now剧集4K,Now剧集SD,Now剧集超高清,now劇集台
-Now華劇,Now华剧,now华剧台,香港now华剧台,now Chinese Drama Channel,now華劇台,nowChineseDramaChannel,NOW华剧
-美食星球,美食星球频道,美食星球台,美食星球HD,美食星球高清,美食星球4K,美食星球SD,美食星球超高清
-香港衛視,香港卫视,香港卫视高清,香港卫视 高清,香港卫视 8m1080,香港卫视HKS,香港卫视频晴,卫视频晴,HKS,香港卫视台
+天映頻道,天映频道,天映頻道(新加坡),天映频道(新加坡),Celestial Movies,天映頻道HD,天映频道台
+
 # === 🎬电影频道 ===
 CHC家庭影院,chc家庭影院,[BD]chc家庭影院,CHC家庭影院HD,CHC高清影院高清,chc家庭,家庭影院
 CHC动作电影,CHC動作電影,chc动作电影,[BD]chc动作电影,CHC动作电影HD,CHC动作影院高清,动作
