@@ -2,6 +2,7 @@
 # 格式：频道名,播放地址 —— 频道名需与 config/demo.txt 主名一致，否则会进 unmatch.log
 # 订阅地址：https://javin-66.github.io/iptv-probe/custom.txt
 # 停用某频道：行首加 # ；想启用下面「备选区」的频道：去掉行首 #（需先把名字加进 demo.txt 或 alias.txt）
+# 以下来自公众号（青春可否在）
 
 # === 可命中模板（24 条，默认启用）===
 非凡新聞,http://167.88.62.43:64018/0.ts
