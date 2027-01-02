@@ -2,7 +2,9 @@
 # -*- coding: utf-8 -*-
 """
 daily-subscribe: 从 IPTV神器Pro 收集「新上线/存活」IP 的直出订阅链接，
-# 【本版】仅修 strip() 的 Deprecated 警告清理；所有采集参数保持原值，广东覆盖不变。
+# 【本版】在上一版（仅修 Deprecated）基础上新增「节目数量」提示：
+#   直出自检时本来就会 GET 完整 txt/m3u，顺手读头部 #节目数量：N 写进注释行。
+#   零额外请求、零额外耗时；所有采集参数保持原值，广东覆盖不变。
 生成 iptv-api 可直接读取的 config/subscribe.txt。
 
 本版在 fetch_subscribe_gd.py 基础上改动：
@@ -148,6 +150,20 @@ def looks_like_playlist(text):
     return ("#EXTM3U" in text[:300]) or bool(re.search(r"^[^#\s][^,]*,\s*https?://", head, re.M))
 
 
+def program_count(text):
+    """取节目数量：优先源站头部 #节目数量：N，兜底数频道行 / #EXTINF。
+    注意：直出自检本来就要 GET 这份内容，这里只是复用，不新增任何请求。
+    """
+    m = re.search(r"节目数量[:：]\s*(\d+)", text[:1000])
+    if m:
+        return int(m.group(1))
+    n = sum(1 for l in text.splitlines()
+            if re.match(r"^[^#\s][^,]*,\s*https?://", l.strip()))
+    if n:
+        return n
+    return text.count("#EXTINF")
+
+
 def build_direct_url(s, t, fmt):
     return BASE + "?" + urlencode({"s": s, "t": t, "channels": 1, "format": fmt})
 
@@ -256,12 +272,14 @@ def main():
                     print(f"    [-] {row['host']} 未找到 s_token，跳过")
                     continue
                 url = ""
+                count = 0
                 for fmt in ("txt", "m3u"):
                     u = build_direct_url(s, t, fmt)
                     try:
                         rr = plain_get(u, sess)
                         if rr.status_code == 200 and looks_like_playlist(rr.text):
                             url = u
+                            count = program_count(rr.text)
                             break
                     except requests.RequestException:
                         pass
@@ -269,18 +287,18 @@ def main():
                 if not url:
                     print(f"    [-] {row['host']} 直出接口不可用，跳过")
                     continue
-                results.append((t, row["type"], url, row["host"], row["status"], row["update"]))
+                results.append((t, row["type"], url, row["host"], row["status"], row["update"], count))
                 got += 1
                 if is_gd:
                     gd_got += 1
-                print(f"    [+] {row['host']} | {row['type']} | {row['status']}")
+                print(f"    [+] {row['host']} | {row['type']} | 节目数量：{count} | {row['status']}")
             except Exception as e:
                 print(f"    [-] {row['host']} 异常 {type(e).__name__}: {e}")
         time.sleep(DELAY)
 
     print(f"\n===== 汇总：{len(results)} 条直出链接 =====")
-    for t, label, u, host, st, upd in results:
-        print(f"  {t:10s} {label[:28]:28s} {host:16s} {st:8s} {u}")
+    for t, label, u, host, st, upd, cnt in results:
+        print(f"  {t:10s} {label[:28]:28s} {host:16s} 节目数量：{cnt:<4d} {st:8s} {u}")
 
     if not results:
         print("[!] 本轮无有效结果，保留上一版 config/subscribe.txt（请留意是否连续多天出现）")
@@ -295,8 +313,8 @@ def main():
         "",
     ]
     type_cn = {"multicast": "组播", "hotel": "酒店", "migu": "咪咕", "other": "其他"}
-    for t, label, u, host, st, upd in results:
-        lines.append(f"# [{type_cn.get(t, t)}] {label} | {host} | {st} | 更新 {upd}")
+    for t, label, u, host, st, upd, cnt in results:
+        lines.append(f"# [{type_cn.get(t, t)}] {label} | {host} | 节目数量：{cnt} | {st} | 更新 {upd}")
         lines.append(u)
     os.makedirs(os.path.dirname(OUT_FILE), exist_ok=True)
     with open(OUT_FILE, "w", encoding="utf-8") as f:
