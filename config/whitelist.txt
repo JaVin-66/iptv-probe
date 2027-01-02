@@ -5,200 +5,519 @@
 # 验证：log.log 里「频道目录已加载：白名单 69」；result.txt 里出现 ☘️广东频道 / ☘️潮汕频道 分类
 
 [KEYWORDS]
-# ☘️广东频道（50 个）
-广东珠江,http
-广东体育,http
-广东新闻,http
-广东民生,http
-大湾区卫视,http
-广州综合,http
-广州新闻,http
-广州南国都市,http
-深圳都市,http
-深圳电视剧,http
-深圳少儿,http
-佛山综合,http
-佛山城市生活,http
-佛山南海,http
-佛山顺德,http
-韶关新闻综合,http
-河源综合,http
-梅州综合,http
-梅州客家生活,http
-惠州综合,http
-惠州都市生活,http
-东莞新闻综合,http
-中山综合,http
-江门综合,http
-阳江综合,http
-湛江综合,http
-茂名综合,http
-肇庆综合,http
-清远综合,http
-云浮综合,http
-珠海综合,http
-乐昌综合,http
-南雄综合,http
-兴宁综合,http
-台山综合,http
-开平综合,http
-鹤山综合,http
-恩平综合,http
-阳春综合,http
-雷州综合,http
-廉江综合,http
-吴川综合,http
-信宜综合,http
-高州综合,http
-化州综合,http
-四会综合,http
-英德综合,http
-连州综合,http
-罗定综合,http
+☘️广东频道,#genre#
+广东珠江
+广东体育
+广东新闻
+广东民生
+广东影视
+广东少儿
+广东现代教育
+广东经济科教
+岭南戏曲
+大湾区卫视
+广州综合
+广州新闻
+广州南国都市
+深圳都市
+深圳电视剧
+深圳少儿
+深圳宝安
+深圳宜和购物
+南方购物
+南方都市
+南方经济高清
+南山有线
+龙岗频道
+佛山综合
+佛山城市生活
+佛山南海
+佛山顺德
+韶关新闻综合
+河源综合
+梅州综合
+梅州客家生活
+惠州综合
+惠州都市生活
+东莞新闻综合
+中山综合
+江门综合
+阳江综合
+湛江综合
+茂名综合
+肇庆综合
+清远综合
+云浮综合
+珠海综合
+乐昌综合
+南雄综合
+兴宁综合
+台山综合
+开平综合
+鹤山综合
+恩平综合
+阳春综合
+雷州综合
+廉江综合
+吴川综合
+信宜综合
+高州综合
+化州综合
+四会综合
+英德综合
+连州综合
+罗定综合
+五华1高清
+梅县综合
+平远综合
+丰顺综合
 
-# ☘️潮汕频道（19 个）
-潮州综合,http
-潮州民生,http
-潮安综合,http
-饶平电视台,http
-汕头新闻综合,http
-汕头经济生活,http
-揭阳综合,http
-汕尾综合,http
-潮阳电视台,http
-澄海电视台,http
-潮南电视台,http
-南澳电视台,http
-普宁电视台,http
-揭东电视台,http
-惠来电视台,http
-揭西电视台,http
-陆丰电视台,http
-海丰电视台,http
-陆河电视台,http
+⛰️潮汕频道,#genre#
+潮州综合
+潮州民生
+潮安综合
+饶平电视台
+汕头新闻综合
+汕头经济生活
+揭阳综合
+汕尾综合
+潮阳电视台
+澄海电视台
+潮南电视台
+南澳电视台
+普宁电视台
+揭东电视台
+惠来电视台
+揭西电视台
+陆丰电视台
+海丰电视台
+陆河电视台
 
-🌊港·澳·台,#genre#
-鳳凰中文,http
-鳳凰香港,http
-鳳凰資訊,http
-NOW新聞,http
-NOW財經,http
-創世電視,http
-無綫新聞,http
-TVB娛樂新聞,http
-翡翠台,http
-明珠台,http
-HOY 76,http
-HOY 77,http
-HOY 78,http
-TVB Plus,http
-TVB 功夫粵,http
-TVB 北京,http
-TVB 獎門人,http
-TVB 星河粵,http
-TVB1,http
-TVBE,http
-TVB劇場,http
-TVB識嘆,http
-TVB識食,http
-TVB亞洲劇集,http
-TVB劇集台,http
-VIUTV,http
-VIUTV6,http
-RHK31,http
-RTHK 32,http
-NOW星影粵,http
-NOW爆谷粵,http
-Now劇集,http
-Now華劇,http
-香港衛視,http
-THRILL,http
-TVB 粵語片台,http
-TVB 經典台,http
-TVB 華語劇台,http
-TVBJ1,http
-TVB生活台,http
-黃金翡翠台,http
-華麗翡翠台,http
-美亞電影台,http
-澳視澳門,http
-TVBS新聞,http
-TVBS亞洲,http
-TVBS,http
-三立iNEWS,http
-三立新聞,http
-東森新聞,http
-中天新聞,http
-中天綜合,http
-中視新聞,http
-華視新聞,http
-台視新聞,http
-台視財經,http
-民視新聞,http
-寰宇新聞,http
-寰宇新聞台灣,http
-年代新聞,http
-非凡新聞,http
-非凡商業,http
-東森綜合,http
-愛爾達綜合,http
-亞洲旅遊,http
-靖天資訊,http
-Mnews,http
-三立台灣,http
-東森電影,http
-東森洋片,http
-東森超視,http
-中天娛樂,http
-中視,http
-中視精彩,http
-華視,http
-台視,http
-台視綜合,http
-壹電視,http
-壹電視電影,http
-民視,http
-民視台灣,http
-民視旅遊,http
-民視第一台,http
-民視影劇,http
-愛爾達影劇,http
-愛爾達日華,http
-緯來電影,http
-緯來體育,http
-緯來育樂,http
-靖天映畫,http
-靖天電影,http
-靖天戲劇,http
-靖天國際,http
-星衛娛樂,http
-衛視卡式,http
-艾爾達娛樂,http
-龍華偶像,http
-龍華戲劇,http
-龍華電影,http
-龍祥時代,http
-龍祥電影,http
-八大戲劇,http
-八大第一台,http
-八大綜合,http
-美食星球,http
-壹電視戲劇,http
-年代MUCH台,http
-原住民族電視台,http
-豬哥亮歌廳秀,http
-車迷TV,http
-金光布袋戲,http
-KMTV,http
-中視經典台,http
-龍華經典,http
-龍華日韓,http
-龍華洋片,http
-龍華卡通,http
-TaiwanPlus,http
-天映電影,http
-天映經典,http
-天映頻道,http
-POPC,http
-中國電影,http
-星空衛視,http
+🌊港·澳·台频道,#genre#
+鳳凰中文
+鳳凰香港
+鳳凰資訊
+鳳凰歐洲
+鳳凰美洲
+鳳凰衛視電影台
+無綫新聞
+TVB娛樂新聞
+翡翠台
+明珠台
+TVB Plus
+TVB 功夫粵
+TVB 北京
+TVB 獎門人
+TVB 星河粵
+TVB1
+TVBE
+TVB劇場
+TVB識嘆
+TVB識食
+TVB亞洲劇集
+TVB劇集台
+TVB粵語片台
+TVB經典台
+TVB華語劇台
+TVBJ1
+TVB生活台
+黃金翡翠台
+華麗翡翠台
+無綫電視衛星台
+VIUTV
+VIUTV6
+HOY 76
+HOY 77
+HOY 78
+有線18台
+RTHK 31
+RTHK 32
+RTHK 33
+NOW新聞
+NOW財經
+NOW星影粵
+NOW爆谷粵
+Now劇集
+Now華劇
+THRILL
+now 影視點播站
+now Jelli 紫金國際台
+now Jelli
+now 爆谷星影台
+now 直播台
+now 報價台
+now 668
+now Sports 4K1
+now Sports 4K2
+now Sports 4K3
+now Sports 618
+now Sports Premier League TV
+now Sports 英超 1 台
+now Sports 英超 2 台
+now Sports 英超 3 台
+now Sports 英超 4 台
+now Sports 英超 5 台
+now Sports 英超 6 台
+now Sports 英超 7 台
+now Sports Prime
+now Sports 1
+now Sports 2
+now Sports 3
+now Sports 4
+now Sports 5
+now Sports 6
+now Sports 7
+now Sports 641
+now Sports 647
+now Sports 651
+now Sports 652
+now Sports Plus
+now Golf 2
+now Golf 3
+Viu 頻道
+MOOV 演唱會/MV 台
+智叻樂園
+熊貓 TV
+體育節目精選
+HBO Hits
+HBO Family
+HBO Signature
+HBO
+Cinemax
+Movie Movie
+HITS Movies
+HITS
+Food Network
+亞洲美食台
+Rock Entertainment
+Lifetime
+AXN
+BBC Lifestyle
+BBC Earth
+CNN 國際新聞網絡
+CNBC
+BBC News
+Bloomberg Television
+亞洲新聞台
+Sky News
+DW English
+半島電視台英語頻道
+EuroNews
+France 24
+NHK World Japan
+RT
+中國環球電視網
+Cricbuzz
+Premier Sports
+France 24 (French)
+Discovery Asia
+Discovery Channel
+動物星球頻道
+Discovery 科學頻道
+DMAX
+TLC 旅遊生活頻道
+Love Nature 自然生態紀實頻道
+Love Nature 自然生態紀實 4K 頻道
+戶外頻道
+罪案+偵緝
+History
+Animax
+tvN
+KBS World
+NHK World Premium
+TV5Monde Style
+TV5Monde ASIE
+Turner Cartoon Network
+Nickelodeon
+CBeebies
+Moonbug
+Nick Jr.
+beIN SPORTS 1
+beIN SPORTS 2
+beIN SPORTS 3
+beIN SPORTS 4
+beIN SPORTS 5
+beIN SPORTS 6
+MUTV
+NBA TV
+GMA Pinoy TV
+GMA Life TV
+GMA News TV International
+TFC
+Sony Entertainment Television
+Sony MAX
+Sony SAB
+MTV India
+Colors
+Zee Cinema International
+Zee TV
+Zee News
+STAR Gold
+STAR Plus
+Star Bharat
+香港衛視
+亞太第一衛視
+CNN International HD
+HLN
+Cartoon Network HD
+Cartoonito
+Warner TV
+CNN International
+Cartoon Network
+Pogo
+陽光衛視
+TVE INT ASIA
+法蘭西24
+法蘭西24(英語)
+法蘭西24(法語)
+Dubai International
+Vatican Media Asia
+Muslim TV
+TV5
+Ahlebait TV
+Gawahi TV
+Barkat TV
+PMI TV
+德國之聲
+半島電視台(英語)HD
+NHK World-JPN
+TRT World HD
+Mission Asia
+LAMP TV
+47 NEWS HD
+Joshua TV
+Shine Star TV
+King TV
+HK TV
+Isaac TV
+JOO MUSIC
+Zindagi TV
+Grace Network
+Hoshanna TV
+PRAISE TV
+PAK7
+半島電視台(阿拉伯語)
+Arirang TV
+Ocean News
+TBN Asia
+Glorious TV
+Jeremiah TV 亞洲
+OVERON 1
+OVERON 2
+OVERON 3
+天使頻道
+GCN TV Korea
+Fashion TV (HD)
+Fashion TV India (SD)
+SBN
+CTN
+AXN 動作頻道
+創世電視
+美亞電影台
+本港台
+衛視卡式
+天映電影
+天映經典
+天映頻道
+POPC
+中國電影
+星空衛視
+Channel [V] 中國
+東風衛視
+ABC Australia
+中天亞洲台
+澳視澳門
+澳視葡文
+澳門資訊
+澳門體育
+澳門綜藝
+澳門-Macau
+澳門-Macau 96台
+澳視葡文 92台
+澳門體育 93台
+澳門資訊 94台
+澳門綜藝 95台
+有線第一頻道
+有線互動新聞台
+有線第一高清頻道
+澳門有線資訊體育台
+球王台
+球迷台
+Premier League 1
+高清生活時光
+湖南國際頻道
+中山廣播電視台
+東森亞洲衛視
+東森幼幼台
+FOX 新聞台
+阿拉伯半島國際電視台
+土耳其國際頻道
+亞洲RTPi葡國電視台
+印尼台
+Fashion One HD
+SPOTV 2
+紫金國際台
+澳視葡文台
+澳門衛視
+澳門蓮花衛視
+蓮花衛視
+澳亞衛視
+濠江衛視
+台視新聞
+台視財經
+台視
+台視綜合
+中視新聞
+中視
+中視精彩
+中視經典台
+華視新聞
+華視
+華視教育體育文化台
+民視新聞
+民視
+民視台灣
+民視旅遊
+民視第一台
+民視影劇
+原住民族電視台
+TaiwanPlus
+公視
+公視台語台
+小公視
+客家電視台
+客家電視頻道
+國會頻道1台
+國會頻道2台
+三立iNEWS
+三立新聞
+三立台灣
+三立都會台
+東森新聞
+東森綜合
+東森電影
+東森洋片
+東森超視
+東森戲劇台
+東森購物1台
+東森購物2台
+東森購物3台
+中天新聞
+中天綜合
+中天娛樂
+TVBS新聞
+TVBS亞洲
+TVBS
+緯來電影
+緯來體育
+緯來育樂
+緯來綜合台
+緯來戲劇台
+緯來日本台
+八大戲劇
+八大第一台
+八大綜合
+八大娛樂台
+八大娛樂
+八大優頻道
+年代新聞
+壹電視
+壹電視電影
+壹電視戲劇
+年代MUCH台
+壹電視資訊綜合台
+運通財經台
+全球財經台
+非凡新聞
+非凡商業
+寰宇新聞
+寰宇新聞台灣
+Mnews
+鏡電視新聞台
+愛爾達綜合
+愛爾達影劇
+愛爾達日華
+艾爾達娛樂
+愛爾達體育1台
+愛爾達體育2台
+靖天資訊
+靖天映畫
+靖天電影
+靖天戲劇
+靖天國際
+靖天購物一台
+龍華偶像
+龍華戲劇
+龍華電影
+龍華經典
+龍華日韓
+龍華洋片
+龍華卡通
+龍祥時代
+龍祥電影
+星衛娛樂
+大愛
+大愛二台
+人間衛視
+好消息二台
+好消息
+華藏衛星電視台
+佛衛電視慈悲台
+十方法界電視台
+三聖電視台
+誠心電視台
+信吉電視台
+信大電視台
+新天地民俗台
+天良綜合台
+番薯衛星電視台
+富立電視台
+台灣綜合台
+台灣藝術台
+高雄都會台
+冠軍電視台
+冠軍夢想台
+Z頻道
+JET 綜合台
+國興衛視
+高點電視台
+高點育樂台
+海豚綜合台
+威達超舜生活台
+天美麗電視台
+大立電視台
+紅豆2台
+彰化生活台
+全大電視台
+華藝台灣台
+寶島文化台
+霹靂台灣台
+SMART知識
+智林體育台
+滾動力
+ETtoday綜合台
+九太有線音樂頻道
+世新綜合一台
+MOMO綜合台
+MOMO親子台
+momo追劇台
+MOMO購物1台
+MOMO購物2台
+DAZN 1
+DAZN 2
+博斯運動一台
+博斯運動二台
+ELEVEN SPORTS 1
+ELEVEN SPORTS 2
+KMTV
+BBC Lifestyle Channel
+Discovery
+MTV綜合電視台
+HGTV 居家樂活
+BBC Earth HD
+Discovery HD
+亞洲旅遊
+美食星球
+豬哥亮歌廳秀
+車迷TV
+金光布袋戲
