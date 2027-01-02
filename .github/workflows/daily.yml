@@ -50,6 +50,5 @@ jobs:
           else
             git commit -m "chore: update subscribe.txt"
             git pull --rebase origin main     # ← 新增
-
             git push
           fi
