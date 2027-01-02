@@ -1,6 +1,6 @@
 #EXTM3U
 # 港台直播源汇总 来源：tv.118138.xyz
-# 生成时间 2027-01-02 12:55:56   共 52 个频道
+# 生成时间 2027-01-02 18:33:23   共 52 个频道
 #EXTINF:-1 group-title="港澳台-电影剧集",NOW华剧
 https://hrtv.118138.xyz/hr/Tk9X5Y2O5Ymn.m3u8
 #EXTINF:-1 group-title="港澳台-电影剧集",THRILL

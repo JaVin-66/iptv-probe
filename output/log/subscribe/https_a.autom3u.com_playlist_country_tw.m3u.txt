@@ -1,4 +1,14 @@
 #EXTM3U x-tvg-url="https://epg.pw/xmltv/epg_TW.xml.gz"
+#EXTINF:-1 tvg-id="b433fdf6-a7fd-50b3-af87-a8f10190d6c9" tvg-name="Beautiful Life TV" group-title="Religious" tvg-country="TW" tvg-language="en",Beautiful Life TV
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="4086cad7-6b81-5cb3-8c68-f48d93e6a529" tvg-name="Taiwan Indigenous TV" group-title="General" tvg-country="TW" tvg-language="en",Taiwan Indigenous TV
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-id="6f39eb20-4ca0-5e46-813e-76b73cfa3b16" tvg-name="CGNTV Chinese" group-title="Religious" tvg-country="TW" tvg-language="en",CGNTV Chinese
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-id="dd27e41b-eaba-5457-a5e9-4993d6bd3c1e" tvg-name="CTV (中視) Ⓨ" group-title="Taiwan" tvg-country="TW" tvg-language="zh",CTV (中視) Ⓨ
+https://www.youtube.com/c/twctvnews/live
+#EXTINF:-1 tvg-id="3f305249-cdfb-5cef-a886-d61de6908d00" tvg-name="GOOD TV CH1 綜合台" group-title="Religious" tvg-country="TW" tvg-language="zh",GOOD TV CH1 綜合台
+https://live.streamingfast.net/osmflivech1.m3u8
 #EXTINF:-1 tvg-id="c6f6454f-805f-53bf-8138-caef9db47442" tvg-name="Dali TV (大立電視台)" group-title="General" tvg-country="TW" tvg-language="zh",Dali TV (大立電視台)
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 #EXTINF:-1 tvg-id="8b5ee646-6120-528f-8fca-cc436d093e0b" tvg-name="唯心電視" group-title="Religious" tvg-country="TW" tvg-language="zh",唯心電視
@@ -27,13 +37,3 @@ https://www.youtube.com/watch?v=dZp87qnWelE
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-id="ff04a4ab-5ea1-544d-b346-9ce6ec1dd00f" tvg-name="GOOD TV CH2 真理台" group-title="Religious" tvg-country="TW" tvg-language="zh",GOOD TV CH2 真理台
 https://live.streamingfast.net/osmflivech2.m3u8
-#EXTINF:-1 tvg-id="b433fdf6-a7fd-50b3-af87-a8f10190d6c9" tvg-name="Beautiful Life TV" group-title="Religious" tvg-country="TW" tvg-language="en",Beautiful Life TV
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
-#EXTINF:-1 tvg-id="4086cad7-6b81-5cb3-8c68-f48d93e6a529" tvg-name="Taiwan Indigenous TV" group-title="General" tvg-country="TW" tvg-language="en",Taiwan Indigenous TV
-https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
-#EXTINF:-1 tvg-id="6f39eb20-4ca0-5e46-813e-76b73cfa3b16" tvg-name="CGNTV Chinese" group-title="Religious" tvg-country="TW" tvg-language="en",CGNTV Chinese
-https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
-#EXTINF:-1 tvg-id="dd27e41b-eaba-5457-a5e9-4993d6bd3c1e" tvg-name="CTV (中視) Ⓨ" group-title="Taiwan" tvg-country="TW" tvg-language="zh",CTV (中視) Ⓨ
-https://www.youtube.com/c/twctvnews/live
-#EXTINF:-1 tvg-id="3f305249-cdfb-5cef-a886-d61de6908d00" tvg-name="GOOD TV CH1 綜合台" group-title="Religious" tvg-country="TW" tvg-language="zh",GOOD TV CH1 綜合台
-https://live.streamingfast.net/osmflivech1.m3u8
