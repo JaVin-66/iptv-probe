@@ -2,6 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 daily-subscribe: 从 IPTV神器Pro 收集「新上线/存活」IP 的直出订阅链接，
+# 【本版】仅修 strip() 的 Deprecated 警告清理；所有采集参数保持原值，广东覆盖不变。
 生成 iptv-api 可直接读取的 config/subscribe.txt。
 
 本版在 fetch_subscribe_gd.py 基础上改动：
@@ -83,7 +84,11 @@ def plain_get(url, sess):
 
 
 def strip(s):
-    return unescape(re.sub(r"<[^>]+>", "", s)).replace("\xa0", " ").strip()
+    txt = unescape(re.sub(r"<[^>]+>", "", s)).replace("\xa0", " ")
+    # 源站偶尔把 PHP Deprecated 警告混进单元格，只保留最后一行有效文本
+    lines = [l.strip() for l in txt.splitlines()
+             if l.strip() and not l.strip().startswith("Deprecated:")]
+    return lines[-1] if lines else ""
 
 
 def parse_dt(s):
